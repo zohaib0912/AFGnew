@@ -1,0 +1,53 @@
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+      },
+    ],
+  },
+  async redirects() {
+    return [
+      { source: "/our-approach", destination: "/why-us", permanent: true },
+      { source: "/blog", destination: "/insights", permanent: true },
+      { source: "/blog/:slug", destination: "/insights/:slug", permanent: true },
+      { source: "/about-us", destination: "/about", permanent: true },
+      { source: "/contact-us", destination: "/contact", permanent: true },
+      { source: "/careers", destination: "/vacancies", permanent: true },
+      { source: "/csr", destination: "/resources", permanent: true },
+      { source: "/esg", destination: "/resources", permanent: true },
+      { source: "/service", destination: "/services", permanent: true },
+      {
+        source: "/consultancy-services",
+        destination: "/services/consultancy",
+        permanent: true,
+      },
+      {
+        source: "/services/reception-concierge",
+        destination: "/services/front-of-house",
+        permanent: true,
+      },
+      {
+        source: "/services/reception-concierge/:path*",
+        destination: "/services/front-of-house",
+        permanent: true,
+      },
+      {
+        source: "/services/cleaning/residential-cleaning",
+        destination: "/services/cleaning",
+        permanent: true,
+      },
+      {
+        source:
+          "/services/cleaning/commercial-cleaning/restaurant-cleaning-services-uk",
+        destination: "/services/cleaning",
+        permanent: true,
+      },
+    ];
+  },
+};
+
+export default nextConfig;

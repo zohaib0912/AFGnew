@@ -103,7 +103,7 @@ export function HeroSection() {
         </div>
         <div
           className="absolute inset-0 rounded-[inherit]"
-          style={{ background: "rgba(11, 31, 58, 0.6)" }}
+          style={{ background: "rgba(11, 31, 58, 0.7)" }}
         />
         <div className="relative z-10 flex min-h-[min(70svh,630px)] items-center justify-center px-4 py-10 text-center sm:min-h-[calc(100svh-7.5rem)] sm:px-10 sm:py-16 lg:px-16">
           <Stagger

@@ -3,9 +3,9 @@ const home = (file: string) => `/images/Home/${file}`;
 
 export const media = {
   hero: home("commercial.webp"),
-  security: home("security.webp"),
-  cleaning: home("soft-services.webp"),
-  reception: home("soft-services.webp"),
+  security: home("security.jpg"),
+  cleaning: home("soft-services.jpg"),
+  reception: home("soft-services.jpg"),
   facilities: home("fm.webp"),
   commercial: home("commercial.webp"),
   healthcare: home("healthcare.webp"),
@@ -17,13 +17,13 @@ export const media = {
   rail: home("public-sector.webp"),
   team: home("our-commitment.webp"),
   commitment: home("our-commitment.webp"),
-  story: home("our-story.webp"),
+  story: home("our-story.jpg"),
   technology: home("technology.webp"),
   siteOperation: home("fm.webp"),
   approach: home("our-approach.webp"),
   careers: home("our-commitment.webp"),
   waterCompliance: home("water-compliance.webp"),
-  hardFm: home("hard-fm.webp"),
+  hardFm: home("hard-fm.jpg"),
   sustainability: home("sustainability-energy.webp"),
   securitySystems: home("cctv.webp"),
 } as const;

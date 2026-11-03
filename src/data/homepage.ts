@@ -278,12 +278,6 @@ export const accreditation = {
       caption: "Health & safety",
     },
     {
-      src: "/images/Accreditaions/6.webp",
-      alt: "Link-up Registered — empowered by Achilles",
-      name: "Link-up",
-      caption: "Supply chain",
-    },
-    {
       src: "/images/Accreditaions/7.webp",
       alt: "SIA Approved Contractor",
       name: "SIA ACS",

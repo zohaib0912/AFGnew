@@ -274,13 +274,6 @@ export const accreditationsContent = {
       focus: "Procurement",
     },
     {
-      name: "Link-up / Achilles",
-      status: "Registered",
-      explanation: "Supply-chain registration shown in existing Allied Force Group accreditation artwork.",
-      image: "/images/Accreditaions/6.webp",
-      focus: "Supply chain",
-    },
-    {
       name: "NASDU",
       status: "Approved instructor/trainer",
       explanation: "Canine security training accreditation shown in existing Allied Force Group materials.",

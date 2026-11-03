@@ -74,10 +74,9 @@ export const siteConfig = {
   threatLevelNotice: "",
   threatLevel: "",
   social: {
-    /** No verified AFG social handles were found — placeholders flagged in confirmation.ts. */
-    facebook: "",
+    facebook: "https://www.facebook.com/alliedforcegroup",
     linkedin: "",
-    instagram: "",
+    instagram: "https://www.instagram.com/alliedforcegroup/",
   },
 } as const;
 

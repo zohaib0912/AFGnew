@@ -12,6 +12,5 @@ export const confirmation = {
   coverageBeyondLondonLive: false,
   termsDocumentLive: false,
   modernSlaveryDocumentLive: false,
-  /** No verified AFG social handles were found during research — see site.ts social block. */
-  socialHandlesLive: false,
+  socialHandlesLive: true,
 } as const;

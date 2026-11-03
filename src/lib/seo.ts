@@ -19,7 +19,7 @@ export function organizationJsonLd() {
       postalCode: "RM3 8EN",
       addressCountry: "GB",
     },
-    sameAs: Object.values(siteConfig.social),
+    sameAs: Object.values(siteConfig.social).filter(Boolean),
   };
 }
 

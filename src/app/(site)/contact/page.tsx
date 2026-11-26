@@ -111,6 +111,18 @@ export default function ContactPage() {
               </li>
               <li>
                 <a
+                  href={telHref(siteConfig.phoneAlt)}
+                  className="inline-flex items-center gap-2 hover:text-foreground"
+                >
+                  <Phone className="h-4 w-4 text-accent" />
+                  {siteConfig.phoneAlt}
+                  <span className="text-xs font-semibold uppercase tracking-wide text-accent">
+                    {siteConfig.phoneAltLabel}
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a
                   href={`mailto:${siteConfig.email}`}
                   className="inline-flex items-center gap-2 hover:text-foreground"
                 >

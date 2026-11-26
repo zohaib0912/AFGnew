@@ -5,7 +5,9 @@ export const siteConfig = {
   description:
     "Allied Force Group brings security-grade discipline to cleaning, facilities management and maintenance. One accountable team, one contract, with evidence captured at the point of work and reported to you live.",
   phone: "020 7183 9055",
-  phoneAlt: "020 7183 9055",
+  /** 24/7 emergency / out-of-hours line */
+  phoneAlt: "07822 037416",
+  phoneAltLabel: "24/7",
   email: "sales@alliedforcegroup.com",
   supportEmail: "sales@alliedforcegroup.com",
   headOffice: "Level 18, 40 Bank Street (HQ3), London E14 5NR",

@@ -106,6 +106,22 @@ export function Footer() {
               </li>
               <li>
                 <a
+                  href={telHref(siteConfig.phoneAlt)}
+                  className="flex items-center gap-3 text-muted transition-colors hover:text-accent"
+                >
+                  <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-border bg-card text-accent">
+                    <Phone className="h-4 w-4" />
+                  </span>
+                  <span>
+                    {siteConfig.phoneAlt}
+                    <span className="ml-2 text-xs font-semibold uppercase tracking-wide text-accent">
+                      {siteConfig.phoneAltLabel}
+                    </span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a
                   href={`mailto:${siteConfig.email}`}
                   className="flex items-center gap-3 text-muted transition-colors hover:text-accent"
                 >

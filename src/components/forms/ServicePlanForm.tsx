@@ -222,12 +222,12 @@ export function ContactDetails({
       title: "Phones",
       content: (
         <p className={textClass}>
-          <a href={`tel:${siteConfig.phoneAlt.replace(/\s/g, "")}`} className={linkClass}>
-            {siteConfig.phoneAlt}
-          </a>
-          <br />
           <a href={`tel:${siteConfig.phone.replace(/\s/g, "")}`} className={linkClass}>
             {siteConfig.phone}
+          </a>
+          <br />
+          <a href={`tel:${siteConfig.phoneAlt.replace(/\s/g, "")}`} className={linkClass}>
+            {siteConfig.phoneAlt} ({siteConfig.phoneAltLabel})
           </a>
         </p>
       ),

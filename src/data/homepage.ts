@@ -2,7 +2,7 @@ export const heroContent = {
   title: "Top Facilities Management Company",
   vision: {
     title: "Our Vision",
-    text: "At Allied Force Group our values influence every service that we provide. We deliver a reliable, honest and responsible facilities management (FM) service UK-wide. From SIA-approved security to professional cleaning and concierge reception, we don't neglect any detail on our mission to make business a pleasurable experience. Because we invest in our people, innovations and sustainability, we surpass expectations and build long-term client relationships through expert facilities management and services.",
+    text: "At Allied Force Group our values influence every service that we provide. We deliver a reliable, honest and responsible facilities management (FM) service UK-wide. From SIA-licensed security to professional cleaning and concierge reception, we don't neglect any detail on our mission to make business a pleasurable experience. Because we invest in our people, innovations and sustainability, we surpass expectations and build long-term client relationships through expert facilities management and services.",
   },
   mission: {
     title: "Our Mission",
@@ -121,7 +121,7 @@ export const companyStats = [
   },
   {
     value: "SIA",
-    label: "Approved contractor",
+    label: "Licensed officers",
     icon: "shield" as const,
   },
   {
@@ -172,7 +172,7 @@ export const processSteps = [
     description:
       "Trained personnel deploy to your premises with the right equipment, induction, and handover processes to go live smoothly.",
     bullets: [
-      "SIA-approved officers where required",
+      "SIA-licensed officers where required",
       "Cleaning supplies named in the specification",
       "Rapid mobilisation UK-wide",
     ],
@@ -257,7 +257,7 @@ export const accreditation = {
   eyebrow: "Accreditations",
   titleLead: "Audited against schemes your procurement team",
   titleAccent: "already recognises",
-  text: "Allied Force Group Ltd currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding.",
+  text: "Our group of companies holds the following accreditations for the provision of security guarding.",
   logos: [
     {
       src: "/images/Accreditaions/2.webp",
@@ -276,12 +276,6 @@ export const accreditation = {
       alt: "SafeContractor Approved",
       name: "SafeContractor",
       caption: "Health & safety",
-    },
-    {
-      src: "/images/Accreditaions/7.webp",
-      alt: "SIA Approved Contractor",
-      name: "SIA ACS",
-      caption: "Security guarding",
     },
   ],
 };

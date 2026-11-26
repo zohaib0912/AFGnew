@@ -32,7 +32,7 @@ const planHighlights: Record<string, Highlight[]> = {
   ],
   security: [
     { icon: Shield, label: "SIA-licensed officers" },
-    { icon: Award, label: "ACS approved contractor" },
+    { icon: Award, label: "Written assignment instructions" },
     { icon: ClipboardList, label: "Site-specific procedures" },
     { icon: Users, label: "Dedicated account management" },
   ],
@@ -129,7 +129,7 @@ export function ServiceWhyChooseSection({
                         </p>
                       </div>
                       <span className="shrink-0 rounded-full bg-white px-3 py-1.5 text-xs font-bold text-accent shadow-sm">
-                        SIA ACS
+                        SIA-licensed
                       </span>
                     </div>
                   </motion.div>
@@ -180,7 +180,7 @@ export function ServiceWhyChooseSection({
                         <>
                           <p className="text-2xl font-bold text-white sm:text-3xl">SIA</p>
                           <p className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-white/90">
-                            Approved contractor
+                            Licensed officers
                           </p>
                         </>
                       )}

@@ -84,7 +84,6 @@ export const whyGuardian = {
   description:
     "We focus on trained people, clear procedures and accountable management. From mobilisation through regular reviews, you have a named contact and a service that can be checked against the plan we agree with you.",
   checks: [
-    "SIA ACS for security guarding",
     "Dedicated account management",
     "Trained, briefed personnel",
     "Clear mobilisation process",
@@ -96,7 +95,7 @@ export const whyGuardian = {
     {
       icon: "shield" as const,
       title: "Compliance first",
-      text: "SIA Approved Contractor status for security guarding, with additional industry accreditations.",
+      text: "Industry accreditations held across the group, with procedures you can audit against.",
     },
     {
       icon: "users" as const,
@@ -180,7 +179,7 @@ export const groupFamily = {
       id: "cstm",
       name: "CSTM Services",
       badge: "Group security arm",
-      tagline: "Security Delivery — SIA ACS Approved",
+      tagline: "Security Delivery",
       description:
         "Delivers Allied Force Group's manned guarding, patrols and keyholding",
       href: "https://cstmservices.co.uk/",

@@ -489,7 +489,7 @@ export const servicesHubSeo = {
     },
     {
       title: "Security as a primary discipline",
-      text: "SIA Approved Contractor Scheme status for Security Guarding sits alongside hard FM and soft services — not as an afterthought to a cleaning contract.",
+      text: "SIA-licensed security guarding sits alongside hard FM and soft services — not as an afterthought to a cleaning contract.",
     },
     {
       title: "Evidence at the point of work",

@@ -9,7 +9,6 @@ export const servicesPageMedia = {
   hero: servicesAsset("Professional Security Service in UK.webp"),
   peaceOfMind: servicesAsset("Expert Security, Peace of Mind image 2.webp"),
   trustedPartner: servicesAsset("Trusted facilities management partner.webp"),
-  sia: servicesAsset("SIA approved contractor.webp"),
   mannedGuarding: servicesAsset("Manned Guarding.webp"),
   mannedGuardingAlt: servicesAsset("man guarding.webp"),
   mobilePatrols: servicesAsset("Mobile Patrols and Alarm Response.webp"),

@@ -53,7 +53,7 @@ const mannedGuarding: ServiceNode = {
   whyChoose: {
     eyebrow: "How we deploy",
     title: "Screened before licensed, briefed before deployed",
-    text: "Allied Force Group holds SIA Approved Contractor Scheme (ACS) status for Security Guarding. Officers are licensed for the roles they perform, briefed on your site before attendance, and work to assignment instructions you can audit against.",
+    text: "Officers are SIA-licensed for the roles they perform, briefed on your site before attendance, and work to assignment instructions you can audit against.",
   },
   faqs: [
     {
@@ -64,7 +64,7 @@ const mannedGuarding: ServiceNode = {
     {
       question: "Why should I choose Allied Force Group for security services?",
       answer:
-        "We are an SIA ACS approved contractor. Scope, cover hours and reporting formats are agreed following a site review — not sold as a generic package.",
+        "Scope, cover hours and reporting formats are agreed following a site review — not sold as a generic package. Officers are SIA-licensed for the roles they perform and briefed to your site before the first shift.",
     },
     {
       question: "How do I know if manned guarding is suitable for my business?",
@@ -91,7 +91,7 @@ const mannedGuarding: ServiceNode = {
       },
       {
         title: "SIA-licensed delivery",
-        text: "Officers hold licences for the duties they perform under Allied Force Group’s ACS approval for Security Guarding. Licensing is the entry requirement; briefing and supervision are how we maintain standard on your site.",
+        text: "Officers hold SIA licences for the duties they perform. Licensing is the entry requirement; briefing and supervision are how we maintain standard on your site.",
       },
       {
         title: "London and regional estates",
@@ -109,7 +109,7 @@ const mannedGuarding: ServiceNode = {
 const mobilePatrols: ServiceNode = {
   slug: "mobile-patrols",
   title: "Mobile Patrols and Alarm Response",
-  metaTitle: "Mobile Patrols & Alarm Response | SIA ACS | Allied Force Group",
+  metaTitle: "Mobile Patrols & Alarm Response | SIA-Licensed Officers | Allied Force Group",
   heroTitle: "Patrols and alarm attendance with timestamped records",
   heroDescription:
     "Scheduled and random mobile patrols, keyholding and alarm response for commercial and estate portfolios. Visit times, checkpoint scans and attendance reports are captured so you can reconcile activity against the service plan.",
@@ -297,7 +297,7 @@ const remoteMonitoring: ServiceNode = {
 const specializedSecurity: ServiceNode = {
   slug: "specialized-security-solutions",
   title: "Specialist Security Solutions",
-  metaTitle: "Specialist Security Deployments | SIA ACS | Allied Force Group",
+  metaTitle: "Specialist Security Deployments | SIA-Licensed Officers | Allied Force Group",
   heroTitle: "Sector-specific security with agreed response targets",
   heroDescription:
     "Permit-controlled, vetted and sector-trained officers for technical estates, transport hubs, civic buildings and critical infrastructure. Deployment models and response steps are written after a joint site review — not sold as a generic add-on.",
@@ -350,7 +350,7 @@ const specializedSecurity: ServiceNode = {
     {
       question: "What sets your specialist security service apart?",
       answer:
-        "Sector rules — permits, escorts, safeguarding, rail or aviation protocols where applicable — are captured in writing before officers attend, under our ACS-approved guarding delivery.",
+        "Sector rules — permits, escorts, safeguarding, rail or aviation protocols where applicable — are captured in writing before officers attend.",
     },
     {
       question: "How fast is your response in an emergency?",
@@ -391,12 +391,12 @@ const specializedSecurity: ServiceNode = {
 export const securityHub: ServiceNode = {
   slug: "",
   title: "Security personnel",
-  metaTitle: "Security Personnel | SIA ACS Approved Contractor | Allied Force Group",
+  metaTitle: "Security Personnel | SIA-Licensed Officers | Allied Force Group",
   metaDescription:
     "SIA-licensed officers for guarding, patrols, keyholding and reception security. Delivery arrangements confirmed following a site review.",
   heroTitle: "SIA-licensed officers, briefed to your site before the first shift",
   heroDescription:
-    "Guarding, patrols, keyholding and reception security delivered by Allied Force Group as an SIA Approved Contractor. Officers are screened, licensed and briefed on your access rules, escalation routes and reporting format before they attend. Delivery arrangements are confirmed following a site review.",
+    "Guarding, patrols, keyholding and reception security delivered by Allied Force Group. Officers are screened, SIA-licensed and briefed on your access rules, escalation routes and reporting format before they attend. Delivery arrangements are confirmed following a site review.",
   heroImage: serviceMedia.security.hub,
   planKey: "security",
   offeringsTitle: "How security is delivered across your sites",
@@ -444,7 +444,7 @@ export const securityHub: ServiceNode = {
     {
       question: "Are your officers SIA licensed?",
       answer:
-        "Yes. Allied Force Group holds SIA Approved Contractor Scheme (ACS) status for Security Guarding. Officers are licensed for the roles they perform.",
+        "Yes. Officers are SIA-licensed for the roles they perform, and are screened and briefed to your site before attendance.",
     },
     {
       question: "How is cover hours agreed?",

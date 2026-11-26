@@ -252,14 +252,6 @@ export const accreditationsContent = {
   },
   items: [
     {
-      name: "SIA Approved Contractor",
-      status: "Held for security guarding",
-      explanation:
-        "Allied Force Group Ltd currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding.",
-      image: "/images/Accreditaions/7.webp",
-      focus: "Security delivery",
-    },
-    {
       name: "SafeContractor",
       status: "Approved",
       explanation: "Health and safety assessment scheme used across UK contracting.",

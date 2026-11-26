@@ -328,7 +328,7 @@ export const sectors: Sector[] = [
       "We work to agreed KPIs, reporting formats and mobilisation plans suitable for public-sector contracts. Teams are briefed on public-facing behaviour and building-specific procedures, with governance documentation available for tender and audit.",
     highlights: [
       "Transparent, auditable reporting",
-      "SIA ACS for security guarding",
+      "SIA-licensed officers for security guarding",
       "Cleaning and reception options",
       "Contract-ready account management",
     ],

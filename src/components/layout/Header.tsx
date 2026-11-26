@@ -107,6 +107,14 @@ export function Header() {
               <Phone className="h-3.5 w-3.5" />
               {siteConfig.phone}
             </a>
+            <a
+              href={telHref(siteConfig.phoneAlt)}
+              className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 font-semibold transition-colors hover:bg-white/20"
+            >
+              <Phone className="h-3.5 w-3.5" />
+              {siteConfig.phoneAlt}
+              <span className="font-medium opacity-90">{siteConfig.phoneAltLabel}</span>
+            </a>
           </div>
         </div>
       </div>

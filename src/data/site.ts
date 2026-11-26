@@ -7,7 +7,7 @@ export const siteConfig = {
   phone: "020 7183 9055",
   /** 24/7 emergency / out-of-hours line */
   phoneAlt: "07822 037416",
-  phoneAltLabel: "24/7",
+  phoneAltLabel: "24/7 available",
   email: "sales@alliedforcegroup.com",
   supportEmail: "sales@alliedforcegroup.com",
   headOffice: "Level 18, 40 Bank Street (HQ3), London E14 5NR",

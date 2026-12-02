@@ -95,7 +95,7 @@ export const whyGuardian = {
     {
       icon: "shield" as const,
       title: "Compliance first",
-      text: "Industry accreditations held across the group, with procedures you can audit against.",
+      text: "SIA ACS for Security Guarding is held by GuardianFM Ltd and CSTM Services Ltd, with procedures you can audit against.",
     },
     {
       icon: "users" as const,
@@ -171,17 +171,28 @@ export const homeTechnology = {
 
 export const groupFamily = {
   eyebrow: "Our group of companies",
-  title: "Four companies behind one contract",
+  title: "Five companies behind one contract",
   description:
-    "Allied Force Group is not a single contractor with a subcontractor list. Security delivery, aviation staffing, workforce software and software development each sit inside the group — which is why rosters, evidence capture and reporting arrive as one system rather than four exports.",
+    "Allied Force Group Ltd is not itself an SIA approved contractor. Licensable security services are contracted and delivered by our group companies GuardianFM Ltd and CSTM Services Ltd. Aviation staffing, workforce software and software development also sit inside the group — so rosters, evidence capture and reporting arrive as one system.",
   companies: [
+    {
+      id: "guardianfm",
+      name: "GuardianFM",
+      badge: "Group security arm",
+      tagline: "SIA ACS — Security Guarding",
+      description:
+        "GuardianFM Limited currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding. Delivers manned guarding, patrols and keyholding within the group.",
+      href: "https://www.guardianfm.co.uk/",
+      logo: "/images/Family/guardianfm.webp",
+      logoAlt: "GuardianFM logo",
+    },
     {
       id: "cstm",
       name: "CSTM Services",
       badge: "Group security arm",
-      tagline: "Security Delivery",
+      tagline: "SIA ACS — Security Guarding",
       description:
-        "Delivers Allied Force Group's manned guarding, patrols and keyholding",
+        "CSTM Services Ltd currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding. Delivers manned guarding, patrols and keyholding within the group.",
       href: "https://cstmservices.co.uk/",
       logo: "/images/Family/cstm.webp",
       logoAlt: "CSTM Services logo",

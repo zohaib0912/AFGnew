@@ -47,13 +47,13 @@ export function AccreditationsPageContent() {
             {items.map((item) => (
               <StaggerItem key={item.name}>
                 <article className="group flex h-full gap-5 rounded-2xl border border-border/80 bg-card p-6 transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-accent/25 hover:shadow-[0_16px_40px_rgba(11, 31, 58,0.10)] sm:p-7">
-                  <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-border/70 bg-surface p-2 transition-transform duration-300 group-hover:scale-105">
+                  <div className="flex h-16 w-24 shrink-0 items-center justify-center rounded-2xl border border-border/70 bg-surface p-2 transition-transform duration-300 group-hover:scale-105">
                     <Image
                       src={item.image}
                       alt={item.name}
-                      width={56}
+                      width={80}
                       height={56}
-                      className="h-12 w-12 object-contain"
+                      className="h-12 w-auto max-w-full object-contain"
                     />
                   </div>
                   <div>

@@ -167,7 +167,7 @@ export function GroupFamilySection() {
           description={groupFamily.description}
         />
         <Stagger
-          className="grid gap-4 sm:grid-cols-2 sm:gap-5 xl:grid-cols-4"
+          className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-5"
           stagger={0.08}
         >
           {groupFamily.companies.map((company) => (
@@ -186,13 +186,13 @@ export function GroupFamilySection() {
                   <span className="mb-4 block h-[1.1rem]" aria-hidden />
                 )}
 
-                <div className="relative mb-5 h-16 w-16">
+                <div className="relative mb-5 h-14 w-full max-w-[11rem]">
                   <Image
                     src={company.logo}
                     alt={company.logoAlt}
                     fill
-                    sizes="64px"
-                    className="object-contain"
+                    sizes="176px"
+                    className="object-contain object-left"
                   />
                 </div>
 

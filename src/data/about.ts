@@ -5,9 +5,9 @@ import { homeTechnology } from "./home";
 export const aboutContent = {
   hero: {
     eyebrow: "About the group",
-    title: "A four-company group behind a single contract",
+    title: "A group of specialist companies behind a single contract",
     description:
-      "Security delivery, aviation staffing, workforce software and software development sit inside Allied Force Group — which is why the people, the rosters and the reporting on your contract are built in-house rather than assembled from subcontractors.",
+      "Licensable security is contracted and delivered by GuardianFM Ltd and CSTM Services Ltd. Aviation staffing, workforce software and software development also sit inside the group — which is why the people, the rosters and the reporting on your contract are coordinated rather than assembled from unrelated subcontractors.",
     image: media.team,
   },
   whoWeAre: {
@@ -248,34 +248,50 @@ export const accreditationsContent = {
   intro: {
     eyebrow: "Standards",
     title: "Credentials that support how we work",
-    text: "Accreditations help clients assess capability during procurement. Below are schemes and memberships shown in Allied Force Group materials, with plain-language context for what each covers.",
+    text: "Accreditations help clients assess capability during procurement. Each scheme below is labelled with the group company that holds it. Allied Force Group Ltd is not itself an SIA approved contractor.",
   },
   items: [
     {
+      name: "SIA ACS — GuardianFM Ltd",
+      status: "Approved contractor",
+      explanation:
+        "GuardianFM Limited currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding.",
+      image: "/images/Family/guardianfm.webp",
+      focus: "Security Guarding",
+    },
+    {
+      name: "SIA ACS — CSTM Services Ltd",
+      status: "Approved contractor",
+      explanation:
+        "CSTM Services Ltd currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding.",
+      image: "/images/Family/cstm.webp",
+      focus: "Security Guarding",
+    },
+    {
       name: "SafeContractor",
       status: "Approved",
-      explanation: "Health and safety assessment scheme used across UK contracting.",
+      explanation: "Health and safety assessment scheme. Held by GuardianFM Ltd.",
       image: "/images/Accreditaions/5.webp",
-      focus: "Health & safety",
+      focus: "GuardianFM Ltd · Health & safety",
     },
     {
       name: "Constructionline Platinum",
       status: "Member",
-      explanation: "Procurement and pre-qualification membership recorded in Allied Force Group materials.",
+      explanation: "Procurement and pre-qualification membership. Held by GuardianFM Ltd.",
       image: "/images/Accreditaions/3.webp",
-      focus: "Procurement",
+      focus: "GuardianFM Ltd · Procurement",
     },
     {
       name: "NASDU",
       status: "Approved instructor/trainer",
-      explanation: "Canine security training accreditation shown in existing Allied Force Group materials.",
+      explanation: "Canine security training accreditation. Held by GuardianFM Ltd.",
       image: "/images/Accreditaions/2.webp",
-      focus: "Canine training",
+      focus: "GuardianFM Ltd · Canine training",
     },
   ],
   note: {
     title: "Keeping standards current",
-    text: "We maintain the accreditations relevant to the services we deliver and can provide evidence during tender or onboarding when requested.",
+    text: "Allied Force Group Ltd is not itself an SIA approved contractor. Accreditations are held by the named group companies above. Evidence can be provided during tender or onboarding when requested.",
   },
 };
 

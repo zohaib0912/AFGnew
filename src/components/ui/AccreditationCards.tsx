@@ -16,20 +16,23 @@ function AccreditationCard({
 }) {
   return (
     <article
-      className="flex aspect-[5/3] shrink-0 items-center justify-center rounded-xl border border-border/60 bg-white px-3 py-2 sm:rounded-[1.15rem] sm:px-4 sm:py-3"
+      className="flex aspect-[5/3] shrink-0 flex-col items-center justify-center gap-1.5 rounded-xl border border-border/60 bg-white px-3 py-2 sm:rounded-[1.15rem] sm:px-4 sm:py-3"
       style={{
         width: `calc((100cqi - ${(VISIBLE - 1) * GAP_REM}rem) / ${VISIBLE})`,
       }}
-      title={logo.name}
+      title={`${logo.name} — ${logo.caption}`}
     >
       <Image
         src={logo.src}
         alt={logo.alt}
         width={140}
         height={80}
-        className="max-h-[72%] w-auto max-w-[82%] object-contain"
+        className="max-h-[58%] w-auto max-w-[82%] object-contain"
         sizes="(max-width: 640px) 18vw, 12vw"
       />
+      <p className="line-clamp-2 px-0.5 text-center text-[9px] font-medium leading-tight text-muted sm:text-[10px]">
+        {logo.caption}
+      </p>
     </article>
   );
 }

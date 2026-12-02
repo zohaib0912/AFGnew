@@ -12,7 +12,7 @@ export const heroContent = {
 
 export const ourStory = {
   title: "A group built for estates that cannot afford a gap in service",
-  text: "Allied Force Group brings security, engineering, cleaning and compliance under a single accountable contract. We sit alongside four specialist companies in security delivery, aviation staffing, workforce software and software development — which means the people, the systems and the reporting behind your contract are built in-house rather than subcontracted outward. Scope is written before anyone attends site. Evidence is captured where the work happens. Both parties review the same figures.",
+  text: "Allied Force Group brings security, engineering, cleaning and compliance under a single accountable contract. We sit alongside specialist group companies in security delivery, aviation staffing, workforce software and software development. Allied Force Group Ltd is not itself an SIA approved contractor — licensable security is contracted and delivered by GuardianFM Ltd and CSTM Services Ltd. Scope is written before anyone attends site. Evidence is captured where the work happens. Both parties review the same figures.",
 };
 
 export const services = [
@@ -257,25 +257,25 @@ export const accreditation = {
   eyebrow: "Accreditations",
   titleLead: "Audited against schemes your procurement team",
   titleAccent: "already recognises",
-  text: "Our group of companies holds the following accreditations for the provision of security guarding.",
+  text: "Accreditations held across Allied Force Group companies. SIA Approved Contractor Scheme (ACS) status for Security Guarding is held by GuardianFM Ltd and CSTM Services Ltd — not by Allied Force Group Ltd.",
   logos: [
     {
       src: "/images/Accreditaions/2.webp",
-      alt: "NASDU Approved Instructor/Trainer",
+      alt: "NASDU Approved Instructor/Trainer — GuardianFM Ltd",
       name: "NASDU",
-      caption: "Canine training",
+      caption: "GuardianFM Ltd · Canine training",
     },
     {
       src: "/images/Accreditaions/3.webp",
-      alt: "Constructionline Platinum Member",
+      alt: "Constructionline Platinum Member — GuardianFM Ltd",
       name: "Constructionline",
-      caption: "Procurement",
+      caption: "GuardianFM Ltd · Procurement",
     },
     {
       src: "/images/Accreditaions/5.webp",
-      alt: "SafeContractor Approved",
+      alt: "SafeContractor Approved — GuardianFM Ltd",
       name: "SafeContractor",
-      caption: "Health & safety",
+      caption: "GuardianFM Ltd · Health & safety",
     },
   ],
 };

@@ -6,7 +6,7 @@ export const siteConfig = {
     "Allied Force Group brings security-grade discipline to cleaning, facilities management and maintenance. One accountable team, one contract, with evidence captured at the point of work and reported to you live.",
   phone: "020 7183 9055",
   /** 24/7 emergency / out-of-hours line */
-  phoneAlt: "07822 037416",
+  phoneAlt: "0333 577 9988",
   phoneAltLabel: "24/7 available",
   email: "sales@alliedforcegroup.com",
   supportEmail: "sales@alliedforcegroup.com",

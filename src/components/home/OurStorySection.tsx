@@ -103,13 +103,14 @@ export function OurStorySection() {
             </div>
           </div>
           <motion.a
-            href={telHref(siteConfig.phone)}
+            href={telHref(siteConfig.phoneAlt)}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
             className="inline-flex shrink-0 items-center gap-3 rounded-xl bg-brand-gradient px-8 py-4 font-bold text-white shadow-md transition-opacity hover:opacity-90"
           >
             <Phone className="h-5 w-5" />
-            {siteConfig.phone}
+            {siteConfig.phoneAlt}
+            <span className="text-sm font-semibold opacity-90">{siteConfig.phoneAltLabel}</span>
           </motion.a>
         </div>
       </div>

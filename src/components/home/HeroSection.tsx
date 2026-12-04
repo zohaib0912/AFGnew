@@ -151,11 +151,12 @@ export function HeroSection() {
               <div className="mt-6 flex flex-col items-center justify-center gap-3 text-sm text-white/85 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-5">
                 <span className="text-center">UK coverage from our London headquarters</span>
                 <a
-                  href={telHref(siteConfig.phone)}
+                  href={telHref(siteConfig.phoneAlt)}
                   className="inline-flex items-center gap-2 font-semibold"
                 >
                   <Phone className="h-4 w-4" />
-                  {siteConfig.phone}
+                  {siteConfig.phoneAlt}
+                  <span className="font-medium opacity-90">{siteConfig.phoneAltLabel}</span>
                 </a>
               </div>
             </StaggerItem>

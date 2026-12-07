@@ -80,16 +80,16 @@ export function OurStorySection() {
       </div>
 
       <div className="relative bg-surface py-6">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-6 lg:px-8">
-          <div className="flex items-center gap-4">
+        <div className="mx-auto flex max-w-7xl flex-col items-stretch justify-between gap-5 px-4 sm:flex-row sm:items-center sm:gap-6 sm:px-6 lg:px-8">
+          <div className="flex items-start gap-3 sm:items-center sm:gap-4">
             <motion.div
               animate={{ scale: [1, 1.15, 1] }}
               transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-brand/20 bg-brand/10"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-brand/20 bg-brand/10 sm:h-12 sm:w-12"
             >
               <Radio className="h-5 w-5 text-brand" />
             </motion.div>
-            <div>
+            <div className="min-w-0">
               <p className="font-mono text-xs uppercase tracking-widest text-accent">
                 Live Operations
               </p>
@@ -106,11 +106,13 @@ export function OurStorySection() {
             href={telHref(siteConfig.phoneAlt)}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
-            className="inline-flex shrink-0 items-center gap-3 rounded-xl bg-brand-gradient px-8 py-4 font-bold text-white shadow-md transition-opacity hover:opacity-90"
+            className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-brand-gradient px-5 py-3.5 text-sm font-bold text-white shadow-md transition-opacity hover:opacity-90 sm:w-auto sm:gap-3 sm:px-8 sm:py-4 sm:text-base"
           >
             <Phone className="h-5 w-5" />
             {siteConfig.phoneAlt}
-            <span className="text-sm font-semibold opacity-90">{siteConfig.phoneAltLabel}</span>
+            <span className="text-xs font-semibold opacity-90 sm:text-sm">
+              {siteConfig.phoneAltLabel}
+            </span>
           </motion.a>
         </div>
       </div>

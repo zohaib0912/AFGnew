@@ -86,8 +86,8 @@ export function HeroSection() {
   const reduceMotion = useReducedMotion();
 
   return (
-    <section className="relative overflow-x-clip px-3 pt-24 sm:px-4 sm:pt-28 md:pt-32 lg:px-5">
-      <div className="relative isolate min-h-[min(70svh,630px)] overflow-hidden rounded-[1.25rem] bg-chrome sm:min-h-[calc(100svh-7.5rem)] sm:rounded-[1.75rem] lg:rounded-[2rem]">
+    <section className="relative overflow-x-clip px-0 pt-[5.75rem] sm:px-4 sm:pt-28 md:pt-32 lg:px-5">
+      <div className="relative isolate min-h-[min(72svh,640px)] overflow-hidden rounded-none bg-chrome sm:min-h-[calc(100svh-7.5rem)] sm:rounded-[1.75rem] lg:rounded-[2rem]">
         <div className="absolute inset-0 overflow-hidden rounded-[inherit] bg-chrome">
           <Image
             src={homeHero.image}
@@ -105,7 +105,7 @@ export function HeroSection() {
           className="absolute inset-0 rounded-[inherit]"
           style={{ background: "rgba(11, 31, 58, 0.7)" }}
         />
-        <div className="relative z-10 flex min-h-[min(70svh,630px)] items-center justify-center px-4 py-10 text-center sm:min-h-[calc(100svh-7.5rem)] sm:px-10 sm:py-16 lg:px-16">
+        <div className="relative z-10 flex min-h-[min(72svh,640px)] items-center justify-center px-4 py-12 text-center sm:min-h-[calc(100svh-7.5rem)] sm:px-10 sm:py-16 lg:px-16">
           <Stagger
             className="mx-auto w-full max-w-4xl text-white"
             trigger="load"
@@ -113,12 +113,12 @@ export function HeroSection() {
             delayChildren={0.2}
           >
             <StaggerItem>
-              <p className="mb-4 inline-flex rounded-full border border-white/25 bg-white/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] sm:mb-5 sm:px-4 sm:text-xs">
+              <p className="mb-4 inline-flex max-w-full rounded-full border border-white/25 bg-white/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] sm:mb-5 sm:px-4 sm:text-xs sm:tracking-[0.18em]">
                 {homeHero.eyebrow}
               </p>
             </StaggerItem>
             <StaggerItem>
-              <h1 className="px-1 font-serif text-[1.75rem] font-semibold leading-[1.15] sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl">
+              <h1 className="px-0 font-serif text-[1.65rem] font-semibold leading-[1.18] sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl">
                 {homeHero.titleLead}{" "}
                 <span className="text-accent-light">{homeHero.titleAccent}</span>
               </h1>
@@ -129,11 +129,11 @@ export function HeroSection() {
               </p>
             </StaggerItem>
             <StaggerItem>
-              <div className="mt-6 flex flex-nowrap items-center justify-center gap-2 sm:mt-8 sm:gap-3">
+              <div className="mt-6 flex w-full flex-col items-stretch justify-center gap-2.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
                 <Button
                   href="/request-a-quote"
                   size="sm"
-                  className="whitespace-nowrap sm:px-8 sm:py-3.5 sm:text-base"
+                  className="w-full px-4 sm:w-auto sm:px-8 sm:py-3.5 sm:text-base"
                 >
                   Discuss Your Requirements
                 </Button>
@@ -141,21 +141,23 @@ export function HeroSection() {
                   href="/services"
                   variant="outlineLight"
                   size="sm"
-                  className="whitespace-nowrap sm:px-8 sm:py-3.5 sm:text-base"
+                  className="w-full px-4 sm:w-auto sm:px-8 sm:py-3.5 sm:text-base"
                 >
                   Our Services
                 </Button>
               </div>
             </StaggerItem>
             <StaggerItem>
-              <div className="mt-6 flex flex-col items-center justify-center gap-3 text-sm text-white/85 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-5">
-                <span className="text-center">UK coverage from our London headquarters</span>
+              <div className="mt-6 flex flex-col items-center justify-center gap-2 text-xs text-white/85 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-5 sm:text-sm">
+                <span className="text-center leading-snug">
+                  UK coverage from our London headquarters
+                </span>
                 <a
                   href={telHref(siteConfig.phoneAlt)}
-                  className="inline-flex items-center gap-2 font-semibold"
+                  className="inline-flex flex-wrap items-center justify-center gap-1.5 font-semibold"
                 >
-                  <Phone className="h-4 w-4" />
-                  {siteConfig.phoneAlt}
+                  <Phone className="h-4 w-4 shrink-0" />
+                  <span>{siteConfig.phoneAlt}</span>
                   <span className="font-medium opacity-90">{siteConfig.phoneAltLabel}</span>
                 </a>
               </div>

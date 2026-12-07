@@ -35,11 +35,13 @@ export function PageHero({
   const reduceMotion = useReducedMotion();
 
   return (
-    <section className="overflow-x-clip px-3 pt-24 sm:px-4 sm:pt-28 md:pt-32 lg:px-5">
+    <section className="overflow-x-clip px-0 pt-[5.75rem] sm:px-4 sm:pt-28 md:pt-32 lg:px-5">
       <div
         className={cn(
-          "relative overflow-hidden rounded-[1.25rem] bg-chrome sm:rounded-[1.75rem] lg:rounded-[2rem]",
-          compact ? "min-h-[48vh] py-14 sm:min-h-[52vh] sm:py-16" : "min-h-[58vh] py-16 sm:min-h-[68vh] sm:py-20 md:py-24"
+          "relative overflow-hidden rounded-none bg-chrome sm:rounded-[1.75rem] lg:rounded-[2rem]",
+          compact
+            ? "min-h-[48vh] py-12 sm:min-h-[52vh] sm:py-16"
+            : "min-h-[58vh] py-14 sm:min-h-[68vh] sm:py-20 md:py-24"
         )}
       >
         {image ? (
@@ -102,20 +104,30 @@ export function PageHero({
             </motion.p>
           ) : null}
           <motion.div
-            className="mt-8 flex flex-wrap gap-3"
+            className="mt-7 flex w-full flex-col gap-2.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-3"
             initial={reduceMotion ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.26, ease }}
           >
-            <Button href={primaryCta.href} size="lg">
+            <Button href={primaryCta.href} size="lg" className="w-full sm:w-auto">
               {primaryCta.label}
             </Button>
             {secondaryCta === null ? null : secondaryCta ? (
-              <Button href={secondaryCta.href} variant="outlineLight" size="lg">
+              <Button
+                href={secondaryCta.href}
+                variant="outlineLight"
+                size="lg"
+                className="w-full sm:w-auto"
+              >
                 {secondaryCta.label}
               </Button>
             ) : (
-              <Button href="/contact" variant="outlineLight" size="lg">
+              <Button
+                href="/contact"
+                variant="outlineLight"
+                size="lg"
+                className="w-full sm:w-auto"
+              >
                 Speak to the Team
               </Button>
             )}

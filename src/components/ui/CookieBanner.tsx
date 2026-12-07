@@ -39,7 +39,7 @@ export function CookieBanner() {
   if (!visible) return null;
 
   return (
-    <div className="fixed inset-x-0 bottom-14 z-[70] p-3 sm:p-4 lg:bottom-0">
+    <div className="fixed inset-x-0 bottom-[calc(3.75rem+env(safe-area-inset-bottom))] z-[70] p-3 sm:p-4 lg:bottom-0">
       <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-4 shadow-2xl sm:p-5">
         <h2 className="font-serif text-lg font-semibold text-foreground">
           We value your privacy

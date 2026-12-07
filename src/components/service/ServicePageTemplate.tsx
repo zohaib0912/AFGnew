@@ -87,8 +87,8 @@ export function ServicePageTemplate({
 
   return (
     <>
-      <section className="px-3 pt-28 sm:px-4 sm:pt-32 lg:px-5">
-        <div className="relative min-h-[62vh] overflow-hidden rounded-[1.75rem] bg-chrome py-16 sm:min-h-[68vh] sm:rounded-[2rem] sm:py-20">
+      <section className="overflow-x-clip px-0 pt-[5.75rem] sm:px-4 sm:pt-32 lg:px-5">
+        <div className="relative min-h-[62vh] overflow-hidden rounded-none bg-chrome py-14 sm:min-h-[68vh] sm:rounded-[2rem] sm:py-20">
           {heroImage ? (
             <motion.div
               className="absolute inset-0"
@@ -151,17 +151,22 @@ export function ServicePageTemplate({
               {heroDescription}
             </motion.p>
             <motion.div
-              className="mt-8 flex flex-wrap gap-3"
+              className="mt-7 flex w-full flex-col gap-2.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-3"
               initial={reduceMotion ? false : { opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.26, ease: heroEase }}
             >
-              <Button href="/request-a-quote" size="lg">
+              <Button href="/request-a-quote" size="lg" className="w-full sm:w-auto">
                 Discuss Your Requirements
               </Button>
-              <Button href={telHref(siteConfig.phone)} variant="outlineLight" size="lg">
+              <Button
+                href={telHref(siteConfig.phoneAlt)}
+                variant="outlineLight"
+                size="lg"
+                className="w-full sm:w-auto"
+              >
                 <Phone className="h-4 w-4" />
-                Call {siteConfig.phone}
+                Call {siteConfig.phoneAlt}
               </Button>
             </motion.div>
           </Container>

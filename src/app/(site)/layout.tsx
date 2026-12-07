@@ -11,7 +11,9 @@ export default function SiteLayout({
   return (
     <>
       <Header />
-      <main className="min-w-0 flex-1 overflow-x-clip pb-14 lg:pb-0">{children}</main>
+      <main className="min-w-0 flex-1 overflow-x-clip pb-[calc(3.75rem+env(safe-area-inset-bottom))] lg:pb-0">
+        {children}
+      </main>
       <Footer />
       <StickyCall />
       <MobileStickyCta />

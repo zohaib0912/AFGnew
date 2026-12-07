@@ -37,7 +37,7 @@ export function Logo({
         height={height}
         priority
         className={cn(
-          "h-auto w-auto max-w-[200px] object-contain [transform:translateZ(0)] sm:max-w-[240px] md:max-w-[280px]",
+          "h-auto w-auto max-w-[160px] object-contain [transform:translateZ(0)] sm:max-w-[240px] md:max-w-[280px]",
           blend && !isWhite && "mix-blend-lighten"
         )}
         style={{ height, maxHeight: height, width: "auto" }}

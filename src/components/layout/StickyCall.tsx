@@ -24,19 +24,19 @@ export function StickyCall() {
 
 export function MobileStickyCta() {
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-border bg-background lg:hidden">
+    <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] border-t border-border bg-background pb-[env(safe-area-inset-bottom)] lg:hidden">
       <a
         href={telHref(siteConfig.phoneAlt)}
-        className="flex items-center justify-center gap-2 py-3 text-sm font-semibold text-foreground"
+        className="flex min-w-0 items-center justify-center gap-1.5 px-2 py-3 text-sm font-semibold text-foreground"
       >
-        <Phone className="h-4 w-4" />
+        <Phone className="h-4 w-4 shrink-0" />
         Call
       </a>
       <Link
         href="/request-a-quote"
-        className="bg-accent py-3 text-center text-sm font-semibold text-white"
+        className="flex min-w-0 items-center justify-center bg-accent px-2 py-3 text-center text-xs font-semibold leading-tight text-white sm:text-sm"
       >
-        Discuss Your Requirements
+        <span className="truncate">Get a quote</span>
       </Link>
     </div>
   );

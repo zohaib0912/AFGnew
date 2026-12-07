@@ -33,8 +33,8 @@ export function ResourceDetailContent({ guide }: { guide: ResourceGuide }) {
   return (
     <>
       {/* Hero */}
-      <section className="overflow-x-clip px-3 pt-24 sm:px-4 sm:pt-28 md:pt-32 lg:px-5">
-        <div className="relative overflow-hidden rounded-[1.25rem] bg-chrome sm:rounded-[1.75rem] lg:rounded-[2rem]">
+      <section className="overflow-x-clip px-0 pt-[5.75rem] sm:px-4 sm:pt-28 md:pt-32 lg:px-5">
+        <div className="relative overflow-hidden rounded-none bg-chrome sm:rounded-[1.75rem] lg:rounded-[2rem]">
           <div
             className="pointer-events-none absolute inset-0 opacity-40"
             style={{

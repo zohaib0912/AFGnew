@@ -1,4 +1,3 @@
-import type { CSSProperties } from "react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { accreditation } from "@/data/homepage";
@@ -8,10 +7,8 @@ type AccreditationCardsProps = {
 };
 
 const GAP_REM = 1;
-/** How many cards should fit in the viewport on large screens. */
-const VISIBLE = 3;
 /** Enough repeats so one half of the track always covers the viewport. */
-const MIN_SET_SIZE = 6;
+const MIN_SET_SIZE = 8;
 
 function buildLoopSet(logos: typeof accreditation.logos) {
   if (logos.length === 0) return [];
@@ -26,7 +23,7 @@ function AccreditationCard({
 }) {
   return (
     <article
-      className="flex aspect-[5/3] w-[min(14rem,calc((100cqi-(var(--acc-gaps))*1rem)/var(--acc-visible)))] shrink-0 flex-col items-center justify-center gap-1.5 rounded-xl border border-border/60 bg-white px-3 py-2 sm:rounded-[1.15rem] sm:px-4 sm:py-3"
+      className="flex aspect-[5/3] w-[min(13.5rem,calc((100cqi - (var(--acc-gaps) * 1rem)) / var(--acc-visible)))] shrink-0 flex-col items-center justify-center gap-1.5 rounded-xl border border-border/60 bg-white px-3 py-2 sm:rounded-[1.15rem] sm:px-4 sm:py-3"
       title={`${logo.name} — ${logo.caption}`}
     >
       <Image
@@ -35,7 +32,7 @@ function AccreditationCard({
         width={140}
         height={80}
         className="max-h-[58%] w-auto max-w-[82%] object-contain"
-        sizes="(max-width: 640px) 40vw, 14rem"
+        sizes="(max-width: 640px) 55vw, 14rem"
       />
       <p className="line-clamp-2 px-0.5 text-center text-[9px] font-medium leading-tight text-muted sm:text-[10px]">
         {logo.caption}
@@ -52,19 +49,13 @@ export function AccreditationCards({ className }: AccreditationCardsProps) {
   return (
     <div
       className={cn(
-        "@container relative w-full max-w-full overflow-hidden",
+        "@container relative w-full max-w-full overflow-hidden [--acc-visible:1.6] [--acc-gaps:0.6] sm:[--acc-visible:2.4] sm:[--acc-gaps:1.4] lg:[--acc-visible:3] lg:[--acc-gaps:2]",
         className
       )}
-      style={
-        {
-          "--acc-visible": VISIBLE,
-          "--acc-gaps": VISIBLE - 1,
-        } as CSSProperties
-      }
       aria-label="Accreditations"
     >
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-8 bg-gradient-to-r from-background to-transparent sm:w-12" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-8 bg-gradient-to-l from-background to-transparent sm:w-12" />
+      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-6 bg-gradient-to-r from-background to-transparent sm:w-12" />
+      <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-6 bg-gradient-to-l from-background to-transparent sm:w-12" />
 
       <div
         className="flex w-max max-w-none animate-marquee-rtl will-change-transform motion-reduce:animate-none motion-reduce:w-full motion-reduce:justify-center motion-reduce:flex-wrap"

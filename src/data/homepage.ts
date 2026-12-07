@@ -257,25 +257,25 @@ export const accreditation = {
   eyebrow: "Accreditations",
   titleLead: "Audited against schemes your procurement team",
   titleAccent: "already recognises",
-  text: "Accreditations held across Allied Force Group companies. SIA Approved Contractor Scheme (ACS) status for Security Guarding is held by GuardianFM Ltd and CSTM Services Ltd — not by Allied Force Group Ltd.",
+  text: "Our group of companies held the following accreditations for the provision of security guarding.",
   logos: [
     {
       src: "/images/Accreditaions/2.webp",
       alt: "NASDU Approved Instructor/Trainer — GuardianFM Ltd",
       name: "NASDU",
-      caption: "GuardianFM Ltd · Canine training",
+      caption: "Canine training",
     },
     {
       src: "/images/Accreditaions/3.webp",
       alt: "Constructionline Platinum Member — GuardianFM Ltd",
       name: "Constructionline",
-      caption: "GuardianFM Ltd · Procurement",
+      caption: "Procurement",
     },
     {
       src: "/images/Accreditaions/5.webp",
       alt: "SafeContractor Approved — GuardianFM Ltd",
       name: "SafeContractor",
-      caption: "GuardianFM Ltd · Health & safety",
+      caption: "Health & safety",
     },
   ],
 };

@@ -78,7 +78,7 @@ export const homeServices = [
   },
 ];
 
-export const whyGuardian = {
+export const whyAlliedForce = {
   eyebrow: "Why Allied Force Group",
   title: "Governance you can audit, not just read about",
   description:
@@ -95,7 +95,7 @@ export const whyGuardian = {
     {
       icon: "shield" as const,
       title: "Compliance first",
-      text: "SIA ACS for Security Guarding is held by GuardianFM Ltd and CSTM Services Ltd, with procedures you can audit against.",
+      text: "SIA ACS for Security Guarding is held by CSTM Services Ltd, with procedures you can audit against.",
     },
     {
       icon: "users" as const,
@@ -171,21 +171,10 @@ export const homeTechnology = {
 
 export const groupFamily = {
   eyebrow: "Our group of companies",
-  title: "Five companies behind one contract",
+  title: "Four companies behind one contract",
   description:
-    "Allied Force Group Ltd is not itself an SIA approved contractor. Licensable security services are contracted and delivered by our group companies GuardianFM Ltd and CSTM Services Ltd. Aviation staffing, workforce software and software development also sit inside the group — so rosters, evidence capture and reporting arrive as one system.",
+    "Allied Force Group Ltd is not itself an SIA approved contractor. Licensable security services are contracted and delivered by our group company CSTM Services Ltd. Aviation staffing, workforce software and software development also sit inside the group — so rosters, evidence capture and reporting arrive as one system.",
   companies: [
-    {
-      id: "guardianfm",
-      name: "GuardianFM",
-      badge: "Group security arm",
-      tagline: "SIA ACS — Security Guarding",
-      description:
-        "GuardianFM Limited currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding. Delivers manned guarding, patrols and keyholding within the group.",
-      href: "https://www.guardianfm.co.uk/",
-      logo: "/images/Family/guardianfm.webp",
-      logoAlt: "GuardianFM logo",
-    },
     {
       id: "cstm",
       name: "CSTM Services",

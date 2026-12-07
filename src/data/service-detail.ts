@@ -489,7 +489,7 @@ export const servicesHubSeo = {
     },
     {
       title: "Security as a primary discipline",
-      text: "Licensable security guarding is contracted and delivered by GuardianFM Ltd and CSTM Services Ltd — SIA ACS approved for Security Guarding — alongside hard FM and soft services, not as an afterthought to a cleaning contract.",
+      text: "Licensable security guarding is contracted and delivered by CSTM Services Ltd — SIA ACS approved for Security Guarding — alongside hard FM and soft services, not as an afterthought to a cleaning contract.",
     },
     {
       title: "Evidence at the point of work",

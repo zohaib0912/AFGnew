@@ -71,7 +71,7 @@ export const siteConfig = {
       cta: { label: "Enquire about this region", href: "/contact" },
     },
   ],
-  /** Guardian's terrorism threat-level banner has been retired for AFG. */
+  /** Terrorism threat-level banner has been retired. */
   threatLevelUrl: "",
   threatLevelNotice: "",
   threatLevel: "",

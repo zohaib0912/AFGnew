@@ -7,7 +7,7 @@ export const aboutContent = {
     eyebrow: "About the group",
     title: "A group of specialist companies behind a single contract",
     description:
-      "Licensable security is contracted and delivered by GuardianFM Ltd and CSTM Services Ltd. Aviation staffing, workforce software and software development also sit inside the group — which is why the people, the rosters and the reporting on your contract are coordinated rather than assembled from unrelated subcontractors.",
+      "Licensable security is contracted and delivered by CSTM Services Ltd. Aviation staffing, workforce software and software development also sit inside the group — which is why the people, the rosters and the reporting on your contract are coordinated rather than assembled from unrelated subcontractors.",
     image: media.team,
   },
   whoWeAre: {
@@ -252,14 +252,6 @@ export const accreditationsContent = {
   },
   items: [
     {
-      name: "SIA ACS — GuardianFM Ltd",
-      status: "Approved contractor",
-      explanation:
-        "GuardianFM Limited currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding.",
-      image: "/images/Family/guardianfm.webp",
-      focus: "Security Guarding",
-    },
-    {
       name: "SIA ACS — CSTM Services Ltd",
       status: "Approved contractor",
       explanation:
@@ -270,23 +262,23 @@ export const accreditationsContent = {
     {
       name: "SafeContractor",
       status: "Approved",
-      explanation: "Health and safety assessment scheme. Held by GuardianFM Ltd.",
+      explanation: "Health and safety assessment scheme used across UK contracting.",
       image: "/images/Accreditaions/5.webp",
-      focus: "GuardianFM Ltd · Health & safety",
+      focus: "Health & safety",
     },
     {
       name: "Constructionline Platinum",
       status: "Member",
-      explanation: "Procurement and pre-qualification membership. Held by GuardianFM Ltd.",
+      explanation: "Procurement and pre-qualification membership recorded in group materials.",
       image: "/images/Accreditaions/3.webp",
-      focus: "GuardianFM Ltd · Procurement",
+      focus: "Procurement",
     },
     {
       name: "NASDU",
       status: "Approved instructor/trainer",
-      explanation: "Canine security training accreditation. Held by GuardianFM Ltd.",
+      explanation: "Canine security training accreditation shown in group materials.",
       image: "/images/Accreditaions/2.webp",
-      focus: "GuardianFM Ltd · Canine training",
+      focus: "Canine training",
     },
   ],
   note: {

@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceCard } from "@/components/ui/ServiceCard";
 import { SectorCard } from "@/components/ui/SectorCard";
 import { Accordion } from "@/components/ui/Accordion";
-import { groupFamily, homeFaqs, homeProcess, homeServices, homeTechnology, whyGuardian, accreditation } from "@/data/home";
+import { groupFamily, homeFaqs, homeProcess, homeServices, homeTechnology, whyAlliedForce, accreditation } from "@/data/home";
 import { sectors } from "@/data/sectors";
 import { media } from "@/data/media";
 import { Reveal } from "@/components/motion/Reveal";
@@ -77,23 +77,23 @@ const commitmentIcons = {
   clipboard: ClipboardList,
 };
 
-export function WhyGuardianSection() {
+export function WhyAlliedForceSection() {
   return (
     <section className="overflow-x-clip bg-surface py-16 sm:py-20 lg:py-24">
       <Container>
         <div className="grid items-center gap-10 md:gap-12 lg:grid-cols-2 lg:gap-16">
           <Reveal>
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              {whyGuardian.eyebrow}
+              {whyAlliedForce.eyebrow}
             </p>
             <h2 className="max-w-xl font-serif text-3xl font-semibold tracking-tight text-foreground sm:text-4xl lg:text-[2.6rem] lg:leading-[1.15]">
-              {whyGuardian.title}
+              {whyAlliedForce.title}
             </h2>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-              {whyGuardian.description}
+              {whyAlliedForce.description}
             </p>
             <ul className="mt-8 grid gap-x-8 gap-y-3.5 sm:grid-cols-2">
-              {whyGuardian.checks.map((item, index) => (
+              {whyAlliedForce.checks.map((item, index) => (
                 <Reveal
                   as="li"
                   key={item}
@@ -128,10 +128,10 @@ export function WhyGuardianSection() {
               />
               <div className="relative z-10 flex h-full min-h-[360px] flex-col justify-center p-6 text-white sm:min-h-[420px] sm:p-7 md:min-h-[460px] md:p-10">
                 <h3 className="font-serif text-2xl font-semibold sm:text-3xl">
-                  {whyGuardian.commitmentTitle}
+                  {whyAlliedForce.commitmentTitle}
                 </h3>
                 <ul className="mt-8 space-y-6">
-                  {whyGuardian.commitments.map((item) => {
+                  {whyAlliedForce.commitments.map((item) => {
                     const Icon = commitmentIcons[item.icon];
                     return (
                       <li key={item.title} className="flex gap-4">
@@ -167,7 +167,7 @@ export function GroupFamilySection() {
           description={groupFamily.description}
         />
         <Stagger
-          className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-5"
+          className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4"
           stagger={0.08}
         >
           {groupFamily.companies.map((company) => (

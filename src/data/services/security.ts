@@ -64,7 +64,7 @@ const mannedGuarding: ServiceNode = {
     {
       question: "Why should I choose Allied Force Group for security services?",
       answer:
-        "Scope, cover hours and reporting formats are agreed following a site review — not sold as a generic package. Licensable security is contracted and delivered by GuardianFM Ltd and CSTM Services Ltd (each currently holding SIA ACS status for Security Guarding). Officers are SIA-licensed for the roles they perform and briefed to your site before the first shift.",
+        "Scope, cover hours and reporting formats are agreed following a site review — not sold as a generic package. Licensable security is contracted and delivered by CSTM Services Ltd (currently holding SIA ACS status for Security Guarding). Officers are SIA-licensed for the roles they perform and briefed to your site before the first shift.",
     },
     {
       question: "How do I know if manned guarding is suitable for my business?",
@@ -396,7 +396,7 @@ export const securityHub: ServiceNode = {
     "SIA-licensed officers for guarding, patrols, keyholding and reception security. Delivery arrangements confirmed following a site review.",
   heroTitle: "SIA-licensed officers, briefed to your site before the first shift",
   heroDescription:
-    "Guarding, patrols, keyholding and reception security contracted and delivered by our group companies GuardianFM Ltd and CSTM Services Ltd. Officers are screened, SIA-licensed and briefed on your access rules, escalation routes and reporting format before they attend. Delivery arrangements are confirmed following a site review.",
+    "Guarding, patrols, keyholding and reception security contracted and delivered by our group company CSTM Services Ltd. Officers are screened, SIA-licensed and briefed on your access rules, escalation routes and reporting format before they attend. Delivery arrangements are confirmed following a site review.",
   heroImage: serviceMedia.security.hub,
   planKey: "security",
   offeringsTitle: "How security is delivered across your sites",
@@ -444,7 +444,7 @@ export const securityHub: ServiceNode = {
     {
       question: "Are your officers SIA licensed?",
       answer:
-        "Yes. Officers are SIA-licensed for the roles they perform, and are screened and briefed to your site before attendance. Allied Force Group Ltd is not itself an SIA approved contractor — licensable security is contracted and delivered by GuardianFM Ltd and CSTM Services Ltd, each of which currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding.",
+        "Yes. Officers are SIA-licensed for the roles they perform, and are screened and briefed to your site before attendance. Allied Force Group Ltd is not itself an SIA approved contractor — licensable security is contracted and delivered by CSTM Services Ltd, which currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding.",
     },
     {
       question: "How is cover hours agreed?",

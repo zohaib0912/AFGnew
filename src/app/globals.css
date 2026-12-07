@@ -149,7 +149,7 @@ h3,
 }
 
 .animate-marquee-rtl {
-  animation: marquee-rtl 18s linear infinite;
+  animation: marquee-rtl 28s linear infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -7,7 +7,7 @@ export type NavItem = {
 
 /**
  * Top-level IA matches alliedforcegroup.com.
- * Guardian mega-menu mechanism is kept for Services / Coverage / Insights.
+ * Mega-menu mechanism is kept for Services / Coverage / Insights.
  */
 export const mainNav: NavItem[] = [
   {

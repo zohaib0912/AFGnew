@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Button } from "./Button";
 
-const STORAGE_KEY = "guardian-cookie-consent";
+const STORAGE_KEY = "afg-cookie-consent";
 
 type Consent = {
   necessary: true;

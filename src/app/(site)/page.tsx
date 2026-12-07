@@ -8,7 +8,7 @@ import {
   SectorsPreview,
   TechnologyPreview,
   TrustStrip,
-  WhyGuardianSection,
+  WhyAlliedForceSection,
 } from "@/components/home/HomeSections";
 import { OurStorySection } from "@/components/home/OurStorySection";
 import { CTABand } from "@/components/ui/CTABand";
@@ -27,7 +27,7 @@ export default function HomePage() {
       <TrustStrip />
       <OurStorySection />
       <ServicesPreview />
-      <WhyGuardianSection />
+      <WhyAlliedForceSection />
       <GroupFamilySection />
       <SectorsPreview />
       <ApproachSection />

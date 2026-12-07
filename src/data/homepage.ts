@@ -12,7 +12,7 @@ export const heroContent = {
 
 export const ourStory = {
   title: "A group built for estates that cannot afford a gap in service",
-  text: "Allied Force Group brings security, engineering, cleaning and compliance under a single accountable contract. We sit alongside specialist group companies in security delivery, aviation staffing, workforce software and software development. Allied Force Group Ltd is not itself an SIA approved contractor — licensable security is contracted and delivered by GuardianFM Ltd and CSTM Services Ltd. Scope is written before anyone attends site. Evidence is captured where the work happens. Both parties review the same figures.",
+  text: "Allied Force Group brings security, engineering, cleaning and compliance under a single accountable contract. We sit alongside specialist group companies in security delivery, aviation staffing, workforce software and software development. Allied Force Group Ltd is not itself an SIA approved contractor — licensable security is contracted and delivered by CSTM Services Ltd. Scope is written before anyone attends site. Evidence is captured where the work happens. Both parties review the same figures.",
 };
 
 export const services = [
@@ -40,8 +40,8 @@ export const services = [
 ];
 
 export const brandStatement = {
-  lines: ["We Are", "Guardian", "Facility", "Management"],
-  text: "We're Guardian Facility Management — the quality provider of facilities management services designed to offer bespoke solutions to their customers. From security and cleaning, to the concierge and property support, our services are designed to keep your work environment safe, clean, and efficient. As experts in the field of commercial facilities management, we work with businesses nationwide to maintain a professional, welcoming and well-managed space.",
+  lines: ["We Are", "Allied", "Force", "Group"],
+  text: "We're Allied Force Group — the quality provider of facilities management services designed to offer bespoke solutions to their customers. From security and cleaning, to the concierge and property support, our services are designed to keep your work environment safe, clean, and efficient. As experts in the field of commercial facilities management, we work with businesses nationwide to maintain a professional, welcoming and well-managed space.",
 };
 
 export const sectors = [
@@ -257,23 +257,23 @@ export const accreditation = {
   eyebrow: "Accreditations",
   titleLead: "Audited against schemes your procurement team",
   titleAccent: "already recognises",
-  text: "Our group of companies held the following accreditations for the provision of security guarding.",
+  text: "Our group of companies holds the following accreditations for the provision of security guarding.",
   logos: [
     {
       src: "/images/Accreditaions/2.webp",
-      alt: "NASDU Approved Instructor/Trainer — GuardianFM Ltd",
+      alt: "NASDU Approved Instructor/Trainer",
       name: "NASDU",
       caption: "Canine training",
     },
     {
       src: "/images/Accreditaions/3.webp",
-      alt: "Constructionline Platinum Member — GuardianFM Ltd",
+      alt: "Constructionline Platinum Member",
       name: "Constructionline",
       caption: "Procurement",
     },
     {
       src: "/images/Accreditaions/5.webp",
-      alt: "SafeContractor Approved — GuardianFM Ltd",
+      alt: "SafeContractor Approved",
       name: "SafeContractor",
       caption: "Health & safety",
     },

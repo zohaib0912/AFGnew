@@ -119,18 +119,13 @@ export function ServiceWhyChooseSection({
                       className="object-cover transition-transform duration-700 ease-out hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-                    <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-4 sm:p-5">
-                      <div>
-                        <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/75">
-                          Allied Force Group
-                        </p>
-                        <p className="mt-1 text-sm font-semibold text-white sm:text-base">
-                          Trusted facilities management partner
-                        </p>
-                      </div>
-                      <span className="shrink-0 rounded-full bg-white px-3 py-1.5 text-xs font-bold text-accent shadow-sm">
-                        SIA-licensed
-                      </span>
+                    <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
+                      <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/75">
+                        Allied Force Group
+                      </p>
+                      <p className="mt-1 text-sm font-semibold text-white sm:text-base">
+                        Trusted facilities management partner
+                      </p>
                     </div>
                   </motion.div>
 

@@ -2,47 +2,12 @@
 
 import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
-import {
-  Award,
-  ClipboardList,
-  Shield,
-  Sparkles,
-  Users,
-  type LucideIcon,
-} from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
-import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import type { ServiceNode } from "@/data/services/types";
 import { whyChooseImageSets } from "@/data/services/offering-images";
-import { confirmation } from "@/data/confirmation";
 import { sanitizePublicCopy } from "@/lib/public-copy";
-import { cn } from "@/lib/utils";
-
-type Highlight = { icon: LucideIcon; label: string };
-
-/** Confirmed highlights only — no 24/7 or unconfirmed coverage/years claims. */
-const planHighlights: Record<string, Highlight[]> = {
-  cleaning: [
-    { icon: ClipboardList, label: "Written task specification" },
-    { icon: Award, label: "Planned audit cycles" },
-    { icon: Sparkles, label: "Remedials tracked to closure" },
-    { icon: Users, label: "Segregated waste handling" },
-  ],
-  security: [
-    { icon: Shield, label: "SIA-licensed officers" },
-    { icon: Award, label: "Written assignment instructions" },
-    { icon: ClipboardList, label: "Site-specific procedures" },
-    { icon: Users, label: "Dedicated account management" },
-  ],
-  concierge: [
-    { icon: Users, label: "Professional front-of-house" },
-    { icon: ClipboardList, label: "Visitor management" },
-    { icon: Shield, label: "Security-aware staff" },
-    { icon: Award, label: "Audit trail at the desk" },
-  ],
-};
 
 type ServiceWhyChooseSectionProps = {
   whyChoose: NonNullable<ServiceNode["whyChoose"]>;
@@ -58,7 +23,6 @@ export function ServiceWhyChooseSection({
   const reduceMotion = useReducedMotion();
   const [primary, secondary, tertiary] =
     whyChooseImageSets[planKey] ?? whyChooseImageSets.cleaning;
-  const highlights = planHighlights[planKey] ?? planHighlights.cleaning;
   const eyebrow = sanitizePublicCopy(whyChoose.eyebrow) || "Why Choose Allied Force Group";
   const title = sanitizePublicCopy(whyChoose.title);
   const text = sanitizePublicCopy(whyChoose.text);
@@ -81,21 +45,6 @@ export function ServiceWhyChooseSection({
                     {text}
                   </p>
                 </Reveal>
-
-                <Stagger className="mt-8 grid gap-3 sm:grid-cols-2" stagger={0.07} delayChildren={0.12}>
-                  {highlights.map((item) => (
-                    <StaggerItem key={item.label}>
-                      <div className="flex items-center gap-3 rounded-xl border border-border bg-surface px-4 py-3 transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-0.5 hover:border-accent/25 hover:shadow-sm">
-                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-accent/10 text-accent transition-colors duration-300 group-hover:bg-accent/15">
-                          <item.icon className="h-4 w-4" />
-                        </span>
-                        <span className="text-sm font-medium text-foreground">
-                          {item.label}
-                        </span>
-                      </div>
-                    </StaggerItem>
-                  ))}
-                </Stagger>
 
                 <Reveal delay={0.28} distance={16} className="mt-8">
                   <Button href="/request-a-quote">Get a Free Quote</Button>
@@ -124,7 +73,7 @@ export function ServiceWhyChooseSection({
                         Allied Force Group
                       </p>
                       <p className="mt-1 text-sm font-semibold text-white sm:text-base">
-                        Trusted facilities management partner
+                        A full facilities management company based in London
                       </p>
                     </div>
                   </motion.div>
@@ -150,10 +99,7 @@ export function ServiceWhyChooseSection({
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, amount: 0.3 }}
                     transition={{ duration: 0.5, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
-                    className={cn(
-                      "relative col-span-5 row-span-3 overflow-hidden rounded-2xl",
-                      !confirmation.yearsClaimLive && "bg-brand"
-                    )}
+                    className="relative col-span-5 row-span-3 overflow-hidden rounded-2xl bg-brand"
                   >
                     <Image
                       src={tertiary}
@@ -164,21 +110,10 @@ export function ServiceWhyChooseSection({
                     />
                     <div className="absolute inset-0 bg-brand-gradient opacity-85 mix-blend-multiply" />
                     <div className="absolute inset-0 flex flex-col items-center justify-center p-4 text-center">
-                      {confirmation.yearsClaimLive ? (
-                        <>
-                          <p className="text-3xl font-bold text-white sm:text-4xl">15+</p>
-                          <p className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-white/90">
-                            Years Experience
-                          </p>
-                        </>
-                      ) : (
-                        <>
-                          <p className="text-2xl font-bold text-white sm:text-3xl">SIA</p>
-                          <p className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-white/90">
-                            Licensed officers
-                          </p>
-                        </>
-                      )}
+                      <p className="text-3xl font-bold text-white sm:text-4xl">6</p>
+                      <p className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-white/90">
+                        Services
+                      </p>
                     </div>
                   </motion.div>
                 </div>

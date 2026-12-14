@@ -89,7 +89,7 @@ export const cleaningHub: ServiceNode = {
       },
       {
         title: "What to have ready when you ask for a quote",
-        text: "You don't need a finished specification to start. Useful details are the building's address, type and rough size, how many people use it and when it is busy, who cleans it now and when that contract ends, and your current cleaning specification if you have one. Call 0333 577 9988 or use our request a quote form.",
+        text: "To get a quote for Soft services, send us the building's details, how it is used day to day and who cleans it now. You don't need a finished specification to start, because a specification can be written from these details. Useful details are the building's address, type and rough size, how many people use it and when it is busy, who cleans it now and when that contract ends, and your current cleaning specification if you have one. Call 0333 577 9988 or use our request a quote form.",
       },
     ],
   },

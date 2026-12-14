@@ -7,6 +7,7 @@ import { FuturisticHeading } from "@/components/ui/FuturisticHeading";
 import { accreditation } from "@/data/homepage";
 
 export function AccreditationSection() {
+  if (accreditation.logos.length === 0) return null;
   return (
     <section className="relative overflow-hidden border-y border-border bg-white py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

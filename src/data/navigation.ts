@@ -71,12 +71,12 @@ export const mainNav: NavItem[] = [
       {
         label: "UK coverage",
         href: "/areas",
-        description: "Ten regions under one contract and one point of contact",
+        description: "Where Allied Force Group works",
       },
       {
         label: "Global locations",
         href: "/locations",
-        description: "London HQ with offices in Frankfurt and New York",
+        description: "Our London office",
       },
     ],
   },

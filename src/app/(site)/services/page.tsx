@@ -19,74 +19,45 @@ const catalogue = [
   {
     number: "01",
     title: "Integrated FM",
-    subtitle: "One contract, one team",
-    description:
-      "Engineering, site services and security managed together, with a single point of contact, one reporting pack and a shared escalation route.",
+    subtitle: "Services brought together",
+    description: "Our service lines brought together and run by the same team.",
     href: "/services/integrated-facilities-management",
   },
   {
     number: "02",
     title: "Hard FM",
-    subtitle: "Mechanical, electrical & fabric",
-    description:
-      "Planned and reactive maintenance across HVAC, power, plumbing, fabric and fire and life-safety support, recorded against the asset register.",
+    subtitle: "The building and its systems",
+    description: "The building itself: its fabric and the systems that keep it running.",
     href: "/services/hard-fm",
   },
   {
     number: "03",
     title: "Soft services",
-    subtitle: "Cleaning, waste & presentation",
-    description:
-      "Daily and periodic cleaning, hygiene, front of house, grounds and segregated waste handling, delivered to a written specification.",
+    subtitle: "Cleaning and day-to-day services",
+    description: "The day-to-day services that keep a building clean and pleasant to use.",
     href: "/services/cleaning",
   },
   {
     number: "04",
-    title: "Security personnel",
-    subtitle: "Guarding, patrols & keyholding",
-    description:
-      "SIA-licensed officers for guarding, patrols, keyholding and reception security. Delivery arrangements confirmed following site review.",
-    href: "/services/security",
-  },
-  {
-    number: "05",
-    title: "Security systems",
-    subtitle: "CCTV, access control & alarms",
-    description:
-      "Systems delivered alongside personnel under one reporting pack so incidents are not split across suppliers.",
-    href: "/services/security-systems",
-  },
-  {
-    number: "06",
     title: "Water compliance",
-    subtitle: "Legionella & water hygiene",
-    description:
-      "Risk assessment, monitoring and record-keeping with evidence captured at the point of work.",
+    subtitle: "Water hygiene and records",
+    description: "Water hygiene for your building's water systems, and the records that go with it.",
     href: "/services/water-compliance",
   },
   {
-    number: "07",
+    number: "05",
     title: "Vacant property management",
-    subtitle: "Inspect, secure, handback",
-    description:
-      "Empty buildings inspected, secured, maintained and prepared for handback with photographic evidence at every visit.",
+    subtitle: "Looking after empty buildings",
+    description: "Looking after buildings while they are empty.",
     href: "/services/vacant-property-management",
   },
   {
-    number: "08",
+    number: "06",
     title: "Sustainability and energy",
-    subtitle: "Responsible delivery",
-    description:
-      "Energy efficiency and responsible delivery reporting aligned to your estate and procurement requirements.",
+    subtitle: "Energy use and reporting",
+    description: "Help with how your building uses energy and what you report about it.",
     href: "/services/consultancy",
   },
-];
-
-const process = [
-  { title: "Survey", text: "Site review, scope and written specification before mobilisation." },
-  { title: "Mobilise", text: "Inductions, access planning and named account contact go live." },
-  { title: "Operate", text: "Evidence captured at the point of work and reported in one pack." },
-  { title: "Review", text: "Structured reviews against the plan we agreed with you." },
 ];
 
 export default function ServicesPage() {
@@ -98,7 +69,7 @@ export default function ServicesPage() {
         description={servicesHubSeo.description}
         image={media.facilities}
         breadcrumbs={[{ label: "Services", href: "/services" }]}
-        secondaryCta={{ label: "Explore sectors", href: "/sectors" }}
+        secondaryCta={{ label: "Request a quote", href: "/request-a-quote" }}
       />
 
       <section className="bg-background py-16 sm:py-20">
@@ -123,14 +94,14 @@ export default function ServicesPage() {
         <Container className="relative">
           <Reveal className="mb-10 max-w-3xl">
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              Eight service families
+              Six services
             </p>
             <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              The eight service families
+              The six services
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
-              Each family has its own page setting out what is included. Take one line or
-              combine them under integrated management.
+              Each service has its own page. Take one on its own or combine them under
+              Integrated FM.
             </p>
           </Reveal>
           <Stagger className="grid gap-5 sm:grid-cols-2" stagger={0.07}>
@@ -167,7 +138,7 @@ export default function ServicesPage() {
         <Container>
           <Reveal className="mb-10 max-w-3xl">
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              Why this catalogue
+              Why one facilities team
             </p>
             <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
               {servicesHubSeo.whyHeading}
@@ -190,36 +161,10 @@ export default function ServicesPage() {
       </section>
 
       <section className="bg-surface py-16 sm:py-20">
-        <Container>
-          <Reveal className="mb-10 max-w-3xl">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              How we deliver
-            </p>
-            <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              Survey → Mobilise → Operate → Review
-            </h2>
-          </Reveal>
-          <Stagger className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" stagger={0.07}>
-            {process.map((step, index) => (
-              <StaggerItem key={step.title}>
-                <article className="rounded-2xl border border-border/80 bg-card p-5">
-                  <span className="text-xs font-bold text-accent">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <h3 className="mt-2 text-lg font-semibold text-foreground">{step.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">{step.text}</p>
-                </article>
-              </StaggerItem>
-            ))}
-          </Stagger>
-        </Container>
-      </section>
-
-      <section className="bg-background py-16 sm:py-20">
         <Container className="max-w-3xl">
           <Reveal>
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              For estates and procurement
+              Your building
             </p>
             <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
               {servicesHubSeo.seoArticleHeading}
@@ -234,8 +179,8 @@ export default function ServicesPage() {
       </section>
 
       <CTABand
-        title="Tell us what your estate needs. We will tell you what it actually requires."
-        buttonText="Discuss your requirements"
+        title="Tell us about your building"
+        buttonText="Request a quote"
         buttonHref="/request-a-quote"
         variant="accent"
       />

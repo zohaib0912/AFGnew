@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/seo";
 
 type Crumb = { label: string; href: string };
 
@@ -13,6 +15,13 @@ export function Breadcrumbs({
   className?: string;
 }) {
   return (
+    <>
+    <JsonLd
+      data={breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        ...items.map((item) => ({ name: item.label, path: item.href })),
+      ])}
+    />
     <nav aria-label="Breadcrumb" className={className}>
       <ol
         className={cn(
@@ -50,5 +59,6 @@ export function Breadcrumbs({
         })}
       </ol>
     </nav>
+    </>
   );
 }

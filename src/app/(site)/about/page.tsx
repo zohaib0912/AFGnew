@@ -4,7 +4,7 @@ import { AboutPageContent } from "@/components/about/AboutPageContent";
 export const metadata: Metadata = {
   title: "About Allied Force Group",
   description:
-    "A group of specialist companies behind a single contract — security delivery via CSTM Services Ltd, plus aviation staffing, workforce software and software development.",
+    "Allied Force Group is a full facilities management company based in London, with six services and a group of companies that includes CSTM Services Ltd for security.",
   alternates: { canonical: "/about" },
 };
 

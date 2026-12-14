@@ -40,7 +40,7 @@ export const resourceGuides: ResourceGuide[] = [
           "Staff transfer consultation opened and timetable agreed",
           "Screening files reviewed and gaps listed with owners",
           "Site inductions booked for every person due to attend",
-          "Named contact for each service confirmed in writing",
+          "Who to contact for each service confirmed in writing",
           "Escalation route and out-of-hours arrangements agreed",
         ],
       },
@@ -48,7 +48,7 @@ export const resourceGuides: ResourceGuide[] = [
         title: "Data and assets",
         items: [
           "Asset verification survey scheduled",
-          "Plant tagged, photographed and loaded into the CAFM asset register with a frequency",
+          "Plant tagged, photographed and loaded into the asset register with a frequency",
           "PPM and statutory tasks mapped to SFG20-aligned schedules where they apply",
           "Existing open works and defects transferred with dates",
           "Historic records requested from the outgoing provider",
@@ -59,7 +59,7 @@ export const resourceGuides: ResourceGuide[] = [
         items: [
           "Permit-to-work, RAMS, escort and induction requirements documented",
           "Keys, fobs and access credentials issued and logged",
-          "CAFM helpdesk configured with site, priority and contact data",
+          "Helpdesk system configured with site, priority and contact data",
           "Report format agreed with the client",
           "Parallel running period and cut-over date confirmed",
         ],
@@ -244,7 +244,7 @@ export const resourceGuides: ResourceGuide[] = [
     summary:
       "The recurring compliance activities a typical occupied building carries through a year.",
     intro:
-      "This is an outline calendar for planning purposes; PPM task content is normally built from SFG20-aligned schedules and recorded in CAFM alongside the statutory logbooks. The obligations that apply to a specific building depend on its use, plant and occupancy, and are confirmed following a site review.",
+      "This is an outline calendar for planning purposes; PPM task content is normally built from SFG20-aligned schedules and recorded in an asset register alongside the statutory logbooks. The obligations that apply to a specific building depend on its use, plant and occupancy, and are confirmed following a site review.",
     sections: [
       {
         title: "Frequent",

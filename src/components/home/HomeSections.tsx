@@ -16,6 +16,7 @@ import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 export { HeroSection } from "@/components/home/HeroSection";
 
 export function TrustStrip() {
+  if (accreditation.logos.length === 0) return null;
   return (
     <section className="relative overflow-x-clip py-10 sm:py-12 lg:py-14">
       <div
@@ -50,11 +51,11 @@ export function ServicesPreview() {
       <Container>
         <SectionHeading
           eyebrow="Our Services"
-          title="Eight disciplines. One contract. One reporting pack."
-          description="Engineering, security, cleaning and statutory compliance managed as a single relationship — so an incident never falls between two suppliers."
+          title="One facilities team. Six services."
+          description="Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management and Sustainability and energy. Take one service, or bring several together."
         />
-        <Stagger className="grid gap-5 sm:gap-6 sm:grid-cols-2 xl:grid-cols-4" stagger={0.08}>
-          {homeServices.slice(0, 4).map((service) => (
+        <Stagger className="grid gap-5 sm:gap-6 sm:grid-cols-2 xl:grid-cols-3" stagger={0.08}>
+          {homeServices.map((service) => (
             <StaggerItem key={service.href} className="h-full min-w-0">
               <ServiceCard {...service} />
             </StaggerItem>
@@ -224,6 +225,7 @@ export function GroupFamilySection() {
 }
 
 export function SectorsPreview() {
+  if (sectors.length === 0) return null;
   return (
     <section className="overflow-x-clip bg-background py-16 sm:py-20">
       <Container>
@@ -270,7 +272,7 @@ export function ApproachSection() {
             <SectionHeading
               eyebrow="Our Approach"
               title="From first conversation to ongoing management"
-              description="A straightforward four-step process used across security, cleaning and reception contracts."
+              description="Four steps from your first message to the services you choose."
             />
             <ol className="space-y-5">
               {homeProcess.map((step, index) => (
@@ -315,7 +317,7 @@ export function TechnologyPreview() {
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(ellipse at 12% 0%, rgba(11, 31, 58, 0.07), transparent 46%), radial-gradient(ellipse at 92% 100%, rgba(30, 111, 217, 0.10), transparent 52%)",
+            "radial-gradient(ellipse at 12% 0%, rgba(11, 31, 58, 0.07), transparent 46%), radial-gradient(ellipse at 92% 100%, rgba(30, 111, 217, 0.10), transparent 52%)"
         }}
       />
       <Container className="relative">
@@ -407,8 +409,7 @@ export function HomeFaqSection() {
             Questions procurement teams ask first
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-muted">
-            Straight answers about services, quotes and how we work. Coverage and
-            hours are agreed in your service plan.
+            Straight answers about our services, quotes and how we work.
           </p>
         </Reveal>
         <Reveal delay={0.1}>

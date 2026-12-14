@@ -194,30 +194,32 @@ export function AboutPageContent() {
         </Container>
       </section>
 
-      <section className="relative overflow-hidden py-16 sm:py-20">
-        <div
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background:
-              "radial-gradient(ellipse at 88% 100%, rgba(30, 111, 217, 0.10), transparent 52%), radial-gradient(ellipse at 8% 0%, rgba(11, 31, 58, 0.07), transparent 46%)",
-          }}
-        />
-        <Container className="relative">
-          <Reveal className="mx-auto mb-12 max-w-3xl text-center">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              {accreditation.eyebrow}
-            </p>
-            <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              {accreditation.titleLead}{" "}
-              <span className="text-accent">{accreditation.titleAccent}</span>
-            </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-              {accreditation.text}
-            </p>
-          </Reveal>
-          <AccreditationCards />
-        </Container>
-      </section>
+      {accreditation.logos.length > 0 ? (
+        <section className="relative overflow-hidden py-16 sm:py-20">
+          <div
+            className="pointer-events-none absolute inset-0"
+            style={{
+              background:
+                "radial-gradient(ellipse at 88% 100%, rgba(30, 111, 217, 0.10), transparent 52%), radial-gradient(ellipse at 8% 0%, rgba(11, 31, 58, 0.07), transparent 46%)",
+            }}
+          />
+          <Container className="relative">
+            <Reveal className="mx-auto mb-12 max-w-3xl text-center">
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+                {accreditation.eyebrow}
+              </p>
+              <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
+                {accreditation.titleLead}{" "}
+                <span className="text-accent">{accreditation.titleAccent}</span>
+              </h2>
+              <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
+                {accreditation.text}
+              </p>
+            </Reveal>
+            <AccreditationCards />
+          </Container>
+        </section>
+      ) : null}
 
       <section className="bg-surface py-16 sm:py-20">
         <Container>

@@ -63,11 +63,11 @@ export const postsB: Omit<BlogPost, "readingMinutes">[] = [
     publishedAt: "2026-06-16",
     image: media.technology,
     imageAlt: "Facilities operative capturing site evidence on a tablet",
-    seoTitle: "Facilities Management Technology and CAFM Evidence UK",
+    seoTitle: "Facilities Management Technology and Site Evidence UK",
     body: [
       {
         type: "p",
-        text: "Facilities technology projects fail when software is bought for dashboards instead of site behaviour. Useful FM tech reduces chasing, timestamps work against assets, and gives estates leaders one reporting line across cleaning, security and maintenance.",
+        text: "Facilities technology projects fail when software is bought for dashboards instead of site behaviour. Useful FM tech reduces chasing, timestamps work against assets, and gives estates leaders one place to see site records.",
       },
       {
         type: "h2",
@@ -96,7 +96,7 @@ export const postsB: Omit<BlogPost, "readingMinutes">[] = [
       },
       {
         type: "p",
-        text: "Technology amplifies a clear scope. Without written frequencies, escalation routes and trained users, CAFM becomes shelfware. Specify the operating model, then choose tools that fit how your sites actually run.",
+        text: "Technology amplifies a clear scope. Without written frequencies, escalation routes and trained users, facilities software becomes shelfware. Specify the operating model, then choose tools that fit how your sites actually run.",
       },
       {
         type: "p",

@@ -4,7 +4,7 @@ import { homeTechnology } from "./home";
 export const aboutContent = {
   hero: {
     eyebrow: "About the group",
-    title: "A full facilities management company based in London",
+    title: "About Allied Force Group",
     description:
       "Allied Force Group is a full facilities management company based in London. One facilities team for your building. Security is available as an add-on through CSTM Services.",
     image: media.team,
@@ -12,7 +12,7 @@ export const aboutContent = {
   whoWeAre: {
     eyebrow: "Who we are",
     title: "One facilities team for your building",
-    text: "Allied Force Group is a full facilities management company based in London. We offer six services: Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy.",
+    text: "Allied Force Group is a full facilities management company based in London. We offer six services: Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy. Security is available as an add-on through CSTM Services. One facilities team for your building.",
     points: [
       "Six services, taken on their own or together",
       "Based at 167-169 Great Portland Street, London W1W 5PF",
@@ -34,10 +34,6 @@ export const aboutContent = {
         title: "Practical standards",
         text: "Procedures and briefings that match each building, not a generic template.",
       },
-      {
-        title: "Long-term partnership",
-        text: "We aim to stay with clients over the long term.",
-      },
     ],
   },
   missionVision: {
@@ -52,20 +48,16 @@ export const aboutContent = {
   },
   values: [
     {
-      title: "Integrity",
-      text: "We say what happened, including when it did not go to plan.",
+      title: "Plain dealing",
+      text: "We tell you clearly what each service covers for your building.",
     },
     {
-      title: "Quality",
-      text: "Trained teams, defined procedures and regular management oversight.",
+      title: "Clear scope",
+      text: "We agree what we'll do before work starts.",
     },
     {
-      title: "Reliability",
-      text: "Long-term client relationships built on consistent day-to-day service.",
-    },
-    {
-      title: "Professionalism",
-      text: "Staff who represent your building well.",
+      title: "Easy to reach",
+      text: "Call 0333 577 9988 or send us a message.",
     },
   ],
   howWeWork: {

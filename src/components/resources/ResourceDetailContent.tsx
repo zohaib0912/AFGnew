@@ -264,7 +264,7 @@ export function ResourceDetailContent({ guide }: { guide: ResourceGuide }) {
               href="/resources"
               className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:underline"
             >
-              View all
+              All guides and checklists
               <ArrowRight className="h-4 w-4" />
             </Link>
           </Reveal>
@@ -292,7 +292,7 @@ export function ResourceDetailContent({ guide }: { guide: ResourceGuide }) {
                     {item.summary}
                   </p>
                   <span className="relative mt-5 inline-flex items-center gap-2 text-sm font-semibold text-accent">
-                    Open
+                    Read the {item.title.charAt(0).toLowerCase() + item.title.slice(1)}
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </span>
                 </Link>

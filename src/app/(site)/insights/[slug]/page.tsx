@@ -91,7 +91,7 @@ export default async function InsightPostPage({ params }: PageProps) {
           <div className="mt-14 flex flex-wrap gap-3 border-t border-border pt-10">
             <Button href="/contact">Discuss your requirements</Button>
             <Button href="/insights" variant="outline">
-              View all articles
+              All facilities management insights
             </Button>
           </div>
         </Container>

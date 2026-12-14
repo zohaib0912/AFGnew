@@ -12,11 +12,11 @@ import {
 } from "@/components/home/HomeSections";
 import { OurStorySection } from "@/components/home/OurStorySection";
 import { CTABand } from "@/components/ui/CTABand";
-import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Facilities Management UK",
-  description: siteConfig.description,
+  description:
+    "Allied Force Group is a full facilities management company based in London. One facilities team for your building, from Integrated FM to Water compliance.",
   alternates: { canonical: "/" },
 };
 

@@ -16,7 +16,7 @@ export const postsA: Omit<BlogPost, "readingMinutes">[] = [
     body: [
       {
         type: "p",
-        text: "Mobilising a facilities management contract across several UK sites fails for the same reasons every time: people are not ready, asset data is incomplete, and access is unclear on day one. Buyers looking for multi-site FM mobilisation need a sequence that protects service continuity, not a launch date and hope.",
+        text: "Mobilising a facilities management contract across several sites fails for the same reasons every time: people are not ready, asset data is incomplete, and access is unclear on day one. Buyers looking for multi-site FM mobilisation need a sequence that protects service continuity, not a launch date and hope.",
       },
       {
         type: "h2",
@@ -24,7 +24,7 @@ export const postsA: Omit<BlogPost, "readingMinutes">[] = [
       },
       {
         type: "p",
-        text: "Screening, inductions and a named contact for each service should be finished before the first shift. If TUPE applies, consultation timelines sit on the critical path. Estates teams that skip this step usually invent temporary cover that never becomes temporary.",
+        text: "Screening and inductions should be finished before the first shift. If TUPE applies, consultation timelines sit on the critical path. Estates teams that skip this step usually invent temporary cover that never becomes temporary.",
       },
       {
         type: "ul",
@@ -41,7 +41,7 @@ export const postsA: Omit<BlogPost, "readingMinutes">[] = [
       },
       {
         type: "p",
-        text: "A multi-site PPM plan is only as good as the asset register behind it. Schedule verification surveys early, map statutory tasks to agreed frequencies, and transfer open defects with dates. CAFM configuration belongs in mobilisation, not week three.",
+        text: "A multi-site PPM plan is only as good as the asset register behind it. Schedule verification surveys early, map statutory tasks to agreed frequencies, and transfer open defects with dates. Setting up the asset-register software belongs in mobilisation, not week three.",
       },
       {
         type: "h2",
@@ -202,7 +202,7 @@ export const postsA: Omit<BlogPost, "readingMinutes">[] = [
       },
       {
         type: "p",
-        text: "Access hours, storage, waste streams and cover for holidays belong in the specification. Those details decide whether the quoted hours are real. A clear cleaning SLAs document also makes monthly reviews shorter and less contentious.",
+        text: "Access hours, storage, waste streams and cover for holidays belong in the specification. Those details decide whether the quoted hours are real. A clear cleaning specification also makes monthly reviews shorter and less contentious.",
       },
       {
         type: "p",

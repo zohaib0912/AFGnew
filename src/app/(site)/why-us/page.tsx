@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { ApproachPageContent } from "@/components/about/ApproachPageContent";
 
 export const metadata: Metadata = {
-  title: "Why us",
+  title: "Why choose Allied Force Group",
   description:
-    "Why choose Allied Force Group: a full facilities management company based in London, with six services and one facilities team for your building.",
+    "Why building managers talk to Allied Force Group: six facilities management services, one facilities team for your building, and a simple way to get a quote.",
   alternates: { canonical: "/why-us" },
 };
 

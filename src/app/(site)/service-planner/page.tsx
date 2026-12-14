@@ -5,25 +5,22 @@ import { ServicePlanForm } from "@/components/forms/ServicePlanForm";
 import { media } from "@/data/media";
 
 export const metadata: Metadata = {
-  title: "Service planner",
+  title: "Plan your facilities services",
   description:
-    "Tell us about your building and the services you want to look at. Allied Force Group will talk it through with you.",
+    "Tell Allied Force Group about your building and the facilities services you're thinking about, and we'll get in touch to talk it through.",
   alternates: { canonical: "/service-planner" },
+  robots: { index: false, follow: true },
 };
 
 export default function ServicePlannerPage() {
   return (
     <>
       <PageHero
-        eyebrow="Services"
-        title="Plan your services"
-        description="Tell us about your building and the services you want to look at. We will talk it through with you."
+        title="Plan your facilities services"
+        description="Use this short form to tell us about your building and the services you're thinking about. We'll get in touch to talk it through. If you already know what you need, the quote form asks for a little more detail."
         image={media.approach}
-        breadcrumbs={[
-          { label: "Services", href: "/services" },
-          { label: "Service planner", href: "/service-planner" },
-        ]}
-        secondaryCta={{ label: "Contact", href: "/contact" }}
+        breadcrumbs={[{ label: "Plan your facilities services", href: "/service-planner" }]}
+        secondaryCta={{ label: "Request a quote", href: "/request-a-quote" }}
       />
       <section className="bg-background py-16 sm:py-20">
         <Container className="max-w-3xl">

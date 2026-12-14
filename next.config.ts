@@ -33,6 +33,7 @@ const nextConfig: NextConfig = {
       { source: "/sectors", destination: "/services", permanent: true },
       { source: "/sectors/:slug", destination: "/services", permanent: true },
       { source: "/accreditations", destination: "/about", permanent: true },
+      { source: "/case-studies", destination: "/about", permanent: true },
       { source: "/blog", destination: "/insights", permanent: true },
       {
         source: "/blog/writing-a-cleaning-specification",

@@ -8,6 +8,7 @@ import { Container } from "@/components/ui/Container";
 import { CTABand } from "@/components/ui/CTABand";
 import { PageHero } from "@/components/ui/PageHero";
 import type { ServiceDetailPage } from "@/data/service-detail";
+import { evidenceOutros } from "@/data/service-detail-outro";
 
 type ServiceDetailPageContentProps = {
   page: ServiceDetailPage;
@@ -116,6 +117,11 @@ export function ServiceDetailPageContent({ page }: ServiceDetailPageContentProps
                   </li>
                 ))}
               </ul>
+              {evidenceOutros[page.slug] ? (
+                <p className="mt-6 text-base leading-relaxed text-muted sm:text-lg">
+                  {evidenceOutros[page.slug]}
+                </p>
+              ) : null}
             </Reveal>
             <Reveal delay={0.08}>
               <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">

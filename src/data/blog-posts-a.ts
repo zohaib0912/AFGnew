@@ -62,12 +62,12 @@ export const postsA: Omit<BlogPost, "readingMinutes">[] = [
     title: "Statutory compliance: who owns what on a UK estate",
     slug: "statutory-compliance-who-owns-what",
     excerpt:
-      "Most compliance gaps are not missed tasks. They are tasks nobody was clearly assigned.",
+      "Who holds statutory compliance duties: landlord, tenant, managing agent or service provider. From Allied Force Group, a full facilities management company.",
     category: "Compliance",
     publishedAt: "2026-07-08",
     image: media.hardFm,
     imageAlt: "Engineer completing statutory maintenance checks",
-    seoTitle: "UK Building Statutory Compliance Responsibilities for Estates",
+    seoTitle: "Statutory compliance: who owns what",
     body: [
       {
         type: "p",
@@ -113,12 +113,12 @@ export const postsA: Omit<BlogPost, "readingMinutes">[] = [
     title: "Water compliance records that stand up to audit",
     slug: "water-compliance-records-that-stand-up",
     excerpt:
-      "ACOP L8 and HSG274 judge the written record as much as the work. Here is what a defensible water safety file usually holds.",
+      "The water compliance records a building should keep under ACOP L8 and HSG274: standing documents, routine entries, and where estates teams get caught out.",
     category: "Compliance",
     publishedAt: "2026-07-03",
     image: media.waterCompliance,
     imageAlt: "Plant room water systems and compliance monitoring",
-    seoTitle: "Legionella Water Compliance Records UK ACOP L8 Guide",
+    seoTitle: "Water compliance records: what to keep",
     body: [
       {
         type: "p",
@@ -164,12 +164,12 @@ export const postsA: Omit<BlogPost, "readingMinutes">[] = [
     title: "Writing a cleaning specification that survives an audit",
     slug: "writing-a-cleaning-specification-that-survives-audit",
     excerpt:
-      "Specifications written as room lists invite argument. Specs written as tasks, frequencies and outcomes do not.",
+      "How to write a commercial cleaning specification: set out the site by use and traffic, describe each outcome and how it's checked, and fix the practical limits.",
     category: "Soft services",
     publishedAt: "2026-06-28",
     image: media.cleaning,
     imageAlt: "Commercial cleaning operative working in an office corridor",
-    seoTitle: "How to Write a Commercial Cleaning Specification UK",
+    seoTitle: "How to write a cleaning specification",
     body: [
       {
         type: "p",

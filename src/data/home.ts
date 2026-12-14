@@ -6,7 +6,7 @@ export const homeHero = {
   titleLead: "One facilities team. Six services.",
   titleAccent: "For your building.",
   description:
-    "Security, engineering and site services for estates. Delivered from our London office.",
+    "Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy, from our London office.",
   image: media.hero,
   video: "/images/Home/Home-banner.mp4",
 };
@@ -15,66 +15,50 @@ export const homeServices = [
   {
     title: "Integrated FM",
     description:
-      "Engineering, site services and security managed together.",
+      "Our service lines brought together and run by the same team.",
     href: "/services/integrated-facilities-management",
     image: media.facilities,
-    benefits: ["One facilities team", "Shared escalation", "One mobilisation plan"],
+    benefits: ["One facilities team", "Request a quote"],
   },
   {
     title: "Hard FM",
     description:
-      "Planned and reactive maintenance across HVAC, power, plumbing, fabric and fire and life-safety support.",
+      "The building itself: its fabric and the systems that keep it running.",
     href: "/services/hard-fm",
     image: media.hardFm,
-    benefits: ["Asset-register recording", "Planned & reactive", "Life-safety support"],
+    benefits: ["One of six services", "Request a quote"],
   },
   {
     title: "Soft services",
     description:
-      "Daily and periodic cleaning, hygiene, front of house, grounds and segregated waste handling.",
+      "The day-to-day services that keep a building clean and pleasant to use.",
     href: "/services/cleaning",
     image: media.cleaning,
-    benefits: ["Written specification", "Daily & periodic", "Presentation standards"],
-  },
-  {
-    title: "Security personnel",
-    description:
-      "Guarding, patrols, keyholding and reception security. Delivery arrangements confirmed following site review.",
-    href: "/services/security",
-    image: media.security,
-    benefits: ["Security personnel", "Patrols & keyholding", "Incident reporting"],
-  },
-  {
-    title: "Security systems",
-    description:
-      "CCTV, access control and alarms delivered alongside personnel.",
-    href: "/services/security-systems",
-    image: media.securitySystems,
-    benefits: ["CCTV & access control", "Alarm response", "Shared escalation"],
+    benefits: ["One of six services", "Request a quote"],
   },
   {
     title: "Water compliance",
     description:
-      "Legionella and water hygiene risk assessment, monitoring and record-keeping.",
+      "Water hygiene for your building's water systems, and the records that go with it.",
     href: "/services/water-compliance",
     image: media.waterCompliance,
-    benefits: ["Risk assessment", "Ongoing monitoring", "Audit-ready records"],
+    benefits: ["One of six services", "Request a quote"],
   },
   {
     title: "Vacant property management",
     description:
-      "Empty buildings inspected, secured, maintained and prepared for handback.",
+      "Looking after buildings while they are empty.",
     href: "/services/vacant-property-management",
     image: media.vacantProperty,
-    benefits: ["Inspection visits", "Secure & maintain", "Handback preparation"],
+    benefits: ["One of six services", "Request a quote"],
   },
   {
     title: "Sustainability and energy",
     description:
-      "Energy efficiency and responsible delivery aligned to your estate and procurement requirements.",
+      "Help with how your building uses energy and what you report about it.",
     href: "/services/consultancy",
     image: media.sustainability,
-    benefits: ["Energy efficiency", "Responsible delivery", "Estate reporting"],
+    benefits: ["One of six services", "Request a quote"],
   },
 ];
 
@@ -82,29 +66,29 @@ export const whyAlliedForce = {
   eyebrow: "Why Allied Force Group",
   title: "A full facilities management company",
   description:
-    "We focus on trained people, clear procedures and accountable management. From mobilisation through regular reviews, you have a service that can be checked against the plan we agree with you.",
+    "Allied Force Group is a full facilities management company based in London. We offer six services as one facilities team for your building, and you can start with one or two and add others later.",
   checks: [
-    "Dedicated account management",
-    "Trained, briefed personnel",
-    "Clear mobilisation process",
-    "Regular inspections and reviews",
+    "Six service lines",
+    "One facilities team for your building",
+    "Based in London",
+    "Start with one or two services",
   ],
-  commitmentTitle: "Our Commitment",
+  commitmentTitle: "Working with us",
   commitments: [
     {
       icon: "shield" as const,
-      title: "Clear procedures",
-      text: "Procedures you can check the service against.",
+      title: "Start where it helps",
+      text: "You don't have to move everything at once. Start with one or two services and add others later.",
     },
     {
       icon: "users" as const,
-      title: "Trained teams",
-      text: "Trained personnel deployed with site-specific briefings and professional standards.",
+      title: "Tell us about the building",
+      text: "Tell us what you have in place now and where it isn't working, and we'll suggest a place to start.",
     },
     {
       icon: "clipboard" as const,
-      title: "Clear reporting",
-      text: "Reporting, inspections and regular reviews so you can see how the service is performing.",
+      title: "Ask for a quote",
+      text: "Use the request a quote form or call 0333 577 9988.",
     },
   ],
 };
@@ -118,41 +102,26 @@ export const homeProcess = existingProcess.map((step, index) => ({
 export const homeFaqs = existingFaqs;
 
 export const homeTechnology = {
-  eyebrow: "Technology",
-  title: "Records kept as the work is done",
+  eyebrow: "Records",
+  title: "Keep your building's records in order",
   description:
-    "We use digital reporting, incident logging and site inspections to keep clients informed. Tools and processes are only described where they form part of how we actually operate.",
-  imageCaption: "Reporting, inspections and monitoring",
+    "Good facilities management leaves a record of what was checked, when, and by whom. Our resources pages show what a useful record holds.",
+  imageCaption: "Records kept with the building",
   items: [
     {
       icon: "clipboard" as const,
-      title: "Incident reporting",
-      text: "Issues logged with a clear record of what happened and what was done next.",
-    },
-    {
-      icon: "users" as const,
-      title: "Workforce management",
-      text: "Rosters, attendance and site allocation for deployed teams.",
+      title: "Maintenance records",
+      text: "Dates and results of checks, kept with the building.",
     },
     {
       icon: "search" as const,
-      title: "Site inspections",
-      text: "Documented checks against the procedures agreed for each site.",
+      title: "Water records",
+      text: "Risk assessment, written scheme and check logs for water systems.",
     },
     {
       icon: "chart" as const,
-      title: "Performance monitoring",
-      text: "Regular reviews so you can see how the service is running.",
-    },
-    {
-      icon: "message" as const,
-      title: "Client communication",
-      text: "Structured updates from the team.",
-    },
-    {
-      icon: "video" as const,
-      title: "CCTV and remote monitoring",
-      text: "Included where specified in the service plan.",
+      title: "Energy records",
+      text: "Meter readings and bills that show where energy goes.",
     },
   ],
 };
@@ -161,15 +130,15 @@ export const groupFamily = {
   eyebrow: "Our group of companies",
   title: "The companies in our group",
   description:
-    "Allied Force Group Ltd is not itself an SIA approved contractor. Licensable security services are contracted and delivered by our group company CSTM Services Ltd. Aviation staffing, workforce software and software development also sit inside the group.",
+    "Security is available as an add-on through our group company CSTM Services Ltd. Aviation staffing, workforce software and software development also sit inside the group.",
   companies: [
     {
       id: "cstm",
       name: "CSTM Services",
       badge: "Group security arm",
-      tagline: "Security guarding",
+      tagline: "Security add-on",
       description:
-        "CSTM Services Ltd delivers manned guarding, patrols and keyholding within the group.",
+        "Security is available as an add-on through CSTM Services.",
       href: "https://cstmservices.co.uk/",
       logo: "/images/Family/cstm.webp",
       logoAlt: "CSTM Services logo",

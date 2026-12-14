@@ -103,6 +103,11 @@ export function ServiceDetailPageContent({ page }: ServiceDetailPageContentProps
               <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
                 {page.evidenceHeading}
               </h2>
+              {page.evidenceIntro ? (
+                <p className="mt-5 text-base leading-relaxed text-muted sm:text-lg">
+                  {page.evidenceIntro}
+                </p>
+              ) : null}
               <ul className="mt-8 space-y-4">
                 {page.evidence.map((item) => (
                   <li key={item} className="flex items-start gap-3 text-base text-foreground">

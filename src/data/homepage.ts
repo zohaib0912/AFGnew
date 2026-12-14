@@ -1,114 +1,59 @@
 export const heroContent = {
-  title: "Top Facilities Management Company",
+  title: "Facilities management company in London",
   vision: {
-    title: "Our Vision",
-    text: "At Allied Force Group our values influence every service that we provide. We deliver a reliable, honest and responsible facilities management (FM) service. From security to professional cleaning and concierge reception, we don't neglect any detail on our mission to make business a pleasurable experience. Because we invest in our people, innovations and sustainability, we surpass expectations and build long-term client relationships through expert facilities management and services.",
+    title: "About us",
+    text: "Allied Force Group is a full facilities management company based in London. We offer six services: Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy.",
   },
   mission: {
-    title: "Our Mission",
-    text: "At Allied Force Group, we deliver facilities management to look after people, premises and organisations. Security, soft services and reception are scoped in writing before mobilisation. Trained teams, agreed reporting formats and a commitment to integrity and professionalism underpin our work.",
+    title: "How we work",
+    text: "You can take any service on its own, or bring several together as one facilities team for your building. Tell us what you have in place now and we'll suggest where to start.",
   },
 };
 
 export const ourStory = {
   title: "A full facilities management company",
-  text: "Allied Force Group brings security, engineering, cleaning and compliance together as one facilities team for your building. We sit alongside specialist group companies in security delivery, aviation staffing, workforce software and software development. Allied Force Group Ltd is not itself an SIA approved contractor — licensable security is contracted and delivered by CSTM Services Ltd. Scope is written before anyone attends site.",
+  text: "Allied Force Group is a full facilities management company based in London. Our six service lines are Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy, offered as one facilities team for your building. Security is available as an add-on through CSTM Services.",
 };
 
-export const services = [
-  {
-    title: "Security",
-    description:
-      "Reliable security services to protect your property with trained professionals.",
-    href: "/security-services",
-    icon: "shield" as const,
-  },
-  {
-    title: "Cleaning",
-    description:
-      "Daily and periodic cleaning delivered to a written specification for occupied commercial and estate sites.",
-    href: "/cleaning-services",
-    icon: "sparkles" as const,
-  },
-  {
-    title: "Front of house",
-    description:
-      "Professional concierge and receptionist services to manage your office with care.",
-    href: "/concierge-security-receptionist",
-    icon: "concierge" as const,
-  },
-];
+export const services = [] as {
+  title: string;
+  description: string;
+  href: string;
+  icon: "shield" | "sparkles" | "concierge";
+}[];
 
 export const brandStatement = {
   lines: ["We Are", "Allied", "Force", "Group"],
-  text: "We're Allied Force Group — the quality provider of facilities management services designed to offer bespoke solutions to their customers. From security and cleaning, to the concierge and property support, our services are designed to keep your work environment safe, clean, and efficient. As experts in the field of commercial facilities management, we work with businesses to maintain a professional, welcoming and well-managed space.",
+  text: "We're Allied Force Group, a full facilities management company based in London. We offer six services as one facilities team for your building.",
 };
 
-export const sectors = [
-  {
-    title: "Professional Services",
-    category: "Corporate",
-    items: ["Government Buildings", "City Halls", "Property Development", "Banks"],
-  },
-  {
-    title: "Construction",
-    category: "Construction",
-    items: ["Commercial Buildings", "Residential Developments", "Demolition"],
-  },
-  {
-    title: "Energies & Utilities",
-    category: "Energies & Utilities",
-    items: [
-      "Electrical Power Stations",
-      "Water Treatment Works",
-      "Gas Power Stations",
-    ],
-  },
-  {
-    title: "Public Sector",
-    category: "Public Sector",
-    items: [
-      "Schools",
-      "Universities & Student Accommodations",
-      "Libraries & Town Halls",
-    ],
-  },
-  {
-    title: "Transport & Infrastructure",
-    category: "Transport & Infrastructure",
-    items: ["Railways", "Highways", "Underground"],
-  },
-];
+export const sectors = [] as { title: string; category: string; items: string[] }[];
 
 export const expertise = {
   title: "Practical facilities management for your building",
   paragraphs: [
-    "We serve all sizes of clients and realise that each site is unique. Our staff and then some Our team collaborates with every client to offer solutions applicable for their environment. With this it is possible for us at all times to provide you with reliable services in good quality and at reasonable prices.",
-    "Allied Force Group, we recognise just how essential it is to become deeply immersed in our members and the communities they belong to. We provision and deliver services with an intelligence-driven management model. We place clear communication and the client with the smoothness of our delivery mechanism delivering practical, sustainable solutions.",
+    "Allied Force Group offers six facilities management services: Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy.",
+    "You can start with one or two services and add others later. Call 0333 577 9988 or use our request a quote form.",
   ],
 };
 
 export const whyChooseUs = {
-  title: "Proven Excellence",
+  title: "Why Allied Force Group",
   intro:
-    "At Allied Force Group Ltd, we provide reliable facilities management services that help commercial and residential maintain safe, clean, and well-managed environments. With industry experience and a skilled team, we deliver professional security, cleaning, concierge, and reception services design according to your needs. Our trained professionals focus on quality and cost-effective solutions, ensuring consistent and dependable service for every client.",
-  stats: [
-    { label: "Security", value: 90 },
-    { label: "Cleaning", value: 85 },
-    { label: "Front of house", value: 75 },
-  ],
+    "At Allied Force Group Ltd, we provide facilities management services for commercial buildings. We offer six facilities management services for your building.",
+  stats: [] as { label: string; value: number }[],
   pillars: [
     {
-      title: "Experienced Team",
-      text: "Our experienced professionals have hands-on industry knowledge and a proven track record of delivering reliable and high-quality services.",
+      title: "Based in London",
+      text: "Allied Force Group is a full facilities management company based in London.",
     },
     {
-      title: "Extensive Expertise",
-      text: "With sector-specific skills and practical experience, our team provides solutions aligned to professional and regulatory standards.",
+      title: "Six services",
+      text: "Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy.",
     },
     {
-      title: "Commitment to Quality",
-      text: "We follow strict quality standards and focus on delivering dependable, consistent, and trusted services in every project.",
+      title: "Start small",
+      text: "You can start with one or two services and add others later.",
     },
   ],
 };
@@ -135,109 +80,93 @@ export const brandScrollReveal = {
 
 export const processSteps = [
   {
-    title: "Initial Consultation & Assessment",
+    title: "Tell us about the building",
     icon: "/images/consultants.png",
     description:
-      "We visit your site, understand your operational needs, and assess security, cleaning, and reception requirements across your premises.",
+      "Send us the building's address, type and size, the services you have now and any dates that matter.",
     bullets: [
-      "On-site or remote site walkthrough",
-      "Risk and compliance review",
-      "Tailored scope for your building",
+      "Request a quote or call 0333 577 9988",
+      "Tell us what isn't working",
+      "Share any dates that matter",
     ],
   },
   {
-    title: "Customized Service Proposal",
+    title: "We come back to you",
     icon: "/images/business-proposal.png",
     description:
-      "Our team builds a bespoke facilities management plan with clear deliverables, staffing levels, and transparent pricing.",
+      "We reply to your request and suggest a sensible place to start.",
     bullets: [
-      "Service plan aligned to your budget",
-      "Flexible scheduling options",
-      "One facilities team",
+      "Start with one or two services",
+      "Add others later",
+      "One facilities team for your building",
     ],
   },
   {
-    title: "Implementation & Mobilization",
+    title: "Agree the services",
     icon: "/images/implementation.png",
     description:
-      "Trained personnel deploy to your premises with the right equipment, induction, and handover processes to go live smoothly.",
+      "You choose which of our six services your building needs, on their own or together.",
     bullets: [
-      "Security personnel where required",
-      "Cleaning supplies named in the specification",
-      "Mobilisation planned with you",
+      "Integrated FM, Hard FM, Soft services",
+      "Water compliance",
+      "Vacant property management, Sustainability and energy",
     ],
   },
   {
-    title: "Ongoing Monitoring & Support",
+    title: "Add services as things change",
     icon: "/images/management.png",
     description:
-      "We monitor performance, maintain quality standards, and adapt services as your organisation's needs change.",
+      "Other services can be added as your current contracts come to an end.",
     bullets: [
-      "Regular quality audits",
-      "Dedicated account management",
-      "Continuous improvement",
+      "Add services as contracts end",
+      "Each change is planned",
+      "Call 0333 577 9988",
     ],
   },
 ];
 
-export const portfolioItems = [
-  { title: "Corporate Office Security", category: "Security" as const },
-  { title: "Industrial Deep Clean", category: "Cleaning" as const },
-  { title: "Luxury Reception Desk", category: "Receptionist" as const },
-  { title: "Retail Manned Guarding", category: "Security" as const },
-  { title: "Hospital Cleaning Contract", category: "Cleaning" as const },
-  { title: "Corporate Concierge", category: "Receptionist" as const },
-];
+export const portfolioItems = [] as { title: string; category: "Security" | "Cleaning" | "Receptionist" }[];
 
 /** Held empty until client-approved quotes are available. */
 export const testimonials: { name: string; text: string }[] = [];
 
 export const faqs = [
   {
-    question: "What facilities management services do you offer?",
+    question: "Who are Allied Force Group?",
     answer:
-      "We provide security personnel, soft services, front of house and related facilities disciplines — standalone or together. Scope is confirmed following a site review.",
+      "Allied Force Group Ltd is a full facilities management company based in London. We offer six service lines, from Integrated FM to Sustainability and energy, run together by one team.",
   },
   {
-    question: "How do I get a proposal?",
+    question: "What services do you offer?",
     answer:
-      "Contact us through our Contact Us page, or call the team. We will assess your sites and provide a tailored proposal against a written scope.",
+      "We offer six services: Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy. You can take any of them on its own, or bring several together as one facilities team for your building.",
   },
   {
-    question: "What cover can you provide?",
-    answer:
-      "Coverage is agreed as part of your service plan. Tell us about your site hours and we will propose a staffing and support model that matches those requirements.",
+    question: "Where are you based?",
+    answer: "Our registered office is at 167-169 Great Portland Street, London W1W 5PF.",
   },
   {
-    question: "Do you provide customised solutions for my business?",
+    question: "Can I take just one service?",
     answer:
-      "Yes. We offer customised facilities management solutions designed to fit the unique requirements of your organisation.",
+      "Yes. You can take any service on its own, or bring several together under Integrated FM.",
   },
   {
-    question: "How do you ensure service quality?",
+    question: "How do I get a quote?",
     answer:
-      "We maintain strict quality control measures, use eco-friendly products, and employ highly trained staff to ensure that every service meets the highest standards of excellence and reliability.",
+      "Use our request a quote form or call 0333 577 9988. Tell us about the building, the services you need now and any dates that matter, and we'll come back to you.",
   },
 ];
 
 export const seoBlock = {
-  title: "Facilities management for occupied estates",
+  title: "Facilities management in London",
   sections: [
     {
-      title: "Facility Management",
-      text: "Allied Force Group delivers integrated facilities management for commercial and estate environments — security, soft services and reception. Scope is written before mobilisation; performance is reviewed against agreed reporting.",
+      title: "Our services",
+      text: "Allied Force Group is a full facilities management company based in London. Our six services are Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy.",
     },
     {
-      title: "Cleaning Services",
-      text: "Daily and periodic cleaning, washroom hygiene, front of house and grounds are delivered to a written task specification with planned audits. Kitchen, carpet and glazing work is scheduled into the annual calendar for occupied sites.",
-    },
-    {
-      title: "Security Services",
-      text: "Safety is a priority for us. Allied Force Group provides professional security services tailored to your needs. Our experienced security staff ensures the protection of your property, offering both on-site and mobile patrols.",
-    },
-    {
-      title: "Concierge & Receptionist Services",
-      text: "We offer premium concierge and receptionist services that enhance your client and employee experience. Our team manages everything from guest services to administrative tasks, ensuring your visitors feel welcomed and your office operates smoothly.",
+      title: "Security",
+      text: "Security is available as an add-on through CSTM Services.",
     },
   ],
 };

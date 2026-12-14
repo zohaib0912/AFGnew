@@ -3,9 +3,9 @@ import { InsightsPageContent } from "@/components/blog/InsightsPageContent";
 import { getBlogPosts } from "@/data/blog";
 
 export const metadata: Metadata = {
-  title: "Field notes from live contracts | Insights",
+  title: "Facilities management insights",
   description:
-    "Practical guidance for estates and procurement teams on FM mobilisation, statutory compliance, water safety records, cleaning specifications and vacant property security.",
+    "Plain-English guides on facilities management for building managers: contract mobilisation, statutory compliance, water records, cleaning and vacant property.",
   alternates: { canonical: "/insights" },
 };
 

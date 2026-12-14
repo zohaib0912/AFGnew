@@ -17,9 +17,9 @@ export type ResourceGuide = {
 export const resourcesIndex = {
   hero: {
     eyebrow: "Resources",
-    title: "The documents we work from",
+    title: "Facilities guides and checklists",
     description:
-      "The working documents we use on our own contracts, published so you can use them on yours. No sign-up, no gated download — read them here or print the page.",
+      "Practical guides and checklists for people who run buildings, published so you can use them. No sign-up, no gated download — read them here or print the page.",
   },
 } as const;
 
@@ -32,7 +32,7 @@ export const resourceGuides: ResourceGuide[] = [
     summary:
       "The sequence of work that moves an estate from one provider to another without a gap in service.",
     intro:
-      "Mobilisation goes wrong in the same places every time: people, data and access. This checklist sets out what should be complete before the first day of service, in the order it is usually needed.",
+      "Mobilisation goes wrong in the same places every time: people, data and access. This checklist sets out what should be complete before the first day of service, in the order each item is needed.",
     sections: [
       {
         title: "People",
@@ -40,7 +40,7 @@ export const resourceGuides: ResourceGuide[] = [
           "Staff transfer consultation opened and timetable agreed",
           "Screening files reviewed and gaps listed with owners",
           "Site inductions booked for every person due to attend",
-          "Named single point of contact confirmed in writing",
+          "Named contact for each service confirmed in writing",
           "Escalation route and out-of-hours arrangements agreed",
         ],
       },
@@ -60,7 +60,7 @@ export const resourceGuides: ResourceGuide[] = [
           "Permit-to-work, RAMS, escort and induction requirements documented",
           "Keys, fobs and access credentials issued and logged",
           "CAFM helpdesk configured with site, priority and contact data",
-          "Reporting pack format agreed with the client",
+          "Report format agreed with the client",
           "Parallel running period and cut-over date confirmed",
         ],
       },
@@ -76,7 +76,7 @@ export const resourceGuides: ResourceGuide[] = [
     summary:
       "What to walk, record and photograph on a first visit so the scope written afterwards is accurate.",
     intro:
-      "A scope written from a floor plan tends to miss the things that cost money. This is the walk we use before pricing any estate.",
+      "A scope written from a floor plan tends to miss the things that cost money. This is a walk to do before pricing any estate.",
     sections: [
       {
         title: "Building fabric and plant",
@@ -162,7 +162,7 @@ export const resourceGuides: ResourceGuide[] = [
     summary:
       "What one shift should pass to the next so nothing is carried only in someone's head.",
     intro:
-      "Most security failures on an occupied site trace back to something known on one shift and not written down for the next. This is the minimum handover record.",
+      "What one shift knows about an occupied site needs to be written down for the next. This is the minimum handover record.",
     sections: [
       {
         title: "Site state",

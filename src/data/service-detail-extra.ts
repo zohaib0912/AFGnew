@@ -16,7 +16,7 @@ export const extraServiceDetailPages: ServiceDetailPage[] = [
     overviewHeading: "What is vacant property management?",
     overview: [
       "Vacant property management is a planned routine of visits, checks, records and small jobs for a building that is empty. It covers the gap between one use of a building and the next. That gap might be a few weeks between tenants, or many months during a sale, a refit or a planning decision.",
-      "An empty building still carries its owner's duties and its insurance conditions. The plant inside can still fail. With nobody on site, a leak, a broken window or a tripped alarm can go unnoticed for days. A vacant property management routine puts someone in the building on a set schedule and writes down what they find.",
+      "An empty building still carries its owner's duties and its insurance conditions. The plant inside can still fail. With nobody on site, a leak, a broken window or a tripped alarm can go unnoticed for days. A planned routine puts someone in the building on a set schedule and writes down what they find.",
     ],
     whatMattersHeading: "What changes when a building becomes empty",
     whatMatters: [
@@ -51,12 +51,12 @@ export const extraServiceDetailPages: ServiceDetailPage[] = [
     ],
     approachHeading: "What to have ready when you ask for a quote",
     approach:
-      "A visit log is the evidence you can show an insurer, a buyer or a new tenant about how the building was looked after. You don't need a full plan to start. Useful details are the building's address, type and rough size, when it became empty or when it will, your insurer's unoccupancy conditions, how the water, heating and power are set now, and who looks after the building today. Call 0333 577 9988 or use our request a quote form.",
+      "To get a quote, send us the building's details and when it became empty, or will. Add your insurer's unoccupancy conditions if you have them. You don't need a full plan to start, because the visit routine is set from these details. Useful details are the building's address, type and rough size, how long you expect it to stay empty, how the water, heating and power are set now, and who looks after the building today. A visit log is the evidence you can show an insurer, a buyer or a new tenant about how the building was looked after. Call 0333 577 9988 or use our request a quote form.",
     faqs: [
       {
         question: "What does vacant property management include?",
         answer:
-          "Vacant property management covers regular visits to an empty building and checks inside and out. It also covers a dated record of each visit and small repairs to stop damage spreading. Water, heating and fire systems need their own plan while the building is empty.",
+          "It covers regular visits to an empty building and checks inside and out. It also covers a dated record of each visit and small repairs to stop damage spreading. Water, heating and fire systems need their own plan while the building is empty.",
       },
       {
         question: "What do insurers expect when a commercial building is empty?",
@@ -131,14 +131,16 @@ export const extraServiceDetailPages: ServiceDetailPage[] = [
       "A list of the main plant, such as boilers, chillers and air handling units",
       "Any energy or carbon reporting your company already does",
     ],
-    approachHeading: "Sustainability and energy alongside our other services",
+    evidenceIntro:
+      "To get a quote for energy work on your building, send us its details and any energy data you already hold. Bills or meter readings are enough. You don't need an energy strategy to start, because the data shows where to look first.",
+    approachHeading: "How energy work fits with our other services",
     approach:
-      "Sustainability and energy is one of six Allied Force Group service lines. Energy work touches several of them: plant settings sit with Hard FM, waste sorting with Soft services and water use with Water compliance. Each energy rule sits with the owner, landlord or company it names, and which ones apply depends on the building and the organisation. You don't need an energy strategy to start. Call 0333 577 9988 or use our request a quote form.",
+      "Allied Force Group has six service lines, and energy work is one of them. The others are Integrated FM, Hard FM, Soft services, Water compliance and Vacant property management. Energy work touches several of them: plant settings sit with Hard FM, waste sorting with Soft services and water use with Water compliance. Each energy rule sits with the owner, landlord or company it names, and which ones apply depends on the building and the organisation. Call 0333 577 9988 or use our request a quote form.",
     faqs: [
       {
         question: "What does sustainability and energy cover in facilities management?",
         answer:
-          "Sustainability and energy covers the work of cutting a building's energy use, water use and waste. It also covers keeping the records that energy rules draw on, such as meter readings, plant lists and the EPC.",
+          "It covers the work of cutting a building's energy use, water use and waste. It also covers keeping the records that energy rules draw on, such as meter readings, plant lists and the EPC.",
       },
       {
         question: "Does a commercial building need an EPC?",

@@ -17,7 +17,7 @@ export const mainNav: NavItem[] = [
       {
         label: "Integrated FM",
         href: "/services/integrated-facilities-management",
-        description: "Engineering, site services and security under one contract",
+        description: "Engineering, site services and security",
       },
       {
         label: "Hard FM",
@@ -57,7 +57,7 @@ export const mainNav: NavItem[] = [
       {
         label: "View the full service catalogue →",
         href: "/services",
-        description: "All eight service families in one place",
+        description: "All our services in one place",
       },
     ],
   },
@@ -69,12 +69,12 @@ export const mainNav: NavItem[] = [
     href: "/areas",
     children: [
       {
-        label: "UK coverage",
+        label: "Where we work",
         href: "/areas",
         description: "Where Allied Force Group works",
       },
       {
-        label: "Global locations",
+        label: "Our office",
         href: "/locations",
         description: "Our London office",
       },
@@ -129,8 +129,8 @@ export const footerNav = {
   company: [
     { label: "About", href: "/about" },
     { label: "Why us", href: "/why-us" },
-    { label: "UK coverage", href: "/areas" },
-    { label: "Global locations", href: "/locations" },
+    { label: "Where we work", href: "/areas" },
+    { label: "Our office", href: "/locations" },
     { label: "Case studies", href: "/case-studies" },
     { label: "Insights", href: "/insights" },
     { label: "Resources", href: "/resources" },

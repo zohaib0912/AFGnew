@@ -29,7 +29,12 @@ const nextConfig: NextConfig = {
     return [
       { source: "/our-approach", destination: "/why-us", permanent: true },
       { source: "/areas", destination: "/locations", permanent: true },
+      { source: "/areas/:path*", destination: "/locations", permanent: true },
+      { source: "/sectors", destination: "/services", permanent: true },
+      { source: "/sectors/:slug", destination: "/services", permanent: true },
+      { source: "/accreditations", destination: "/about", permanent: true },
       { source: "/blog", destination: "/insights", permanent: true },
+      { source: "/blog/writing-a-cleaning-specification", destination: "/insights/writing-a-cleaning-specification-that-survives-audit", permanent: true },
       { source: "/blog/:slug", destination: "/insights/:slug", permanent: true },
       { source: "/about-us", destination: "/about", permanent: true },
       { source: "/contact-us", destination: "/contact", permanent: true },
@@ -40,6 +45,7 @@ const nextConfig: NextConfig = {
       { source: "/privacy", destination: "/privacy-policy", permanent: true },
       { source: "/terms", destination: "/terms-and-conditions", permanent: true },
       { source: "/fm-glossary", destination: "/services/hard-fm", permanent: true },
+      { source: "/services/vacant-property", destination: "/services/vacant-property-management", permanent: true },
       {
         source: "/consultancy-services",
         destination: "/services/consultancy",

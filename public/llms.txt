@@ -1,0 +1,27 @@
+# Allied Force Group
+
+> Allied Force Group Ltd is a full facilities management company based in London. One facilities team for your building.
+
+- Address: 167-169 Great Portland Street, London W1W 5PF
+- Telephone: 0333 577 9988
+- Email: sales@alliedforcegroup.com
+- Company number: 09645770
+
+## Services
+
+- [Integrated FM](https://alliedforcegroup.com/services/integrated-facilities-management)
+- [Hard FM](https://alliedforcegroup.com/services/hard-fm)
+- [Soft services](https://alliedforcegroup.com/services/cleaning)
+- [Security personnel](https://alliedforcegroup.com/services/security)
+- [Security systems](https://alliedforcegroup.com/services/security-systems)
+- [Water compliance](https://alliedforcegroup.com/services/water-compliance)
+- [Vacant property management](https://alliedforcegroup.com/services/vacant-property-management)
+- [Sustainability and energy](https://alliedforcegroup.com/services/consultancy)
+
+## Company
+
+- [About](https://alliedforcegroup.com/about)
+- [Contact](https://alliedforcegroup.com/contact)
+- [Request a quote](https://alliedforcegroup.com/request-a-quote)
+- [Privacy policy](https://alliedforcegroup.com/privacy-policy)
+- [Terms and conditions](https://alliedforcegroup.com/terms-and-conditions)

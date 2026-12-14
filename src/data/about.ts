@@ -1,5 +1,4 @@
 import { media } from "./media";
-import { accreditation } from "./homepage";
 import { homeTechnology } from "./home";
 
 export const aboutContent = {
@@ -243,7 +242,7 @@ export const accreditationsContent = {
   hero: {
     eyebrow: "Accreditations",
     title: "Recognised for professional standards",
-    description: accreditation.text,
+    description: "Accreditations are held by named group companies, as listed below.",
   },
   intro: {
     eyebrow: "Standards",
@@ -258,27 +257,6 @@ export const accreditationsContent = {
         "CSTM Services Ltd currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding.",
       image: "/images/Family/cstm.webp",
       focus: "Security Guarding",
-    },
-    {
-      name: "SafeContractor",
-      status: "Approved",
-      explanation: "Health and safety assessment scheme used across UK contracting.",
-      image: "/images/Accreditaions/5.webp",
-      focus: "Health & safety",
-    },
-    {
-      name: "Constructionline Platinum",
-      status: "Member",
-      explanation: "Procurement and pre-qualification membership recorded in group materials.",
-      image: "/images/Accreditaions/3.webp",
-      focus: "Procurement",
-    },
-    {
-      name: "NASDU",
-      status: "Approved instructor/trainer",
-      explanation: "Canine security training accreditation shown in group materials.",
-      image: "/images/Accreditaions/2.webp",
-      focus: "Canine training",
     },
   ],
   note: {

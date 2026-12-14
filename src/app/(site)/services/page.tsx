@@ -7,7 +7,7 @@ import { CTABand } from "@/components/ui/CTABand";
 import { Reveal } from "@/components/motion/Reveal";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { media } from "@/data/media";
-import { servicesHubSeo } from "@/data/service-detail";
+import { servicesHubSeo } from "@/data/services-hub-seo";
 
 export const metadata: Metadata = {
   title: servicesHubSeo.metaTitle,

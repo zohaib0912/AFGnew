@@ -6,7 +6,7 @@ export const homeHero = {
   titleLead: "One contract. Eight disciplines.",
   titleAccent: "Evidenced at the point of work.",
   description:
-    "Security, engineering and site services for estates that are inspected, audited and held to a written standard. Delivered across ten UK regions from our Canary Wharf headquarters.",
+    "Security, engineering and site services for estates that are inspected, audited and held to a written standard. Delivered from our London office.",
   image: media.hero,
   video: "/images/Home/Home-banner.mp4",
 };
@@ -88,7 +88,6 @@ export const whyAlliedForce = {
     "Trained, briefed personnel",
     "Clear mobilisation process",
     "Regular inspections and reviews",
-    "Industry accreditations held",
   ],
   commitmentTitle: "Our Commitment",
   commitments: [
@@ -113,21 +112,10 @@ export const whyAlliedForce = {
 export const homeProcess = existingProcess.map((step, index) => ({
   number: String(index + 1).padStart(2, "0"),
   title: step.title,
-  description: step.description.includes("24/7")
-    ? "We monitor performance, maintain quality standards, and adapt services as your organisation's needs change."
-    : step.description,
+  description: step.description,
 }));
 
-export const homeFaqs = existingFaqs.map((item) => {
-  if (item.question.includes("24/7")) {
-    return {
-      question: "What cover can you provide?",
-      answer:
-        "Coverage is agreed as part of your service plan. Tell us about your site hours and we will propose a staffing and support model that matches those requirements.",
-    };
-  }
-  return item;
-});
+export const homeFaqs = existingFaqs;
 
 export const homeTechnology = {
   eyebrow: "Technology",

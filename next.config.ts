@@ -20,6 +20,9 @@ const nextConfig: NextConfig = {
       { source: "/csr", destination: "/resources", permanent: true },
       { source: "/esg", destination: "/resources", permanent: true },
       { source: "/service", destination: "/services", permanent: true },
+      { source: "/privacy", destination: "/privacy-policy", permanent: true },
+      { source: "/terms", destination: "/terms-and-conditions", permanent: true },
+      { source: "/fm-glossary", destination: "/services/hard-fm", permanent: true },
       {
         source: "/consultancy-services",
         destination: "/services/consultancy",

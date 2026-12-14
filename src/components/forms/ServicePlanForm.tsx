@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
 
 export const servicePlanDefaults = {
-  security: "Security personnel",
+  security: "Security add-on (through CSTM Services)",
   cleaning: "Soft services",
   concierge: "Integrated FM",
 } as const;
@@ -18,18 +18,19 @@ const serviceOptions = [
   "Integrated FM",
   "Hard FM",
   "Soft services",
-  "Security personnel",
-  "Security systems",
   "Water compliance",
   "Vacant property management",
   "Sustainability and energy",
+  "Building Compliance Health Check (£495 per building, ex VAT)",
+  "Security add-on (through CSTM Services)",
+  "Not sure yet",
 ] as const;
 
 type FormState = "idle" | "loading" | "success" | "error";
 
 type ServicePlanFormProps = {
   variant?: "light" | "dark";
-  defaultService?: (typeof serviceOptions)[number];
+  defaultService?: string;
 };
 
 const inputLight =

@@ -30,7 +30,7 @@ export const resourceGuides: ResourceGuide[] = [
     type: "Checklist",
     title: "Contract mobilisation checklist",
     summary:
-      "The sequence of work that moves an estate from one provider to another without a gap in service.",
+      "A contract mobilisation checklist for facilities management: the people, data, assets, access and systems to sort before one provider hands over to the next.",
     intro:
       "Mobilisation goes wrong in the same places every time: people, data and access. This checklist sets out what should be complete before the first day of service, in the order each item is needed.",
     sections: [
@@ -74,7 +74,7 @@ export const resourceGuides: ResourceGuide[] = [
     type: "Checklist",
     title: "Site audit checklist",
     summary:
-      "What to walk, record and photograph on a first visit so the scope written afterwards is accurate.",
+      "A site audit checklist for facilities management: what to check on building fabric and plant, cleaning and site services, and access before a scope is written.",
     intro:
       "A scope written from a floor plan tends to miss the things that cost money. This is a walk to do before pricing any estate.",
     sections: [
@@ -118,7 +118,7 @@ export const resourceGuides: ResourceGuide[] = [
     type: "Guide",
     title: "Water compliance record sheet",
     summary:
-      "The records a water safety file is expected to hold, and how often each entry is made.",
+      "A water compliance record sheet: the standing documents, routine entries and exceptions a water safety file is expected to hold, and when each entry is made.",
     intro:
       "Water compliance is judged on the written record as much as the work, and ACOP L8 and HSG274 set the expectation for what that record holds. These are the entries a file is normally expected to carry.",
     sections: [
@@ -199,9 +199,9 @@ export const resourceGuides: ResourceGuide[] = [
     slug: "cleaning-specification-guide",
     number: "05",
     type: "Guide",
-    title: "Writing a cleaning specification",
+    title: "Cleaning specification checklist",
     summary:
-      "How to describe cleaning work so both sides can tell whether it has been delivered.",
+      "A cleaning specification checklist: the structure, standards and practical points to set out so you and your cleaning provider can tell the work was done.",
     intro:
       "A specification written as a list of rooms invites argument. A specification written as tasks, frequencies and outcomes does not.",
     sections: [
@@ -242,7 +242,7 @@ export const resourceGuides: ResourceGuide[] = [
     type: "Guide",
     title: "Statutory compliance calendar",
     summary:
-      "The recurring compliance activities a typical occupied building carries through a year.",
+      "A statutory compliance calendar for an occupied building: the frequent, periodic and annual compliance activities to plan for across the year.",
     intro:
       "This is an outline calendar for planning purposes; PPM task content is normally built from SFG20-aligned schedules and recorded in an asset register alongside the statutory logbooks. The obligations that apply to a specific building depend on its use, plant and occupancy, and are confirmed following a site review.",
     sections: [

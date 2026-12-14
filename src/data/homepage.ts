@@ -2,17 +2,17 @@ export const heroContent = {
   title: "Top Facilities Management Company",
   vision: {
     title: "Our Vision",
-    text: "At Allied Force Group our values influence every service that we provide. We deliver a reliable, honest and responsible facilities management (FM) service UK-wide. From SIA-licensed security to professional cleaning and concierge reception, we don't neglect any detail on our mission to make business a pleasurable experience. Because we invest in our people, innovations and sustainability, we surpass expectations and build long-term client relationships through expert facilities management and services.",
+    text: "At Allied Force Group our values influence every service that we provide. We deliver a reliable, honest and responsible facilities management (FM) service. From security to professional cleaning and concierge reception, we don't neglect any detail on our mission to make business a pleasurable experience. Because we invest in our people, innovations and sustainability, we surpass expectations and build long-term client relationships through expert facilities management and services.",
   },
   mission: {
     title: "Our Mission",
-    text: "At Allied Force Group, we deliver facilities management to look after people, premises and organisations. Security, soft services and reception are scoped in writing before mobilisation, with evidence captured where the work happens. Trained teams, agreed reporting formats and a commitment to integrity and professionalism underpin every contract.",
+    text: "At Allied Force Group, we deliver facilities management to look after people, premises and organisations. Security, soft services and reception are scoped in writing before mobilisation. Trained teams, agreed reporting formats and a commitment to integrity and professionalism underpin our work.",
   },
 };
 
 export const ourStory = {
-  title: "A group built for estates that cannot afford a gap in service",
-  text: "Allied Force Group brings security, engineering, cleaning and compliance under a single accountable contract. We sit alongside specialist group companies in security delivery, aviation staffing, workforce software and software development. Allied Force Group Ltd is not itself an SIA approved contractor — licensable security is contracted and delivered by CSTM Services Ltd. Scope is written before anyone attends site. Evidence is captured where the work happens. Both parties review the same figures.",
+  title: "A full facilities management company",
+  text: "Allied Force Group brings security, engineering, cleaning and compliance together as one facilities team for your building. We sit alongside specialist group companies in security delivery, aviation staffing, workforce software and software development. Allied Force Group Ltd is not itself an SIA approved contractor — licensable security is contracted and delivered by CSTM Services Ltd. Scope is written before anyone attends site.",
 };
 
 export const services = [
@@ -41,7 +41,7 @@ export const services = [
 
 export const brandStatement = {
   lines: ["We Are", "Allied", "Force", "Group"],
-  text: "We're Allied Force Group — the quality provider of facilities management services designed to offer bespoke solutions to their customers. From security and cleaning, to the concierge and property support, our services are designed to keep your work environment safe, clean, and efficient. As experts in the field of commercial facilities management, we work with businesses nationwide to maintain a professional, welcoming and well-managed space.",
+  text: "We're Allied Force Group — the quality provider of facilities management services designed to offer bespoke solutions to their customers. From security and cleaning, to the concierge and property support, our services are designed to keep your work environment safe, clean, and efficient. As experts in the field of commercial facilities management, we work with businesses to maintain a professional, welcoming and well-managed space.",
 };
 
 export const sectors = [
@@ -81,7 +81,7 @@ export const sectors = [
 ];
 
 export const expertise = {
-  title: "14+ Years of Proven Expertise in Providing Quality Services",
+  title: "Practical facilities management for your building",
   paragraphs: [
     "We serve all sizes of clients and realise that each site is unique. Our staff and then some Our team collaborates with every client to offer solutions applicable for their environment. With this it is possible for us at all times to provide you with reliable services in good quality and at reasonable prices.",
     "Allied Force Group, we recognise just how essential it is to become deeply immersed in our members and the communities they belong to. We provision and deliver services with an intelligence-driven management model. We place clear communication and the client with the smoothness of our delivery mechanism delivering practical, sustainable solutions.",
@@ -91,7 +91,7 @@ export const expertise = {
 export const whyChooseUs = {
   title: "Proven Excellence",
   intro:
-    "At Allied Force Group Ltd, we provide reliable facilities management services that help commercial and residential maintain safe, clean, and well-managed environments. With industry experience and a skilled team, we deliver professional security, cleaning, concierge, and reception services design according to your needs. Our trained professionals focus on quality, fast response, and cost-effective solutions, ensuring consistent and dependable service for every client.",
+    "At Allied Force Group Ltd, we provide reliable facilities management services that help commercial and residential maintain safe, clean, and well-managed environments. With industry experience and a skilled team, we deliver professional security, cleaning, concierge, and reception services design according to your needs. Our trained professionals focus on quality and cost-effective solutions, ensuring consistent and dependable service for every client.",
   stats: [
     { label: "Security", value: 90 },
     { label: "Cleaning", value: 85 },
@@ -115,24 +115,14 @@ export const whyChooseUs = {
 
 export const companyStats = [
   {
-    value: "10",
-    label: "UK regions covered",
-    icon: "map-pin" as const,
-  },
-  {
-    value: "SIA",
-    label: "Licensed officers",
-    icon: "shield" as const,
-  },
-  {
-    value: "8",
-    label: "Service disciplines",
+    value: "6",
+    label: "Services",
     icon: "sparkles" as const,
   },
   {
     value: "1",
     label: "London office",
-    icon: "clock" as const,
+    icon: "map-pin" as const,
   },
 ];
 
@@ -152,7 +142,7 @@ export const processSteps = [
     bullets: [
       "On-site or remote site walkthrough",
       "Risk and compliance review",
-      "Tailored scope for your sector",
+      "Tailored scope for your building",
     ],
   },
   {
@@ -163,7 +153,7 @@ export const processSteps = [
     bullets: [
       "Service plan aligned to your budget",
       "Flexible scheduling options",
-      "Single point of contact",
+      "One facilities team",
     ],
   },
   {
@@ -172,16 +162,16 @@ export const processSteps = [
     description:
       "Trained personnel deploy to your premises with the right equipment, induction, and handover processes to go live smoothly.",
     bullets: [
-      "SIA-licensed officers where required",
+      "Security personnel where required",
       "Cleaning supplies named in the specification",
-      "Rapid mobilisation UK-wide",
+      "Mobilisation planned with you",
     ],
   },
   {
     title: "Ongoing Monitoring & Support",
     icon: "/images/management.png",
     description:
-      "We monitor performance, maintain quality standards, and adapt services as your organisation's needs change — against the cover hours set in your service plan.",
+      "We monitor performance, maintain quality standards, and adapt services as your organisation's needs change.",
     bullets: [
       "Regular quality audits",
       "Dedicated account management",
@@ -206,7 +196,7 @@ export const faqs = [
   {
     question: "What facilities management services do you offer?",
     answer:
-      "We provide security personnel, soft services, front of house and related facilities disciplines — standalone or under one integrated contract. Scope is confirmed following a site review.",
+      "We provide security personnel, soft services, front of house and related facilities disciplines — standalone or together. Scope is confirmed following a site review.",
   },
   {
     question: "How do I get a proposal?",
@@ -235,7 +225,7 @@ export const seoBlock = {
   sections: [
     {
       title: "Facility Management",
-      text: "Allied Force Group delivers integrated facilities management for commercial and estate environments — security, soft services and reception under accountable contracts. Scope is written before mobilisation; performance is reviewed against agreed reporting.",
+      text: "Allied Force Group delivers integrated facilities management for commercial and estate environments — security, soft services and reception. Scope is written before mobilisation; performance is reviewed against agreed reporting.",
     },
     {
       title: "Cleaning Services",
@@ -255,8 +245,8 @@ export const seoBlock = {
 export const accreditation = {
   title: "Our Accreditation",
   eyebrow: "Accreditations",
-  titleLead: "Audited against schemes your procurement team",
-  titleAccent: "already recognises",
+  titleLead: "",
+  titleAccent: "",
   text: "",
   logos: [] as { src: string; alt: string; name: string; caption: string }[],
 };

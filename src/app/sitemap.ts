@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { sectors } from "@/data/sectors";
 import { serviceCategories } from "@/data/services";
 import { collectStaticSlugs } from "@/lib/service-tree";
 import { vacanciesPage } from "@/data/pages";
@@ -13,9 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
     "/services",
-    "/sectors",
     "/about",
-    "/accreditations",
     "/technology",
     "/case-studies",
     "/vacancies",
@@ -24,7 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/faq",
     "/contact",
     "/request-a-quote",
-    "/areas",
     "/locations",
     "/why-us",
     "/service-planner",
@@ -46,7 +42,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ),
   ]);
 
-  const sectorRoutes = sectors.map((sector) => `/sectors/${sector.slug}`);
   const careerRoutes = confirmation.vacanciesLive
     ? vacanciesPage.jobs.map((job) => `/careers/${job.slug}`)
     : [];
@@ -56,7 +51,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticRoutes,
     ...serviceRoutes,
-    ...sectorRoutes,
     ...careerRoutes,
     ...resourceRoutes,
     ...insightRoutes,

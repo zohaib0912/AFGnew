@@ -8,13 +8,15 @@ import { getBlogPostSlugs } from "@/data/blog";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://alliedforcegroup.com";
 
+/** Category pages that return a 301 are not listed. */
+const redirected = new Set(["/services/front-of-house"]);
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
     "/services",
     "/about",
     "/technology",
-    "/case-studies",
     "/vacancies",
     "/insights",
     "/resources",
@@ -32,15 +34,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/modern-slavery",
     "/terms-and-conditions",
     "/services/integrated-facilities-management",
+    "/services/hard-fm",
+    "/services/water-compliance",
+    "/services/vacant-property-management",
     "/services/consultancy",
   ];
 
-  const serviceRoutes = serviceCategories.flatMap((category) => [
-    category.basePath,
-    ...collectStaticSlugs(category.hub).map(
-      (slug) => `${category.basePath}/${slug.join("/")}`
-    ),
-  ]);
+  const serviceRoutes = serviceCategories
+    .filter((category) => !redirected.has(category.basePath))
+    .flatMap((category) => [
+      category.basePath,
+      ...collectStaticSlugs(category.hub).map(
+        (slug) => `${category.basePath}/${slug.join("/")}`
+      ),
+    ]);
 
   const careerRoutes = confirmation.vacanciesLive
     ? vacanciesPage.jobs.map((job) => `/careers/${job.slug}`)

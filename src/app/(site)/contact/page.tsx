@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Mail, Phone } from "lucide-react";
+import { ArrowRight, Phone } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
 import { ContactForm } from "@/components/forms/ContactForm";
@@ -9,9 +9,9 @@ import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { siteConfig, telHref } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Contact Us",
+  title: "Contact us",
   description:
-    "Contact Allied Force Group, a full facilities management company based in London. Call 0333 577 9988 or send us a message.",
+    "Contact Allied Force Group, a full facilities management company based in London. Call 0333 577 9988 or send us a message about your building.",
   alternates: { canonical: "/contact" },
 };
 
@@ -24,7 +24,7 @@ export default function ContactPage() {
     <>
       <PageHero
         title="Contact Allied Force Group"
-        description="Allied Force Group is a full facilities management company based in London. Call 0333 577 9988 or send us a message."
+        description="To talk to us about your building, call 0333 577 9988 or send a message using the form below. Allied Force Group is a full facilities management company based in London."
         breadcrumbs={[{ label: "Contact", href: "/contact" }]}
         primaryCta={{ label: "Request a quote", href: "/request-a-quote" }}
         secondaryCta={{ label: "Call Us", href: telHref(siteConfig.phone) }}
@@ -69,12 +69,6 @@ export default function ContactPage() {
                     >
                       {office.phone}
                     </a>
-                    <a
-                      href={`mailto:${office.email}`}
-                      className="block text-sm font-semibold text-accent transition-colors hover:underline"
-                    >
-                      {office.email}
-                    </a>
                   </div>
                   <p className="mt-6 flex-1 text-sm leading-relaxed text-muted">
                     {office.description}
@@ -96,7 +90,7 @@ export default function ContactPage() {
       <section className="bg-background py-16">
         <Container className="grid gap-12 lg:grid-cols-2">
           <div>
-            <h2 className="font-serif text-2xl font-semibold">Get in touch</h2>
+            <h2 className="font-serif text-2xl font-semibold">Where we're based</h2>
             <ul className="mt-6 space-y-4 text-muted">
               <li>
                 <a
@@ -105,15 +99,6 @@ export default function ContactPage() {
                 >
                   <Phone className="h-4 w-4 text-accent" />
                   {siteConfig.phone}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`mailto:${siteConfig.email}`}
-                  className="inline-flex items-center gap-2 hover:text-foreground"
-                >
-                  <Mail className="h-4 w-4 text-accent" />
-                  {siteConfig.email}
                 </a>
               </li>
             </ul>
@@ -128,7 +113,7 @@ export default function ContactPage() {
             </div>
           </div>
           <div className="rounded-2xl border border-border bg-card p-6 sm:p-8">
-            <h2 className="mb-6 font-serif text-2xl font-semibold">Send a message</h2>
+            <h2 className="mb-6 font-serif text-2xl font-semibold">Send us a message</h2>
             <ContactForm />
           </div>
         </Container>

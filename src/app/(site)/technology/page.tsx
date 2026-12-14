@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { TechnologyPageContent } from "@/components/about/TechnologyPageContent";
 
 export const metadata: Metadata = {
-  title: "Technology",
+  title: "How we use technology in FM",
   description:
-    "The records Allied Force Group keeps for your building: maintenance, water and energy records, and what a useful record holds.",
+    "How Allied Force Group keeps records of facilities work for your building. Call 0333 577 9988 to ask how a job on your site would be recorded.",
   alternates: { canonical: "/technology" },
+  robots: { index: false, follow: true },
 };
 
 export default function TechnologyPage() {

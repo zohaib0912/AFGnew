@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { AboutPageContent } from "@/components/about/AboutPageContent";
 
 export const metadata: Metadata = {
-  title: "About Allied Force Group",
+  title: "About us",
   description:
-    "Allied Force Group is a full facilities management company based in London, with six services and a group of companies that includes CSTM Services Ltd for security.",
+    "Allied Force Group is a full facilities management company based in London, offering six services from Integrated FM to Sustainability and energy.",
   alternates: { canonical: "/about" },
 };
 

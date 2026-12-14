@@ -5,9 +5,9 @@ import { QuoteForm } from "@/components/forms/QuoteForm";
 import { siteConfig, telHref } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Request a quote",
+  title: "Request a facilities management quote",
   description:
-    "Request a quote from Allied Force Group, a full facilities management company based in London. Tell us about your building and the services you need.",
+    "Request a quote from Allied Force Group for Integrated FM, Hard FM, Soft services, Water compliance, vacant property or energy work. Or call 0333 577 9988.",
   alternates: { canonical: "/request-a-quote" },
 };
 
@@ -15,8 +15,8 @@ export default function QuotePage() {
   return (
     <>
       <PageHero
-        title="Tell us about your building"
-        description="Send us the building's address, type and size, the services you need now and any dates that matter. We will come back to you and suggest where to start."
+        title="Request a facilities management quote"
+        description="To get a quote, send us the details of your building below. Tell us which of our services you need, where the building is and when you'd like to start. We'll get in touch to talk it through. You can also call 0333 577 9988."
         breadcrumbs={[{ label: "Request a quote", href: "/request-a-quote" }]}
         primaryCta={{ label: "Call the team", href: telHref(siteConfig.phone) }}
         secondaryCta={{ label: "Contact Our Team", href: "/contact" }}

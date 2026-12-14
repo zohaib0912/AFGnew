@@ -30,6 +30,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: post.seoTitle ?? post.title,
     description: post.excerpt,
     alternates: { canonical: `/insights/${slug}` },
+    ...(["personnel-screening-in-practice", "reception-that-protects-and-welcomes"].includes(slug)
+      ? { robots: { index: false, follow: true } }
+      : {}),
     openGraph: {
       title: post.title,
       description: post.excerpt,

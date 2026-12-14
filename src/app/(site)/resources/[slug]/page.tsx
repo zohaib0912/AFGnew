@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: guide.title,
     description: guide.summary,
     alternates: { canonical: `/resources/${guide.slug}` },
+    ...(guide.slug === "security-handover-sheet" ? { robots: { index: false, follow: true } } : {}),
   };
 }
 

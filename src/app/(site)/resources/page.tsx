@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { ResourcesPageContent } from "@/components/resources/ResourcesPageContent";
 
 export const metadata: Metadata = {
-  title: "Resources | Facilities Guides and Checklists",
+  title: "FM guides and checklists",
   description:
-    "Practical facilities guides and checklists: contract mobilisation, site audits, water compliance records, security handovers, cleaning specifications and statutory planning.",
+    "Facilities management guides and checklists: contract mobilisation, site audits, water compliance records, cleaning specifications and statutory planning.",
   alternates: { canonical: "/resources" },
 };
 

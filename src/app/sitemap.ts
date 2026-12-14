@@ -59,13 +59,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((slug) => !noindexInsights.has(slug))
     .map((slug) => `/insights/${slug}`);
 
-  return [
-    ...staticRoutes,
-    ...serviceRoutes,
-    ...careerRoutes,
-    ...resourceRoutes,
-    ...insightRoutes,
-  ].map((path) => ({
+  return Array.from(
+    new Set([
+      ...staticRoutes,
+      ...serviceRoutes,
+      ...careerRoutes,
+      ...resourceRoutes,
+      ...insightRoutes,
+    ])
+  ).map((path) => ({
     url: `${siteUrl}${path}`,
     changeFrequency: "weekly" as const,
     priority: path === "" ? 1 : 0.7,

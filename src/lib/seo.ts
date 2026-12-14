@@ -22,6 +22,16 @@ export function organizationJsonLd() {
   };
 }
 
+export function websiteJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: siteConfig.name,
+    url: siteUrl,
+    inLanguage: "en-GB",
+  };
+}
+
 export function localBusinessJsonLd() {
   return {
     "@context": "https://schema.org",

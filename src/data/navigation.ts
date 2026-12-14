@@ -8,6 +8,7 @@ export type NavItem = {
 /**
  * Top-level IA: six services, why us, insights, contact.
  * Mega-menu mechanism is kept for Services and Insights.
+ * Header.tsx finds the catalogue link by the word "catalogue" in its label.
  */
 export const mainNav: NavItem[] = [
   {
@@ -45,7 +46,7 @@ export const mainNav: NavItem[] = [
         description: "Energy efficiency and responsible delivery",
       },
       {
-        label: "View all services →",
+        label: "View the full service catalogue →",
         href: "/services",
         description: "All our services in one place",
       },

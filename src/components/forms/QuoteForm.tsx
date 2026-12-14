@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/Button";
-import { sectors } from "@/data/sectors";
 
 type FormState = "idle" | "loading" | "success" | "error";
 
@@ -11,13 +10,12 @@ const services = [
   "Integrated FM",
   "Hard FM",
   "Soft services",
-  "Security personnel",
-  "Security systems",
   "Water compliance",
   "Vacant property management",
   "Sustainability and energy",
-  "Front of house",
-  "Other",
+  "Building Compliance Health Check (£495 per building, ex VAT)",
+  "Security add-on (through CSTM Services)",
+  "Not sure yet",
 ];
 
 export function QuoteForm() {
@@ -67,10 +65,10 @@ export function QuoteForm() {
         <Field name="email" label="Email" type="email" required />
         <Field name="phone" label="Phone" type="tel" required />
         <Select name="service" label="Service" required options={services} />
-        <Select
+        <Field
           name="sector"
-          label="Sector"
-          options={sectors.map((sector) => sector.title)}
+          label="Building type (optional)"
+          placeholder="e.g. office, empty retail unit"
         />
         <Field name="location" label="Location" required />
         <Field name="sites" label="Number of sites" />
@@ -117,11 +115,13 @@ function Field({
   label,
   type = "text",
   required,
+  placeholder,
 }: {
   name: string;
   label: string;
   type?: string;
   required?: boolean;
+  placeholder?: string;
 }) {
   return (
     <div>
@@ -129,7 +129,7 @@ function Field({
         {label}
         {required ? " *" : ""}
       </label>
-      <input id={name} name={name} type={type} required={required} className="input-field" />
+      <input id={name} name={name} type={type} required={required} placeholder={placeholder} className="input-field" />
     </div>
   );
 }

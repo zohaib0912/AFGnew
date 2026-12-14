@@ -23,7 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/faq",
     "/contact",
     "/request-a-quote",
-    "/locations",
     "/why-us",
     "/service-planner",
     "/privacy-policy",
@@ -52,8 +51,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const careerRoutes = confirmation.vacanciesLive
     ? vacanciesPage.jobs.map((job) => `/careers/${job.slug}`)
     : [];
-  const resourceRoutes = getResourceSlugs().map((slug) => `/resources/${slug}`);
-  const insightRoutes = getBlogPostSlugs().map((slug) => `/insights/${slug}`);
+  const resourceRoutes = getResourceSlugs()
+    .filter((slug) => slug !== "security-handover-sheet")
+    .map((slug) => `/resources/${slug}`);
+  const noindexInsights = new Set(["personnel-screening-in-practice", "reception-that-protects-and-welcomes"]);
+  const insightRoutes = getBlogPostSlugs()
+    .filter((slug) => !noindexInsights.has(slug))
+    .map((slug) => `/insights/${slug}`);
 
   return [
     ...staticRoutes,

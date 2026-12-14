@@ -28,8 +28,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/our-approach", destination: "/why-us", permanent: true },
-      { source: "/areas", destination: "/locations", permanent: true },
-      { source: "/areas/:path*", destination: "/locations", permanent: true },
+      { source: "/areas", destination: "/contact", permanent: true },
+      { source: "/areas/:path*", destination: "/contact", permanent: true },
+      { source: "/locations", destination: "/contact", permanent: true },
+      { source: "/services/soft-services", destination: "/services/cleaning", permanent: true },
+      { source: "/services/integrated-fm", destination: "/services/integrated-facilities-management", permanent: true },
       { source: "/sectors", destination: "/services", permanent: true },
       { source: "/sectors/:slug", destination: "/services", permanent: true },
       { source: "/accreditations", destination: "/about", permanent: true },

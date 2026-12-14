@@ -58,12 +58,12 @@ export const postsB: Omit<BlogPost, "readingMinutes">[] = [
     title: "Facilities technology that earns its place",
     slug: "facilities-technology-that-earns-its-place",
     excerpt:
-      "A system is worth having when it captures evidence where the work happens, not afterwards in a spreadsheet.",
+      "What to look for in facilities management technology: records captured where the work happens, planned and reactive jobs in one view, clear owners.",
     category: "Technology",
     publishedAt: "2026-06-16",
     image: media.technology,
     imageAlt: "Facilities operative capturing site evidence on a tablet",
-    seoTitle: "Facilities Management Technology and Site Evidence UK",
+    seoTitle: "FM technology: what's worth having",
     body: [
       {
         type: "p",
@@ -160,12 +160,12 @@ export const postsB: Omit<BlogPost, "readingMinutes">[] = [
     title: "Energy and sustainability reporting for estates teams",
     slug: "energy-and-sustainability-reporting-for-estates",
     excerpt:
-      "Useful sustainability reporting starts with meters, maintenance and behaviour — not a glossy annual PDF.",
+      "A practical guide to energy and sustainability reporting for estates teams: measure what you can influence, link maintenance to performance, keep it honest.",
     category: "Sustainability",
     publishedAt: "2026-06-04",
     image: media.sustainability,
     imageAlt: "Commercial building energy and sustainability systems",
-    seoTitle: "Estate Energy and Sustainability Reporting UK FM Guide",
+    seoTitle: "Energy reporting for estates teams",
     body: [
       {
         type: "p",

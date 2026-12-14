@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { sectors } from "@/data/sectors";
 import { serviceCategories } from "@/data/services";
 import { collectStaticSlugs } from "@/lib/service-tree";
 import { vacanciesPage } from "@/data/pages";
@@ -9,22 +8,21 @@ import { getBlogPostSlugs } from "@/data/blog";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://alliedforcegroup.com";
 
+/** Category pages that return a 301 are not listed. */
+const redirected = new Set(["/services/front-of-house"]);
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
     "/services",
-    "/sectors",
     "/about",
-    "/accreditations",
     "/technology",
-    "/case-studies",
     "/vacancies",
     "/insights",
     "/resources",
     "/faq",
     "/contact",
     "/request-a-quote",
-    "/areas",
     "/locations",
     "/why-us",
     "/service-planner",
@@ -36,17 +34,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/modern-slavery",
     "/terms-and-conditions",
     "/services/integrated-facilities-management",
+    "/services/hard-fm",
+    "/services/water-compliance",
+    "/services/vacant-property-management",
     "/services/consultancy",
   ];
 
-  const serviceRoutes = serviceCategories.flatMap((category) => [
-    category.basePath,
-    ...collectStaticSlugs(category.hub).map(
-      (slug) => `${category.basePath}/${slug.join("/")}`
-    ),
-  ]);
+  const serviceRoutes = serviceCategories
+    .filter((category) => !redirected.has(category.basePath))
+    .flatMap((category) => [
+      category.basePath,
+      ...collectStaticSlugs(category.hub).map(
+        (slug) => `${category.basePath}/${slug.join("/")}`
+      ),
+    ]);
 
-  const sectorRoutes = sectors.map((sector) => `/sectors/${sector.slug}`);
   const careerRoutes = confirmation.vacanciesLive
     ? vacanciesPage.jobs.map((job) => `/careers/${job.slug}`)
     : [];
@@ -56,7 +58,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticRoutes,
     ...serviceRoutes,
-    ...sectorRoutes,
     ...careerRoutes,
     ...resourceRoutes,
     ...insightRoutes,

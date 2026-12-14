@@ -14,7 +14,7 @@ export const serviceCategories: ServiceCategory[] = [
   {
     id: "security",
     basePath: "/services/security",
-    label: "Security personnel",
+    label: "Security",
     hub: securityHub,
   },
   {
@@ -47,66 +47,55 @@ export function buildServicesNav(): NavItem[] {
   }));
 }
 
+function hubFeatures(hub: ServiceNode) {
+  return (hub.children ?? []).map((child) => ({
+    id: child.slug,
+    title: child.title,
+    description:
+      hub.offerings?.find((o) => o.slug === child.slug)?.description ??
+      child.heroDescription,
+  }));
+}
+
 export const serviceHubs = {
   cleaning: {
     title: cleaningHub.title,
     description: cleaningHub.heroDescription,
-    features: (cleaningHub.children ?? []).map((child) => ({
-      id: child.slug,
-      title: child.title,
-      description:
-        cleaningHub.offerings?.find((o) => o.slug === child.slug)?.description ??
-        child.heroDescription,
-    })),
+    features: hubFeatures(cleaningHub),
   },
   security: {
     title: securityHub.title,
     description: securityHub.heroDescription,
-    features: (securityHub.children ?? []).map((child) => ({
-      id: child.slug,
-      title: child.title,
-      description:
-        securityHub.offerings?.find((o) => o.slug === child.slug)?.description ??
-        child.heroDescription,
-    })),
+    features: hubFeatures(securityHub),
   },
   concierge: {
     title: conciergeHub.title,
     description: conciergeHub.heroDescription,
-    features: (conciergeHub.children ?? []).map((child) => ({
-      id: child.slug,
-      title: child.title,
-      description:
-        conciergeHub.offerings?.find((o) => o.slug === child.slug)?.description ??
-        child.heroDescription,
-    })),
+    features: hubFeatures(conciergeHub),
   },
   overview: {
     title: "Our Services",
     description:
-      "Security personnel, soft services and front of house delivered under written scopes — standalone or inside one integrated contract.",
+      "Allied Force Group is a full facilities management company based in London. Six services, as one facilities team for your building.",
     intro: {
-      title: "Security, soft services and front of house",
-      text: "SIA-licensed officers, cleaning written as a specification, and reception that protects the building as well as welcoming people.",
+      title: "One facilities team for your building",
+      text: "Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy.",
     },
     services: [
       {
-        title: "Security personnel",
-        description:
-          "Manned guarding, mobile patrols, remote monitoring and specialist deployments.",
-        href: "/services/security",
+        title: "Integrated FM",
+        description: "One facilities team for your building.",
+        href: "/services/integrated-facilities-management",
       },
       {
         title: "Soft services",
-        description:
-          "Daily and periodic cleaning, hygiene, front of house presentation and segregated waste.",
+        description: "Cleaning, waste, presentation and grounds.",
         href: "/services/cleaning",
       },
       {
-        title: "Front of house",
-        description:
-          "Visitor management, desk access control, corporate reception and entrance incident handling.",
-        href: "/services/front-of-house",
+        title: "Hard FM",
+        description: "The building's fabric and the systems that keep it running.",
+        href: "/services/hard-fm",
       },
     ],
   },

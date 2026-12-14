@@ -1,4 +1,7 @@
 import { media } from "./media";
+import { extraServiceDetailPages } from "./service-detail-extra";
+
+export { servicesHubSeo } from "./services-hub-seo";
 
 export type ServiceDetailPage = {
   slug: string;
@@ -23,489 +26,238 @@ export type ServiceDetailPage = {
   ctaTitle: string;
 };
 
-export const serviceDetailPages: ServiceDetailPage[] = [
+/**
+ * Copy for the six service lines, written under Offer and claims rev 8a.
+ * Soft services lives in services/cleaning.ts. Security is not one of the six lines.
+ */
+const corePages: ServiceDetailPage[] = [
   {
     slug: "integrated-facilities-management",
     eyebrow: "Integrated FM",
-    title: "One contract, one team, one version of the truth",
+    title: "Integrated facilities management services",
     description:
-      "Engineering, site services and security managed together, with a single point of contact, one reporting pack and a shared escalation route.",
-    metaTitle: "Integrated Facilities Management UK | Allied Force Group",
+      "Allied Force Group is a full facilities management company offering integrated facilities management services, as one facilities team for your building.",
+    metaTitle: "Integrated Facilities Management | Allied Force Group",
     metaDescription:
-      "Integrated FM from Allied Force Group: hard FM, soft services and security under one contract, one mobilisation plan and one reporting pack.",
+      "Integrated facilities management services from Allied Force Group: Hard FM, Soft services, Water compliance and more as one facilities team for your building.",
     image: media.facilities,
     href: "/services/integrated-facilities-management",
-    overviewHeading: "Where multi-supplier estates actually fail",
+    overviewHeading: "What integrated facilities management means",
     overview: [
-      "Most estates do not fail on capability. They fail in the gaps — the incident the guarding provider logged, the repair the engineering contractor closed, and the cleaning record that sits in a third system nobody cross-references.",
-      "Under an integrated contract there is one mobilisation plan, one escalation route, one reporting pack and one person accountable for all of it. When something goes wrong, there is no conversation about whose scope it was.",
-      "Allied Force Group delivers integrated facilities management across commercial, healthcare, education, logistics, public sector, vacant property, data centre and rail environments. Scope, frequencies and access are confirmed following a site review.",
+      "Integrated facilities management is the practice of bringing the services a building needs together with one provider, instead of splitting them between separate contractors. The building's fabric and systems, the day-to-day services, the water systems and the energy side can be planned together rather than bought one by one.",
+      "For the people who run the building, the difference is practical. There can be fewer suppliers to coordinate and fewer companies to chase when something needs to change. It can also mean one plan for the building, instead of several plans that were never written to fit together.",
     ],
-    whatMattersHeading: "What matters on an integrated estate",
+    whatMattersHeading: "When integrated FM is worth a look",
     whatMatters: [
-      "A single helpdesk route for job logging across every discipline on the contract",
-      "Planned maintenance scheduled by asset, with records kept current",
-      "Photographic, timestamped evidence against completed tasks",
-      "Security treated as a primary discipline, not a bolt-on to cleaning",
-      "Contract reviews with the same figures in front of both parties",
-      "Named account management that survives shift changes and supplier noise",
+      "You have several contractors whose jobs overlap, and it isn't always clear whose job something is",
+      "Jobs or records get lost in the handover between one supplier and the next",
+      "Your records for different services sit in different places and formats",
+      "Several contracts end around the same time, so you're re-tendering anyway",
+      "You're taking on a new building, or a new lease, and want to set things up once",
     ],
-    offeringsHeading: "Disciplines that sit inside one contract",
+    offeringsHeading: "What integrated facilities management covers",
     offerings: [
       {
         title: "Hard FM",
-        text: "Planned and reactive mechanical, electrical and fabric maintenance recorded against the asset register.",
+        text: "The building itself: its fabric and the systems that keep it running.",
       },
       {
         title: "Soft services",
-        text: "Daily and periodic cleaning, hygiene, front of house, grounds and segregated waste to a written specification.",
-      },
-      {
-        title: "Security personnel",
-        text: "SIA-licensed guarding, patrols, keyholding and reception security briefed to your site before the first shift.",
-      },
-      {
-        title: "Security systems",
-        text: "CCTV, access control and alarms under the same reporting pack as the officers attending site.",
+        text: "The day-to-day services that keep a building clean and pleasant to use.",
       },
       {
         title: "Water compliance",
-        text: "Legionella and water hygiene programmes with dated records captured at the point of work.",
+        text: "Water hygiene for your building's water systems, and the records that go with it.",
       },
       {
-        title: "Account management",
-        text: "One mobilisation plan, one escalation ladder and structured reviews against the written scope.",
+        title: "Vacant property management",
+        text: "Looking after buildings while they stand empty.",
+      },
+      {
+        title: "Sustainability and energy",
+        text: "Help with how your building uses energy and what you report about it.",
       },
     ],
-    evidenceHeading: "Evidence you receive",
+    evidenceHeading: "What to have ready when you ask for a quote",
     evidence: [
-      "One reporting pack covering every service on the estate",
-      "A single helpdesk route for job logging across all disciplines",
-      "Planned maintenance scheduled by asset, records kept current",
-      "Photographic, timestamped evidence against completed tasks",
-      "Contract reviews with the same figures in front of both parties",
+      "The building's address, type and rough size",
+      "The services you have in place now, and who provides them",
+      "When your current contracts end",
+      "What isn't working at the moment",
+      "Any dates that matter, such as a lease start, an inspection or a handover",
     ],
-    approachHeading: "How we run integrated FM",
+    approachHeading: "You don't have to move everything at once",
     approach:
-      "We survey the estate, write the scope down, mobilise with inductions and access in place, then operate to that document. Evidence is captured where the work happens. Reviews use the same pack both parties already hold — not a slide deck written afterwards.",
+      "Moving every service to a new provider on the same day can be more disruption than a building needs. You can start with one or two services, for example Hard FM and Water compliance. Others can be added as your current contracts come to an end. That way each change is planned. Send what you have through our request a quote form, or call 0333 577 9988, and we'll come back to you.",
     faqs: [
       {
-        question: "Can I take only some disciplines under integrated FM?",
+        question: "Can one company do cleaning, maintenance and water hygiene for our building?",
         answer:
-          "Yes. You can start with security and soft services, or hard FM and water compliance, and expand later. The contract structure is designed so additional disciplines join the same reporting pack.",
+          "Yes. Allied Force Group offers Soft services, Hard FM and Water compliance as one facilities team for your building.",
       },
       {
-        question: "Do you replace all incumbent suppliers at once?",
+        question: "What is the difference between integrated FM and buying each service separately?",
         answer:
-          "Transition arrangements are agreed openly. We do not take work where the incumbent has not been told. Mobilisation follows a written plan after the site review.",
+          "With integrated FM, the services a building needs are planned together with one provider. Buying separately means a contract for each service, each with its own contact and records. Integrated FM suits buildings where several contractors' jobs overlap.",
       },
       {
-        question: "How is scope confirmed?",
-        answer:
-          "Following a site review. Frequencies, access, permits and reporting format are written down before anyone attends.",
+        question: "How do I contact Allied Force Group?",
+        answer: "Call 0333 577 9988 or use our request a quote form.",
       },
     ],
-    ctaTitle: "Build a coordinated service plan for your estate",
+    ctaTitle: "Talk to us about your building",
   },
   {
     slug: "hard-fm",
     eyebrow: "Hard FM",
-    title: "Planned and reactive maintenance, recorded against the asset register",
+    title: "Hard FM services",
     description:
-      "Mechanical, electrical and fabric maintenance across HVAC, power, plumbing, fabric and fire and life-safety support.",
-    metaTitle: "Hard FM & Building Maintenance UK | Allied Force Group",
+      "Hard FM is the part of facilities management that looks after the building itself: its fabric and the systems that keep it running. Allied Force Group is a full facilities management company based in London.",
+    metaTitle: "Hard FM Services | Allied Force Group",
     metaDescription:
-      "Hard FM from Allied Force Group: planned and reactive M&E and fabric maintenance recorded against the asset register for UK estates.",
+      "Hard FM services from Allied Force Group, a full facilities management company based in London. One facilities team for your building. Call 0333 577 9988.",
     image: media.hardFm,
     href: "/services/hard-fm",
-    overviewHeading: "What sits inside a hard FM contract",
+    overviewHeading: "What is hard FM?",
     overview: [
-      "Hard facilities management keeps the asset running: plant, power, plumbing, fabric and life-safety support. Work is planned where it can be, and reactive where it must be — with every attendance recorded against the asset register.",
-      "Estates teams need more than a call-out number. They need dated records, clear job ownership and a reporting pack that survives an audit or a tender review.",
-      "Allied Force Group delivers hard FM standalone or inside an integrated facilities contract. Scope and delivery arrangements are confirmed following a site review.",
+      "Hard FM is the half of facilities management that looks after the physical building and the fixed systems inside it. Soft FM is the other half, covering the services that people in the building use day to day, such as cleaning. The split matters because the two halves are bought, planned and checked in different ways.",
+      "Hard FM work is tied to the building. A boiler, a lift or a roof doesn't move when a tenant changes, and the records about it need to stay with the building too.",
     ],
-    whatMattersHeading: "What matters in hard FM delivery",
+    whatMattersHeading: "What hard FM covers",
     whatMatters: [
-      "Asset-register recording for planned and reactive work",
-      "Attendance windows that respect occupancy and critical operations",
-      "Clear escalation when plant or fabric issues affect security or soft services",
-      "Evidence at the point of work — not reconstructed before a review",
-      "Coordination with water compliance, security and cleaning where they share the estate",
+      "Mechanical and electrical (M&E) systems: heating, hot and cold water plant, electrical distribution, lighting and the controls that run them",
+      "Heating, ventilation and air conditioning (HVAC): the plant that keeps the air in the building at the right temperature and quality",
+      "Building fabric: roofs, walls, windows, doors, floors and the finishes inside",
+      "Planned maintenance: work booked in advance on a schedule, so equipment is checked and serviced before it fails",
+      "Reactive maintenance: repairs when something breaks or stops working",
     ],
-    offeringsHeading: "Hard FM service elements",
+    offeringsHeading: "How Hard FM fits with our other services",
     offerings: [
       {
-        title: "Mechanical & electrical",
-        text: "Planned and reactive maintenance across HVAC, power and plumbing systems.",
+        title: "Soft services",
+        text: "The jobs overlap: a leaking pipe can be a maintenance job, a cleaning job and a water hygiene question at the same time.",
       },
       {
-        title: "Fabric & building envelope",
-        text: "Fabric works that keep the asset presentable and weather-tight.",
+        title: "Water compliance",
+        text: "Hot water plant and pipework are part of Hard FM, and water hygiene records sit alongside them.",
       },
       {
-        title: "Fire & life-safety support",
-        text: "Support recorded against the asset register and your site procedures.",
-      },
-      {
-        title: "Reactive attendance",
-        text: "Call-out attendance planned with your site team, with evidence at the point of work.",
+        title: "Integrated FM",
+        text: "If you want several services planned together, our Integrated FM page explains how that works.",
       },
     ],
-    evidenceHeading: "Evidence you receive",
+    evidenceHeading: "Duties that sit with the building owner",
     evidence: [
-      "Job records linked to assets where the register is provided",
-      "Attendance notes and photographic evidence where specified",
-      "Remedial actions tracked to closure",
-      "Review packs aligned to the written hard FM scope",
+      "Keeping electrical systems safe, under the Electricity at Work Regulations 1989",
+      "Inspecting lifts and other lifting equipment, under the Lifting Operations and Lifting Equipment Regulations 1998 (LOLER)",
+      "Examining pressure systems such as some boilers and compressors, under the Pressure Systems Safety Regulations 2000",
+      "Inspecting larger air conditioning systems, under the Energy Performance of Buildings Regulations",
+      "Maintaining fire safety systems, under the Regulatory Reform (Fire Safety) Order 2005",
     ],
-    approachHeading: "How we run hard FM on your sites",
+    approachHeading: "What to have ready when you ask for a quote",
     approach:
-      "We walk the site, agree the asset list and frequencies in writing, then mobilise with access and permits in place. Planned work follows the calendar you signed; reactive work follows the escalation route you approved.",
+      "The duty stays with the person responsible for the building, even when a contractor does the work, so keep records of what was checked, when, and by whom. Which duties apply depends on what is in your building, so it's worth checking with a competent person. You don't need a full maintenance schedule to start. Useful details are the building's address, type and rough size, the main plant and systems if you know them, who maintains the building now and when that contract ends, and any recent inspection reports or known problems. Call 0333 577 9988 or use our request a quote form.",
     faqs: [
       {
-        question: "Is hard FM available without soft services or security?",
+        question: "What is hard FM?",
         answer:
-          "Yes. Hard FM can run as a standalone line or inside integrated FM with one reporting pack.",
+          "Hard FM is the part of facilities management that covers a building's physical fabric and fixed systems. Examples are mechanical and electrical plant, heating, ventilation and air conditioning, and the structure itself. It includes planned maintenance booked in advance and reactive repairs when something breaks.",
       },
       {
-        question: "How are reactive call-outs handled?",
+        question: "What is the difference between hard FM and soft FM?",
         answer:
-          "Through the helpdesk or named contact agreed in the service plan, with attendance and outcomes recorded against the job.",
+          "Hard FM looks after the building and its fixed systems, such as plant, lifts and the building fabric. Soft FM covers the services people use day to day, such as cleaning. Allied Force Group offers both, as Hard FM and Soft services.",
       },
       {
-        question: "Do you work to the asset register?",
+        question: "Who is responsible for maintenance duties in a commercial building?",
         answer:
-          "Yes. Where an asset register is provided, planned and reactive work is recorded against it so both parties can review the same list.",
+          "The duties sit with whoever is responsible for the building, such as the employer, landlord or person in control of the premises. A contractor can carry out the work, but the duty stays with that person, so they should keep records of what was checked and when.",
+      },
+      {
+        question: "How do I contact Allied Force Group about Hard FM?",
+        answer: "Call 0333 577 9988 or use our request a quote form.",
       },
     ],
-    ctaTitle: "Discuss hard FM for your estate",
-  },
-  {
-    slug: "security-systems",
-    eyebrow: "Security systems",
-    title: "Systems and officers under one reporting pack",
-    description:
-      "CCTV, access control and alarms delivered alongside security personnel — so incidents are not split across suppliers.",
-    metaTitle: "Security Systems UK | CCTV, Access & Alarms | Allied Force Group",
-    metaDescription:
-      "CCTV, access control and alarms from Allied Force Group, delivered with security personnel under one reporting pack for UK estates.",
-    image: media.securitySystems,
-    href: "/services/security-systems",
-    overviewHeading: "Why systems and personnel belong in the same contract",
-    overview: [
-      "When cameras are supplied by one company and officers by another, every incident becomes a reconciliation exercise between two sets of records.",
-      "Here the footage, the access log and the officer's report sit in the same pack, against the same timestamp. That is the operational case for putting systems and personnel under one accountable relationship.",
-      "Delivery arrangements for CCTV, access control and alarms are confirmed following a site review and can run with manned guarding, patrols and keyholding.",
-    ],
-    whatMattersHeading: "What matters in security systems",
-    whatMatters: [
-      "Coverage designed around yards, gates, entrances and high-value areas",
-      "Access rules that match how the building actually operates",
-      "Alarm pathways that connect to keyholding and patrol cover",
-      "Incident logs that reconcile to officer reports",
-      "One named contact for systems and people on the estate",
-    ],
-    offeringsHeading: "Systems that support the site",
-    offerings: [
-      {
-        title: "CCTV",
-        text: "Camera coverage for yards, gates, entrances and high-value areas, aligned to your monitoring arrangements.",
-      },
-      {
-        title: "Access control",
-        text: "Controlled entry for multi-tenant, technical and high-security estates.",
-      },
-      {
-        title: "Alarms & monitoring",
-        text: "Alarm response pathways that connect to keyholding and patrol cover where required.",
-      },
-      {
-        title: "Integrated with personnel",
-        text: "Systems and officers under one reporting pack so incidents are not split across suppliers.",
-      },
-    ],
-    evidenceHeading: "Evidence you receive",
-    evidence: [
-      "Incident logs with timestamps aligned to officer reports where both are in scope",
-      "Access and attendance records in the format agreed in the service plan",
-      "Review packs that treat systems and people as one security operation",
-    ],
-    approachHeading: "How we deliver security systems",
-    approach:
-      "We survey the estate, map critical areas and access points, then write the systems scope alongside any personnel cover. Monitoring and response pathways are agreed before go-live — not improvised after the first alarm.",
-    faqs: [
-      {
-        question: "Can security systems run without manned guarding?",
-        answer:
-          "Yes. Systems can run standalone, or with personnel under one contract and one reporting pack.",
-      },
-      {
-        question: "Do you monitor cameras yourself?",
-        answer:
-          "Monitoring arrangements are specified in the service plan. Where remote monitoring is included, incident logs are written to reconcile with on-site response.",
-      },
-      {
-        question: "How is scope confirmed?",
-        answer:
-          "Following a site review. Camera coverage, access rules and alarm pathways are written down before installation or takeover.",
-      },
-    ],
-    ctaTitle: "Talk through security systems for your sites",
+    ctaTitle: "Talk to us about your building",
   },
   {
     slug: "water-compliance",
     eyebrow: "Water compliance",
-    title: "Water compliance records that stand up to inspection",
+    title: "Water compliance services",
     description:
-      "Legionella and water hygiene risk assessment, monitoring and record-keeping with evidence captured at the point of work.",
-    metaTitle: "Water Compliance & Legionella UK | Allied Force Group",
+      "Water compliance is about keeping a building's water systems safe to use, and keeping the records that show what has been done. Allied Force Group is a full facilities management company based in London.",
+    metaTitle: "Water Compliance Services | Allied Force Group",
     metaDescription:
-      "Water compliance from Allied Force Group: Legionella risk assessment, monitoring and dated records for healthcare, commercial and multi-site estates.",
+      "Water compliance services from Allied Force Group, part of one facilities team for your building. We're based in London. Call 0333 577 9988 to talk it through.",
     image: media.waterCompliance,
     href: "/services/water-compliance",
-    overviewHeading: "The records a water safety file is expected to hold",
+    overviewHeading: "What is water compliance?",
     overview: [
-      "Water compliance is judged on the file: risk assessment, monitoring, sampling, remedials and dated evidence that the work happened when it was due.",
-      "Programmes are built against ACOP L8 and HSG274, with dated records captured at the point of work rather than reconstructed before an audit.",
-      "Delivery covers estates that are inspected — healthcare, commercial, education and multi-site portfolios — with frequencies and access agreed in writing before mobilisation.",
+      "Water compliance, also called water hygiene, is the work of controlling bacteria risks in a building's water systems. It means finding each risk, keeping it in check and writing down what was done. Water stored or moving through pipes, tanks, showers and cooling plant can grow bacteria, including the bacteria that cause Legionnaires' disease. The risk rises where water sits still or stays at temperatures between about 20°C and 45°C.",
+      "The risk changes with the building. An office with a few kitchens and washrooms is different from a hotel with hundreds of showers. A building that has stood empty for months is different again.",
     ],
-    whatMattersHeading: "What matters in water compliance",
+    whatMattersHeading: "What the law asks of the duty holder",
     whatMatters: [
-      "A current risk assessment against the system inventory",
-      "Scheduled temperature checks and sampling with dated records",
-      "Remedial actions owned and tracked to closure",
-      "Access windows that do not disrupt clinical or occupied areas without agreement",
-      "A file that can be handed to an auditor without a scramble",
+      "A risk assessment of the water systems, carried out by a competent person and reviewed when things change",
+      "A named person responsible for managing the risk day to day",
+      "A written scheme to control the risks the assessment finds",
+      "The checks the scheme sets, such as temperature checks and flushing of outlets that are little used",
+      "Records of the assessment, the scheme and the checks",
     ],
-    offeringsHeading: "What the programme covers",
+    offeringsHeading: "Water compliance as part of one facilities team",
     offerings: [
       {
-        title: "Risk assessment",
-        text: "Legionella and related water hygiene risk assessment against your system inventory.",
+        title: "Hard FM",
+        text: "Hot water plant and pipework are part of Hard FM.",
       },
       {
-        title: "Monitoring programmes",
-        text: "Scheduled temperature checks, sampling and remedial actions with dated records.",
+        title: "Soft services",
+        text: "Outlets in rooms that are rarely used need flushing.",
       },
       {
-        title: "Record-keeping",
-        text: "Evidence captured at the point of work so audit packs are ready when needed.",
-      },
-      {
-        title: "Remedial coordination",
-        text: "Follow-up works coordinated through your account contact under one reporting pack.",
+        title: "Integrated FM",
+        text: "Water compliance can be planned with our other services as part of Integrated FM.",
       },
     ],
-    evidenceHeading: "Evidence you receive",
+    evidenceHeading: "Keeping records",
     evidence: [
-      "Dated monitoring and sampling records",
-      "Risk assessment documentation aligned to the written programme",
-      "Remedial logs tracked to closure",
-      "Audit-ready packs assembled from live site evidence",
+      "The current risk assessment",
+      "The written scheme and who is responsible",
+      "A log of the checks, with dates and results",
     ],
-    approachHeading: "How we run water compliance",
+    approachHeading: "Who is responsible",
     approach:
-      "We review the estate and system inventory, write the programme frequencies down, then mobilise with access agreed. Every check and sample is dated at the point of work so the water safety file stays current between audits.",
+      "In the UK, the employer or the person in control of the premises is the duty holder for water hygiene. The Health and Safety Executive's Approved Code of Practice L8 and its guidance HSG274 set out how to control Legionella bacteria in water systems. The duty stays with the duty holder even when a contractor does the work. Which checks apply, and how frequently, depends on the building's systems and its risk assessment. Our water compliance record sheet is a simple template for the routine checks.",
     faqs: [
       {
-        question: "Which estates do you support?",
+        question: "Who is responsible for Legionella and water hygiene in our building?",
         answer:
-          "Healthcare, commercial, education and multi-site portfolios where water hygiene records must stand up to inspection. Scope is confirmed following a site review.",
+          "The employer or person in control of the premises is the duty holder. They can ask a contractor to carry out the work, but the duty stays with them. They should have a risk assessment, a named responsible person, a written control scheme and records of the checks.",
       },
       {
-        question: "Can water compliance sit inside integrated FM?",
+        question: "What water hygiene records should we keep?",
         answer:
-          "Yes. It can run standalone or inside an integrated contract with hard FM and soft services under one reporting pack.",
+          "Keep the current risk assessment, the written scheme of control and the name of the responsible person. Also keep a log of each check, with its date and result.",
       },
       {
-        question: "How often is monitoring carried out?",
+        question: "Can our facilities management provider handle water hygiene too?",
         answer:
-          "Frequencies are set in the written programme after we have reviewed the systems and site access with you.",
+          "Yes, if they offer it. Allied Force Group offers Water compliance as one of six service lines. It can sit alongside Hard FM and Soft services as one facilities team for your building.",
+      },
+      {
+        question: "How do I contact Allied Force Group about water compliance?",
+        answer: "Call 0333 577 9988 or use our request a quote form.",
       },
     ],
-    ctaTitle: "Discuss water compliance for your estate",
+    ctaTitle: "Talk to us about your building",
   },
-  {
-    slug: "vacant-property-management",
-    eyebrow: "Vacant property management",
-    title: "Empty is not the same as unmanaged",
-    description:
-      "Empty buildings inspected, secured, maintained and prepared for handback with photographic evidence at every visit.",
-    metaTitle: "Vacant Property Management UK | Allied Force Group",
-    metaDescription:
-      "Vacant property management from Allied Force Group: inspections, security, minimal maintenance and handback reporting for empty buildings.",
-    image: media.vacantProperty,
-    href: "/services/vacant-property-management",
-    overviewHeading: "Cover your insurer will accept",
-    overview: [
-      "Empty buildings carry risk from unauthorised access, deterioration and insurance non-compliance. Vacant property management is the disciplined alternative to hoping nothing happens between viewings.",
-      "Inspection frequency is agreed to satisfy your insurer before mobilisation. Every visit is documented with photographs, meter readings and condition notes so the file stays current.",
-      "Security response, minimal maintenance and handback reporting scale to the risk profile of the site — standalone or alongside wider security and soft services.",
-    ],
-    whatMattersHeading: "What matters on vacant estates",
-    whatMatters: [
-      "Visit frequency that meets insurer requirements",
-      "Photographic evidence at every attendance",
-      "Security cover scaled to the risk profile",
-      "Minimal works that prevent deterioration without overscoping",
-      "A clear handback pack when the property is re-occupied, sold or returned",
-    ],
-    offeringsHeading: "What the service includes",
-    offerings: [
-      {
-        title: "Scheduled inspections",
-        text: "Insurance-compliant visit frequency with photographs, meter readings and condition notes.",
-      },
-      {
-        title: "Security response",
-        text: "Mobile patrols, lock-up/open-up and alarm response scaled to the risk profile of the site.",
-      },
-      {
-        title: "Minimal maintenance",
-        text: "Reactive works to prevent deterioration between inspections while the property sits empty.",
-      },
-      {
-        title: "Handback reporting",
-        text: "A condition report when the property is re-occupied, sold or returned to the landlord.",
-      },
-    ],
-    evidenceHeading: "Evidence you receive",
-    evidence: [
-      "Visit reports with photographs and meter readings",
-      "Incident and alarm attendance records where security is in scope",
-      "Maintenance notes for works carried out between inspections",
-      "Handback condition reporting when the property changes status",
-    ],
-    approachHeading: "How we manage vacant property",
-    approach:
-      "We review the site and insurer requirements, write visit frequency and security cover into the plan, then mobilise with access arrangements agreed. Every visit produces evidence. Handback uses the same file you have been building throughout the vacancy.",
-    faqs: [
-      {
-        question: "How often do you inspect?",
-        answer:
-          "Frequency is set to satisfy your insurer and the risk profile of the building. It is agreed in writing before mobilisation.",
-      },
-      {
-        question: "Can you provide security as well as inspections?",
-        answer:
-          "Yes. Mobile patrols, keyholding and alarm response can sit in the same vacant property plan.",
-      },
-      {
-        question: "What do we get at handback?",
-        answer:
-          "A condition report based on the inspection file built during the vacancy, suitable for re-occupation, sale or landlord return.",
-      },
-    ],
-    ctaTitle: "Discuss vacant property cover",
-  },
-  {
-    slug: "consultancy",
-    eyebrow: "Sustainability and energy",
-    title: "Energy measures proposed from your consumption, not a template",
-    description:
-      "Energy efficiency and responsible delivery reporting aligned to your estate and procurement requirements.",
-    metaTitle: "Sustainability & Energy for Estates | Allied Force Group",
-    metaDescription:
-      "Sustainability and energy support from Allied Force Group: practical measures modelled from your consumption, with reporting that survives procurement review.",
-    image: media.sustainability,
-    href: "/services/consultancy",
-    overviewHeading: "Reporting that survives a procurement review",
-    overview: [
-      "Sustainability claims that cannot be traced to metered consumption do not survive a serious procurement review. Allied Force Group proposes energy measures from how the estate actually runs.",
-      "Savings projections are modelled from metered consumption and stated with their assumptions. Responsible delivery reporting aligns to your social value, environmental and procurement requirements.",
-      "Scope is written against your asset register and operating hours, then evidenced at the point of work — standalone or alongside integrated FM.",
-    ],
-    whatMattersHeading: "What matters in sustainability delivery",
-    whatMatters: [
-      "Recommendations tied to metered consumption, not generic templates",
-      "Assumptions stated plainly beside any savings projection",
-      "Reporting formats that match how you report to procurement and boards",
-      "Alignment to asset registers and operating hours",
-      "No unverified claims presented as fact",
-    ],
-    offeringsHeading: "What we cover",
-    offerings: [
-      {
-        title: "Energy efficiency",
-        text: "Savings projections are modelled from metered consumption and stated with their assumptions.",
-      },
-      {
-        title: "Responsible delivery",
-        text: "Delivery reporting that aligns to your social value, environmental and procurement requirements.",
-      },
-      {
-        title: "Estate alignment",
-        text: "Scope written down against your asset register and operating hours, then evidenced at the point of work.",
-      },
-    ],
-    evidenceHeading: "Evidence you receive",
-    evidence: [
-      "Recommendations linked to consumption data you provide",
-      "Assumptions documented beside projections",
-      "Delivery reporting in the format agreed in the service plan",
-    ],
-    approachHeading: "How we approach sustainability work",
-    approach:
-      "We review consumption and estate operating data, write recommendations with stated assumptions, then report against the measures you adopt. Nothing is presented as a guaranteed saving.",
-    faqs: [
-      {
-        question: "Do you guarantee energy savings?",
-        answer:
-          "No. Projections are modelled from metered consumption and stated with their assumptions. We do not invent unverified savings claims.",
-      },
-      {
-        question: "Can this sit inside an FM contract?",
-        answer:
-          "Yes. Sustainability and energy reporting can run alongside integrated FM or as a focused engagement.",
-      },
-    ],
-    ctaTitle: "Discuss sustainability and energy",
-  },
+];
+
+export const serviceDetailPages: ServiceDetailPage[] = [
+  ...corePages,
+  ...extraServiceDetailPages,
 ];
 
 export function getServiceDetail(slug: string) {
   return serviceDetailPages.find((page) => page.slug === slug);
 }
-
-export const servicesHubSeo = {
-  eyebrow: "Service catalogue",
-  title: "Eight disciplines, specified in writing before anyone attends",
-  description:
-    "Security is a primary discipline here, not a bolt-on to a cleaning contract. Each service below can run standalone or inside one integrated agreement. Scope, frequencies and access are confirmed following a site review.",
-  metaTitle: "Facilities Management Services UK | Allied Force Group",
-  metaDescription:
-    "Eight Allied Force Group service families: integrated FM, hard FM, soft services, security personnel, security systems, water compliance, vacant property management, and sustainability and energy.",
-  introHeading: "Facilities management services for estates that are inspected",
-  intro: [
-    "Allied Force Group delivers security-led integrated facilities services across the United Kingdom from our Canary Wharf headquarters, with offices in Frankfurt and New York. The catalogue below is the full set of disciplines we write into a service plan.",
-    "Buyers comparing suppliers need more than a list of offerings. They need to know how scope is written, how evidence is captured, and how eight service families can sit under one accountable contract without incidents falling between suppliers.",
-    "Every engagement starts with a site review. We do not price a building we have not walked. Frequencies, access, permits and reporting format are confirmed in writing before mobilisation.",
-  ],
-  whyHeading: "Why estates teams choose a written catalogue",
-  why: [
-    {
-      title: "Eight disciplines, one relationship",
-      text: "Take a single family or combine them under integrated management. Either way, the scope is written and the reporting pack is agreed before go-live.",
-    },
-    {
-      title: "Security as a primary discipline",
-      text: "Licensable security guarding is contracted and delivered by CSTM Services Ltd — SIA ACS approved for Security Guarding — alongside hard FM and soft services, not as an afterthought to a cleaning contract.",
-    },
-    {
-      title: "Evidence at the point of work",
-      text: "Attendance, inspections and completed tasks are recorded where the work happens, then reviewed against the same figures both parties hold.",
-    },
-    {
-      title: "UK regions, group capability",
-      text: "Ten UK regions under one contract structure, supported by specialist group companies in security delivery, staffing and software.",
-    },
-  ],
-  seoArticleHeading: "What “facilities management services” means on this site",
-  seoArticle: [
-    "Facilities management services at Allied Force Group means hard FM, soft services, security personnel, security systems, water compliance, vacant property management and sustainability reporting — delivered standalone or as integrated FM.",
-    "Soft services covers commercial cleaning written as a specification: daily and periodic tasks, hygiene, front of house presentation, grounds and segregated waste. It does not mean domestic house cleaning.",
-    "Security personnel means SIA-licensed officers for guarding, patrols, keyholding and reception security, briefed to your access rules before the first shift. Security systems means CCTV, access control and alarms that report into the same pack as those officers where both are in scope.",
-    "Water compliance programmes produce dated records for estates that are audited. Vacant property management keeps empty buildings inspected, secured and ready for handback. Sustainability and energy work proposes measures from metered consumption, with assumptions stated plainly.",
-    "If you are preparing a tender or switching provider, start with the site you are least happy with. We will walk it, write the scope down, and price against what we have written.",
-  ],
-};

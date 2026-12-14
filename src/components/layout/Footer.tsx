@@ -61,10 +61,8 @@ export function Footer() {
           <div className="sm:col-span-2 lg:col-span-3">
             <Logo height={56} className="mb-5" />
             <p className="max-w-xs text-sm leading-relaxed text-muted">
-              Allied Force Group delivers security, engineering and site services
-              across eight disciplines, ten UK regions and three international
-              offices — under one contract, one reporting pack and one named
-              accountable contact.
+              Allied Force Group is a full facilities management company based in
+              London. One facilities team for your building.
             </p>
             {socialLinks.length > 0 ? (
             <div className="mt-6 flex items-center gap-2">
@@ -85,10 +83,9 @@ export function Footer() {
           </div>
 
           <FooterColumn title="Services" links={footerNav.services} />
-          <FooterColumn title="Sectors" links={footerNav.sectors} />
           <FooterColumn title="Company" links={footerNav.company} />
 
-          <div className="sm:col-span-2 lg:col-span-3">
+          <div className="sm:col-span-2 lg:col-span-4">
             <h3 className="mb-4 text-xs font-semibold uppercase tracking-[0.16em] text-brand">
               Contact
             </h3>
@@ -106,22 +103,6 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href={telHref(siteConfig.phoneAlt)}
-                  className="flex items-center gap-3 text-muted transition-colors hover:text-accent"
-                >
-                  <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-border bg-card text-accent">
-                    <Phone className="h-4 w-4" />
-                  </span>
-                  <span>
-                    {siteConfig.phoneAlt}
-                    <span className="ml-2 text-xs font-semibold uppercase tracking-wide text-accent">
-                      {siteConfig.phoneAltLabel}
-                    </span>
-                  </span>
-                </a>
-              </li>
-              <li>
-                <a
                   href={`mailto:${siteConfig.email}`}
                   className="flex items-center gap-3 text-muted transition-colors hover:text-accent"
                 >
@@ -133,7 +114,7 @@ export function Footer() {
               </li>
             </ul>
             <h3 className="mb-4 mt-8 text-xs font-semibold uppercase tracking-[0.16em] text-brand">
-              Offices
+              Office
             </h3>
             <ul className="space-y-4 text-sm">
               {siteConfig.offices.map((office) => (
@@ -143,7 +124,7 @@ export function Footer() {
                   </span>
                   <span>
                     <span className="block font-semibold text-foreground">
-                      {office.city} <span className="font-normal text-muted">— {office.role}</span>
+                      {office.city}
                     </span>
                     {office.address}
                   </span>

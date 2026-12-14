@@ -6,7 +6,7 @@ function servicesAsset(filename: string) {
 }
 
 export const servicesPageMedia = {
-  hero: servicesAsset("Professional Security Service in UK.webp"),
+  hero: servicesAsset("Trusted facilities management partner.webp"),
   peaceOfMind: servicesAsset("Expert Security, Peace of Mind image 2.webp"),
   trustedPartner: servicesAsset("Trusted facilities management partner.webp"),
   mannedGuarding: servicesAsset("Manned Guarding.webp"),
@@ -51,47 +51,58 @@ export const servicesSectorImages: Record<string, string> = {
 
 export const servicesPageHero = {
   eyebrow: "Services",
-  title: "Professional facilities management built around your organisation",
+  title: "One facilities team for your building",
   description:
-    "Security, cleaning and front-of-house services — delivered as a single line or a coordinated package with clear accountability.",
+    "Allied Force Group is a full facilities management company based in London. Six services, taken on their own or together.",
   image: servicesPageMedia.hero,
 };
 
 export const servicesPageCore = [
   {
-    title: "Security",
+    title: "Integrated FM",
     description:
-      "Manned guarding, mobile patrols, remote monitoring and specialised security solutions.",
-    href: "/services/security",
-    image: servicesPageMedia.mannedGuarding,
-    benefits: [
-      "SIA-licensed officers where required",
-      "Site-specific procedures",
-      "Incident reporting and oversight",
-    ],
+      "The services a building needs, planned together as one facilities team for your building.",
+    href: "/services/integrated-facilities-management",
+    image: media.facilities,
+    benefits: [] as string[],
   },
   {
-    title: "Cleaning",
+    title: "Hard FM",
     description:
-      "Commercial, industrial and specialist cleaning delivered to a consistent standard.",
+      "The building itself: its fabric and the systems that keep it running.",
+    href: "/services/hard-fm",
+    image: media.hardFm,
+    benefits: [] as string[],
+  },
+  {
+    title: "Soft services",
+    description:
+      "The day-to-day services that keep a building clean and pleasant to use.",
     href: "/services/cleaning",
     image: media.cleaning,
-    benefits: [
-      "Daily and periodic programmes",
-      "Specialist and deep cleaning",
-      "Quality-controlled delivery",
-    ],
+    benefits: [] as string[],
   },
   {
-    title: "Front of house",
+    title: "Water compliance",
     description:
-      "Visitor management, desk access control and corporate reception — security and hospitality at the same desk.",
-    href: "/services/front-of-house",
-    image: media.reception,
-    benefits: [
-      "Visitor management",
-      "Access control at the desk",
-      "Audit trail at the entrance",
-    ],
+      "Water hygiene for your building's water systems, and the records that go with it.",
+    href: "/services/water-compliance",
+    image: media.waterCompliance,
+    benefits: [] as string[],
+  },
+  {
+    title: "Vacant property management",
+    description: "Looking after buildings while they stand empty.",
+    href: "/services/vacant-property-management",
+    image: media.vacantProperty,
+    benefits: [] as string[],
+  },
+  {
+    title: "Sustainability and energy",
+    description:
+      "Help with how your building uses energy and what you report about it.",
+    href: "/services/consultancy",
+    image: media.sustainability,
+    benefits: [] as string[],
   },
 ];

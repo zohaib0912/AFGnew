@@ -13,17 +13,17 @@ export function leafFaqs(topic: string): FaqItem[] {
   return [
     {
       question: `What does ${topic} include?`,
-      answer: `${topic.charAt(0).toUpperCase()}${topic.slice(1)} is scoped as tasks, frequencies and outcomes in a written service plan. Exact content is confirmed following a site review.`,
+      answer: `Tell us about your building and what you need from ${topic}. Call 0333 577 9988 or use our request a quote form and we will come back to you.`,
     },
     {
-      question: "How is mobilisation timed?",
+      question: "Can I take this with other services?",
       answer:
-        "Lead time depends on access, inductions and the scope we write with you. We do not mobilise without those arrangements in place.",
+        "Yes. Allied Force Group offers six services, and you can take one on its own or bring several together as one facilities team for your building.",
     },
     {
-      question: "Can this run with other FM disciplines?",
+      question: "How do I get a quote?",
       answer:
-        "Yes. Soft services, security and hard FM can run standalone or under one integrated contract with a single reporting pack.",
+        "Call 0333 577 9988 or use our request a quote form.",
     },
   ];
 }

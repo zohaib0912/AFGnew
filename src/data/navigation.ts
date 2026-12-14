@@ -6,8 +6,9 @@ export type NavItem = {
 };
 
 /**
- * Top-level IA matches alliedforcegroup.com.
- * Mega-menu mechanism is kept for Services / Coverage / Insights.
+ * Top-level IA: six services, why us, insights, contact.
+ * Mega-menu mechanism is kept for Services and Insights.
+ * Header.tsx finds the catalogue link by the word "catalogue" in its label.
  */
 export const mainNav: NavItem[] = [
   {
@@ -17,42 +18,32 @@ export const mainNav: NavItem[] = [
       {
         label: "Integrated FM",
         href: "/services/integrated-facilities-management",
-        description: "Engineering, site services and security",
+        description: "One facilities team for your building",
       },
       {
         label: "Hard FM",
         href: "/services/hard-fm",
-        description: "Mechanical, electrical & fabric maintenance",
+        description: "Mechanical, electrical and fabric maintenance",
       },
       {
         label: "Soft services",
         href: "/services/cleaning",
-        description: "Cleaning, waste, presentation & grounds",
-      },
-      {
-        label: "Security personnel",
-        href: "/services/security",
-        description: "Guarding, patrols, keyholding & alarm response",
-      },
-      {
-        label: "Security systems",
-        href: "/services/security-systems",
-        description: "CCTV, access control & alarms",
+        description: "Cleaning, waste, presentation and grounds",
       },
       {
         label: "Water compliance",
         href: "/services/water-compliance",
-        description: "Legionella risk management & monitoring",
+        description: "Water safety records and monitoring",
       },
       {
         label: "Vacant property management",
         href: "/services/vacant-property-management",
-        description: "Inspections, security & handback preparation",
+        description: "Inspections and handback preparation",
       },
       {
         label: "Sustainability and energy",
         href: "/services/consultancy",
-        description: "Energy efficiency & responsible delivery",
+        description: "Energy efficiency and responsible delivery",
       },
       {
         label: "View the full service catalogue →",
@@ -61,25 +52,7 @@ export const mainNav: NavItem[] = [
       },
     ],
   },
-  { label: "Sectors", href: "/sectors" },
   { label: "Why us", href: "/why-us" },
-  { label: "Case studies", href: "/case-studies" },
-  {
-    label: "Coverage",
-    href: "/areas",
-    children: [
-      {
-        label: "Where we work",
-        href: "/areas",
-        description: "Where Allied Force Group works",
-      },
-      {
-        label: "Our office",
-        href: "/locations",
-        description: "Our London office",
-      },
-    ],
-  },
   {
     label: "Insights",
     href: "/insights",
@@ -87,7 +60,7 @@ export const mainNav: NavItem[] = [
       {
         label: "Articles",
         href: "/insights",
-        description: "News and practical guidance for estates buyers",
+        description: "Practical guidance for estates and facilities teams",
       },
       {
         label: "Resources",
@@ -97,7 +70,7 @@ export const mainNav: NavItem[] = [
       {
         label: "Service planner",
         href: "/service-planner",
-        description: "Tell us the sites, sectors and services in scope",
+        description: "Tell us the sites and services you need",
       },
     ],
   },
@@ -109,29 +82,16 @@ export const footerNav = {
     { label: "Integrated FM", href: "/services/integrated-facilities-management" },
     { label: "Hard FM", href: "/services/hard-fm" },
     { label: "Soft services", href: "/services/cleaning" },
-    { label: "Security personnel", href: "/services/security" },
-    { label: "Security systems", href: "/services/security-systems" },
     { label: "Water compliance", href: "/services/water-compliance" },
     { label: "Vacant property management", href: "/services/vacant-property-management" },
     { label: "Sustainability and energy", href: "/services/consultancy" },
     { label: "All services", href: "/services" },
   ],
-  sectors: [
-    { label: "Commercial", href: "/sectors/commercial" },
-    { label: "Healthcare", href: "/sectors/healthcare" },
-    { label: "Education", href: "/sectors/education" },
-    { label: "Logistics & Industrial", href: "/sectors/logistics-industrial" },
-    { label: "Public Sector", href: "/sectors/public-sector" },
-    { label: "Vacant Property", href: "/sectors/vacant-property" },
-    { label: "Data Centres", href: "/sectors/data-centres" },
-    { label: "Rail", href: "/sectors/rail" },
-  ],
+  sectors: [] as { label: string; href: string }[],
   company: [
     { label: "About", href: "/about" },
     { label: "Why us", href: "/why-us" },
-    { label: "Where we work", href: "/areas" },
     { label: "Our office", href: "/locations" },
-    { label: "Case studies", href: "/case-studies" },
     { label: "Insights", href: "/insights" },
     { label: "Resources", href: "/resources" },
     { label: "Service planner", href: "/service-planner" },

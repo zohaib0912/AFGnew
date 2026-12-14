@@ -53,7 +53,6 @@ export const mainNav: NavItem[] = [
     ],
   },
   { label: "Why us", href: "/why-us" },
-  { label: "Case studies", href: "/case-studies" },
   {
     label: "Insights",
     href: "/insights",
@@ -93,7 +92,6 @@ export const footerNav = {
     { label: "About", href: "/about" },
     { label: "Why us", href: "/why-us" },
     { label: "Our office", href: "/locations" },
-    { label: "Case studies", href: "/case-studies" },
     { label: "Insights", href: "/insights" },
     { label: "Resources", href: "/resources" },
     { label: "Service planner", href: "/service-planner" },

@@ -3,10 +3,10 @@ import { faqs as existingFaqs, processSteps as existingProcess, accreditation } 
 
 export const homeHero = {
   eyebrow: "Integrated facilities management",
-  titleLead: "One contract. Eight disciplines.",
-  titleAccent: "Evidenced at the point of work.",
+  titleLead: "One facilities team. Six services.",
+  titleAccent: "For your building.",
   description:
-    "Security, engineering and site services for estates that are inspected, audited and held to a written standard. Delivered from our London office.",
+    "Security, engineering and site services for estates. Delivered from our London office.",
   image: media.hero,
   video: "/images/Home/Home-banner.mp4",
 };
@@ -15,10 +15,10 @@ export const homeServices = [
   {
     title: "Integrated FM",
     description:
-      "Engineering, site services and security managed together under one contract and one reporting pack.",
+      "Engineering, site services and security managed together.",
     href: "/services/integrated-facilities-management",
     image: media.facilities,
-    benefits: ["Single point of contact", "One reporting pack", "Shared escalation"],
+    benefits: ["One facilities team", "Shared escalation", "One mobilisation plan"],
   },
   {
     title: "Hard FM",
@@ -42,20 +42,20 @@ export const homeServices = [
       "Guarding, patrols, keyholding and reception security. Delivery arrangements confirmed following site review.",
     href: "/services/security",
     image: media.security,
-    benefits: ["SIA-licensed officers", "Patrols & keyholding", "Incident reporting"],
+    benefits: ["Security personnel", "Patrols & keyholding", "Incident reporting"],
   },
   {
     title: "Security systems",
     description:
-      "CCTV, access control and alarms delivered alongside personnel under one reporting pack.",
+      "CCTV, access control and alarms delivered alongside personnel.",
     href: "/services/security-systems",
     image: media.securitySystems,
-    benefits: ["CCTV & access control", "Alarm response", "One reporting pack"],
+    benefits: ["CCTV & access control", "Alarm response", "Shared escalation"],
   },
   {
     title: "Water compliance",
     description:
-      "Legionella and water hygiene risk assessment, monitoring and record-keeping with evidence at the point of work.",
+      "Legionella and water hygiene risk assessment, monitoring and record-keeping.",
     href: "/services/water-compliance",
     image: media.waterCompliance,
     benefits: ["Risk assessment", "Ongoing monitoring", "Audit-ready records"],
@@ -63,15 +63,15 @@ export const homeServices = [
   {
     title: "Vacant property management",
     description:
-      "Empty buildings inspected, secured, maintained and prepared for handback with photographic evidence.",
+      "Empty buildings inspected, secured, maintained and prepared for handback.",
     href: "/services/vacant-property-management",
     image: media.vacantProperty,
-    benefits: ["Inspection visits", "Secure & maintain", "Handback evidence"],
+    benefits: ["Inspection visits", "Secure & maintain", "Handback preparation"],
   },
   {
     title: "Sustainability and energy",
     description:
-      "Energy efficiency and responsible delivery reporting aligned to your estate and procurement requirements.",
+      "Energy efficiency and responsible delivery aligned to your estate and procurement requirements.",
     href: "/services/consultancy",
     image: media.sustainability,
     benefits: ["Energy efficiency", "Responsible delivery", "Estate reporting"],
@@ -80,9 +80,9 @@ export const homeServices = [
 
 export const whyAlliedForce = {
   eyebrow: "Why Allied Force Group",
-  title: "Governance you can audit, not just read about",
+  title: "A full facilities management company",
   description:
-    "We focus on trained people, clear procedures and accountable management. From mobilisation through regular reviews, you have a named contact and a service that can be checked against the plan we agree with you.",
+    "We focus on trained people, clear procedures and accountable management. From mobilisation through regular reviews, you have a service that can be checked against the plan we agree with you.",
   checks: [
     "Dedicated account management",
     "Trained, briefed personnel",
@@ -93,8 +93,8 @@ export const whyAlliedForce = {
   commitments: [
     {
       icon: "shield" as const,
-      title: "Compliance first",
-      text: "SIA ACS for Security Guarding is held by CSTM Services Ltd, with procedures you can audit against.",
+      title: "Clear procedures",
+      text: "Procedures you can check the service against.",
     },
     {
       icon: "users" as const,
@@ -119,10 +119,10 @@ export const homeFaqs = existingFaqs;
 
 export const homeTechnology = {
   eyebrow: "Technology",
-  title: "Evidence is a by-product of the work, not a report written afterwards",
+  title: "Records kept as the work is done",
   description:
     "We use digital reporting, incident logging and site inspections to keep clients informed. Tools and processes are only described where they form part of how we actually operate.",
-  imageCaption: "Reporting, inspections and monitoring used on live contracts",
+  imageCaption: "Reporting, inspections and monitoring",
   items: [
     {
       icon: "clipboard" as const,
@@ -147,29 +147,29 @@ export const homeTechnology = {
     {
       icon: "message" as const,
       title: "Client communication",
-      text: "A named contact and structured updates, not an unnamed inbox.",
+      text: "Structured updates from the team.",
     },
     {
       icon: "video" as const,
       title: "CCTV and remote monitoring",
-      text: "Included where specified in the service plan — not as a generic claim.",
+      text: "Included where specified in the service plan.",
     },
   ],
 };
 
 export const groupFamily = {
   eyebrow: "Our group of companies",
-  title: "Four companies behind one contract",
+  title: "The companies in our group",
   description:
-    "Allied Force Group Ltd is not itself an SIA approved contractor. Licensable security services are contracted and delivered by our group company CSTM Services Ltd. Aviation staffing, workforce software and software development also sit inside the group — so rosters, evidence capture and reporting arrive as one system.",
+    "Allied Force Group Ltd is not itself an SIA approved contractor. Licensable security services are contracted and delivered by our group company CSTM Services Ltd. Aviation staffing, workforce software and software development also sit inside the group.",
   companies: [
     {
       id: "cstm",
       name: "CSTM Services",
       badge: "Group security arm",
-      tagline: "SIA ACS — Security Guarding",
+      tagline: "Security guarding",
       description:
-        "CSTM Services Ltd currently holds SIA Approved Contractor Scheme (ACS) status for the provision of Security Guarding. Delivers manned guarding, patrols and keyholding within the group.",
+        "CSTM Services Ltd delivers manned guarding, patrols and keyholding within the group.",
       href: "https://cstmservices.co.uk/",
       logo: "/images/Family/cstm.webp",
       logoAlt: "CSTM Services logo",

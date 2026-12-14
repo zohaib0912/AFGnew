@@ -5,9 +5,9 @@ import { ServicePlanForm } from "@/components/forms/ServicePlanForm";
 import { media } from "@/data/media";
 
 export const metadata: Metadata = {
-  title: "Scope your estate in four fields",
+  title: "Service planner",
   description:
-    "Tell us the sites, the sectors and the services in scope. Allied Force Group will talk it through.",
+    "Tell us about your building and the services you want to look at. Allied Force Group will talk it through with you.",
   alternates: { canonical: "/service-planner" },
 };
 
@@ -15,12 +15,12 @@ export default function ServicePlannerPage() {
   return (
     <>
       <PageHero
-        eyebrow="Insights"
-        title="Scope your estate in four fields"
-        description="Tell us the sites, the sectors and the services in scope. We will talk it through and confirm a practical delivery model following a site review."
+        eyebrow="Services"
+        title="Plan your services"
+        description="Tell us about your building and the services you want to look at. We will talk it through with you."
         image={media.approach}
         breadcrumbs={[
-          { label: "Insights", href: "/insights" },
+          { label: "Services", href: "/services" },
           { label: "Service planner", href: "/service-planner" },
         ]}
         secondaryCta={{ label: "Contact", href: "/contact" }}

@@ -11,7 +11,7 @@ import { siteConfig, telHref } from "@/data/site";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Speak to Allied Force Group about new requirements, live contracts and tender enquiries. London headquarters, with offices in Frankfurt and New York.",
+    "Contact Allied Force Group, a full facilities management company based in London. Call 0333 577 9988 or send us a message.",
   alternates: { canonical: "/contact" },
 };
 
@@ -23,10 +23,10 @@ export default function ContactPage() {
   return (
     <>
       <PageHero
-        title="Speak to the group directly"
-        description="New requirements, live contracts and tender enquiries. London headquarters, with offices in Frankfurt and New York."
+        title="Contact Allied Force Group"
+        description="Allied Force Group is a full facilities management company based in London. Call 0333 577 9988 or send us a message."
         breadcrumbs={[{ label: "Contact", href: "/contact" }]}
-        primaryCta={{ label: "Discuss Your Requirements", href: "/request-a-quote" }}
+        primaryCta={{ label: "Request a quote", href: "/request-a-quote" }}
         secondaryCta={{ label: "Call Us", href: telHref(siteConfig.phone) }}
       />
 
@@ -34,19 +34,17 @@ export default function ContactPage() {
         <Container>
           <Reveal className="mb-10 max-w-3xl">
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              Offices
+              Our office
             </p>
             <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              Three offices. One group.
+              Based in London
             </h2>
             <p className="mt-5 text-base leading-relaxed text-muted sm:text-lg">
-              London is the contracting base for UK work. Frankfurt and New York are points of
-              contact for regional enquiries — scope and local delivery are confirmed after a
-              site review.
+              Allied Force Group Ltd is based at 167-169 Great Portland Street, London W1W 5PF.
             </p>
           </Reveal>
 
-          <Stagger className="grid gap-6 md:grid-cols-3 md:gap-7" stagger={0.08}>
+          <Stagger className="grid max-w-xl gap-6" stagger={0.08}>
             {siteConfig.offices.map((office, index) => (
               <StaggerItem key={office.city}>
                 <article className="flex h-full flex-col rounded-[1.5rem] border border-border/80 bg-card p-7 shadow-[0_12px_40px_-28px_rgba(11,31,58,0.18)] sm:p-8">
@@ -107,18 +105,6 @@ export default function ContactPage() {
                 >
                   <Phone className="h-4 w-4 text-accent" />
                   {siteConfig.phone}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={telHref(siteConfig.phoneAlt)}
-                  className="inline-flex items-center gap-2 hover:text-foreground"
-                >
-                  <Phone className="h-4 w-4 text-accent" />
-                  {siteConfig.phoneAlt}
-                  <span className="text-xs font-semibold uppercase tracking-wide text-accent">
-                    {siteConfig.phoneAltLabel}
-                  </span>
                 </a>
               </li>
               <li>

@@ -20,6 +20,7 @@ export type ServiceDetailPage = {
   offerings: { title: string; text: string }[];
   evidenceHeading: string;
   evidence: string[];
+  evidenceIntro?: string;
   approachHeading: string;
   approach: string;
   faqs: { question: string; answer: string }[];
@@ -55,7 +56,7 @@ const corePages: ServiceDetailPage[] = [
       "Several contracts end around the same time, so you're re-tendering anyway",
       "You're taking on a new building, or a new lease, and want to set things up once",
     ],
-    offeringsHeading: "What integrated facilities management covers",
+    offeringsHeading: "What our Integrated FM covers",
     offerings: [
       {
         title: "Hard FM",
@@ -86,6 +87,8 @@ const corePages: ServiceDetailPage[] = [
       "What isn't working at the moment",
       "Any dates that matter, such as a lease start, an inspection or a handover",
     ],
+    evidenceIntro:
+      "To get a quote for Integrated FM, send us the building's details, the services in place now and when those contracts end. That is enough for a first conversation, and you don't need a full specification to start.",
     approachHeading: "You don't have to move everything at once",
     approach:
       "Moving every service to a new provider on the same day can be more disruption than a building needs. You can start with one or two services, for example Hard FM and Water compliance. Others can be added as your current contracts come to an end. That way each change is planned. Send what you have through our request a quote form, or call 0333 577 9988, and we'll come back to you.",
@@ -156,7 +159,7 @@ const corePages: ServiceDetailPage[] = [
     ],
     approachHeading: "What to have ready when you ask for a quote",
     approach:
-      "The duty stays with the person responsible for the building, even when a contractor does the work, so keep records of what was checked, when, and by whom. Which duties apply depends on what is in your building, so it's worth checking with a competent person. You don't need a full maintenance schedule to start. Useful details are the building's address, type and rough size, the main plant and systems if you know them, who maintains the building now and when that contract ends, and any recent inspection reports or known problems. Call 0333 577 9988 or use our request a quote form.",
+      "To get a quote for Hard FM, send us the building's details and what you know about its plant and maintenance today. You don't need a full maintenance schedule to start, because the first step is to see what is there. Useful details are the building's address, type and rough size, the main plant and systems if you know them, who maintains the building now and when that contract ends, and any recent inspection reports or known problems. The duty stays with the person responsible for the building, even when a contractor does the work, so keep records of what was checked, when, and by whom. Call 0333 577 9988 or use our request a quote form.",
     faqs: [
       {
         question: "What is hard FM?",

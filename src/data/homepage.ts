@@ -130,8 +130,8 @@ export const companyStats = [
     icon: "sparkles" as const,
   },
   {
-    value: "3",
-    label: "International offices",
+    value: "1",
+    label: "London office",
     icon: "clock" as const,
   },
 ];
@@ -257,27 +257,8 @@ export const accreditation = {
   eyebrow: "Accreditations",
   titleLead: "Audited against schemes your procurement team",
   titleAccent: "already recognises",
-  text: "Our group of companies holds the following accreditations for the provision of security guarding.",
-  logos: [
-    {
-      src: "/images/Accreditaions/2.webp",
-      alt: "NASDU Approved Instructor/Trainer",
-      name: "NASDU",
-      caption: "Canine training",
-    },
-    {
-      src: "/images/Accreditaions/3.webp",
-      alt: "Constructionline Platinum Member",
-      name: "Constructionline",
-      caption: "Procurement",
-    },
-    {
-      src: "/images/Accreditaions/5.webp",
-      alt: "SafeContractor Approved",
-      name: "SafeContractor",
-      caption: "Health & safety",
-    },
-  ],
+  text: "",
+  logos: [] as { src: string; alt: string; name: string; caption: string }[],
 };
 
 export const team = [

@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   title: vacanciesPage.metaTitle,
   description: vacanciesPage.description,
   alternates: { canonical: "/vacancies" },
+  robots: { index: false, follow: true },
 };
 
 export default function VacanciesPage() {

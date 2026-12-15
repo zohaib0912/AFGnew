@@ -18,11 +18,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const job = vacanciesPage.jobs.find((item) => item.slug === slug);
-  if (!job || !confirmation.vacanciesLive) return { title: "Vacancy" };
+  if (!job || !confirmation.vacanciesLive) return { title: "Vacancy", robots: { index: false, follow: false } };
   return {
     title: job.headline,
     description: job.jobPurpose.slice(0, 150),
     alternates: { canonical: `/careers/${job.slug}` },
+    robots: { index: false, follow: true },
   };
 }
 

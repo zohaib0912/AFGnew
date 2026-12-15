@@ -211,7 +211,7 @@ export const postsB: Omit<BlogPost, "readingMinutes">[] = [
     title: "Reception that protects the building and welcomes people",
     slug: "reception-that-protects-and-welcomes",
     excerpt:
-      "Front of house is security and hospitality at once. The visitor process should feel seamless and still leave an audit trail.",
+      "Front of house is security and hospitality at once. Visitors should get through quickly, and every visit should still leave an audit trail.",
     category: "Soft services",
     publishedAt: "2026-05-29",
     image: media.reception,

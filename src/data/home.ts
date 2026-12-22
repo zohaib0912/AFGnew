@@ -15,7 +15,7 @@ export const homeServices = [
   {
     title: "Integrated FM",
     description:
-      "Our service lines brought together and run by the same team.",
+      "Our service lines are brought together and run by the same team.",
     href: "/services/integrated-facilities-management",
     image: media.facilities,
     benefits: ["One facilities team", "Request a quote"],

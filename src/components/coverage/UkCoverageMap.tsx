@@ -22,6 +22,8 @@ export function UkCoverageMap({ className }: UkCoverageMapProps) {
   const [activeId, setActiveId] = useState(DEFAULT_REGION);
   const active = ukRegions.find((r) => r.id === activeId) ?? ukRegions[0];
 
+  if (!active) return null;
+
   return (
     <div
       className={cn(

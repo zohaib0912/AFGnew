@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Clock } from "lucide-react";
+import { Clock } from "lucide-react";
 import { BlogPostHero } from "@/components/blog/BlogPostHero";
 import { PostBody } from "@/components/blog/PostBody";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import { CTABand } from "@/components/ui/CTABand";
 import { Container } from "@/components/ui/Container";
@@ -13,6 +15,32 @@ import {
   getBlogPosts,
   getBlogPostSlugs,
 } from "@/data/blog";
+import { articleJsonLd, pageTitle } from "@/lib/seo";
+
+/** The service page each article belongs with. */
+const relatedServices: Record<string, { label: string; href: string }> = {
+  "mobilising-a-multi-site-contract": {
+    label: "Integrated facilities management",
+    href: "/services/integrated-facilities-management",
+  },
+  "statutory-compliance-who-owns-what": { label: "Hard FM services", href: "/services/hard-fm" },
+  "water-compliance-records-that-stand-up": {
+    label: "Water compliance services",
+    href: "/services/water-compliance",
+  },
+  "writing-a-cleaning-specification-that-survives-audit": {
+    label: "Soft FM services",
+    href: "/services/cleaning",
+  },
+  "vacant-property-security-without-theatre": {
+    label: "Vacant property management",
+    href: "/services/vacant-property-management",
+  },
+  "energy-and-sustainability-reporting-for-estates": {
+    label: "Sustainability and energy",
+    href: "/services/consultancy",
+  },
+};
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -27,7 +55,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const post = getBlogPostBySlug(slug);
   if (!post) return { title: "Post Not Found" };
   return {
-    title: post.seoTitle ?? post.title,
+    title: pageTitle(post.seoTitle ?? post.title),
     description: post.excerpt,
     alternates: { canonical: `/insights/${slug}` },
     ...(["personnel-screening-in-practice", "reception-that-protects-and-welcomes"].includes(slug)
@@ -38,6 +66,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description: post.excerpt,
       type: "article",
       publishedTime: post.publishedAt,
+      url: `/insights/${slug}`,
+      ...(post.image ? { images: [{ url: post.image, alt: post.imageAlt ?? post.title }] } : {}),
     },
   };
 }
@@ -51,26 +81,36 @@ export default async function InsightPostPage({ params }: PageProps) {
     .filter((item) => item.slug !== post.slug)
     .slice(0, 3);
 
+  const service = relatedServices[post.slug];
+
   return (
     <article>
+      <JsonLd
+        data={articleJsonLd({
+          title: post.title,
+          description: post.excerpt,
+          path: `/insights/${post.slug}`,
+          image: post.image,
+          publishedAt: post.publishedAt,
+        })}
+      />
       <BlogPostHero post={post} />
 
       <section className="border-b border-border/70 bg-surface py-6">
         <Container className="max-w-3xl">
+          <Breadcrumbs
+            items={[
+              { label: "Insights", href: "/insights" },
+              { label: post.title, href: `/insights/${post.slug}` },
+            ]}
+            className="mb-4"
+          />
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-muted">
-            <Link
-              href="/insights"
-              className="inline-flex items-center gap-1.5 font-medium text-accent hover:underline"
-            >
-              <ArrowLeft className="h-3.5 w-3.5" />
-              Articles
-            </Link>
-            <span aria-hidden>·</span>
             <span className="font-medium uppercase tracking-[0.14em] text-accent">
               {post.category}
             </span>
             <span aria-hidden>·</span>
-            <span>{formatPostDate(post.publishedAt)}</span>
+            <time dateTime={post.publishedAt}>{formatPostDate(post.publishedAt)}</time>
             <span aria-hidden>·</span>
             <span className="inline-flex items-center gap-1.5">
               <Clock className="h-3.5 w-3.5" />
@@ -88,6 +128,17 @@ export default async function InsightPostPage({ params }: PageProps) {
           <div className="mt-10">
             <PostBody blocks={post.body} />
           </div>
+          {service ? (
+            <p className="mt-10 text-base text-muted sm:text-lg">
+              Related service:{" "}
+              <Link
+                href={service.href}
+                className="font-medium text-accent underline-offset-4 hover:underline"
+              >
+                {service.label}
+              </Link>
+            </p>
+          ) : null}
           <div className="mt-14 flex flex-wrap gap-3 border-t border-border pt-10">
             <Button href="/contact">Discuss your requirements</Button>
             <Button href="/insights" variant="outline">

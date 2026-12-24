@@ -91,13 +91,13 @@ export const footerNav = {
   company: [
     { label: "About", href: "/about" },
     { label: "Why us", href: "/why-us" },
-    { label: "Our office", href: "/locations" },
+    { label: "Our office", href: "/contact" },
     { label: "Insights", href: "/insights" },
     { label: "Resources", href: "/resources" },
     { label: "Service planner", href: "/service-planner" },
     { label: "Careers", href: "/vacancies" },
     { label: "Policies", href: "/privacy-policy" },
-    { label: "Contact", href: "/contact" },
+    { label: "FAQs", href: "/faq" },
   ],
   legal: [
     { label: "Privacy policy", href: "/privacy-policy" },

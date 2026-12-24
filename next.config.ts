@@ -43,6 +43,11 @@ const nextConfig: NextConfig = {
         destination: "/insights/writing-a-cleaning-specification-that-survives-audit",
         permanent: true,
       },
+      {
+        source: "/:section(blog|insights)/keyholding-and-alarm-response",
+        destination: "/services/security",
+        permanent: true,
+      },
       { source: "/blog/:slug", destination: "/insights/:slug", permanent: true },
       { source: "/about-us", destination: "/about", permanent: true },
       { source: "/contact-us", destination: "/contact", permanent: true },

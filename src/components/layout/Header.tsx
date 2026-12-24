@@ -97,10 +97,7 @@ export function Header() {
       <div className="bg-brand-gradient text-white">
         <div className="mx-auto flex w-full max-w-[1600px] items-center gap-3 px-4 py-2 sm:gap-4 sm:px-6 lg:px-8">
           <p className="min-w-0 flex-1 text-center text-[10px] font-medium uppercase leading-snug tracking-[0.12em] sm:text-left sm:text-xs sm:tracking-[0.14em]">
-            <span className="sm:hidden">Security-led. Technology-run.</span>
-            <span className="hidden sm:inline">
-              Security-led. Technology-run. Evidence captured at the point of work.
-            </span>
+            {siteConfig.tagline}
           </p>
           <div className="hidden shrink-0 items-center gap-2 text-xs md:flex">
             <a
@@ -132,8 +129,12 @@ export function Header() {
       >
         <div className="mx-auto grid w-full max-w-[1600px] grid-cols-[minmax(0,1fr)_auto] items-center gap-2 px-4 py-2.5 sm:gap-3 sm:px-6 sm:py-3 lg:grid-cols-[1fr_auto_1fr] lg:gap-4 lg:px-8">
           <div className="min-w-0 justify-self-start">
-            <Logo height={40} className="sm:hidden" />
-            <Logo height={52} className="hidden sm:inline-flex" />
+            <div className="sm:hidden">
+              <Logo height={40} />
+            </div>
+            <div className="hidden sm:block">
+              <Logo height={52} />
+            </div>
           </div>
 
           <nav

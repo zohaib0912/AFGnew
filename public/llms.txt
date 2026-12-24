@@ -1,27 +1,32 @@
 # Allied Force Group
 
-> Allied Force Group Ltd is a full facilities management company based in London. One facilities team for your building.
+> Allied Force Group is a full facilities management company: one facilities team for your building, offering Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy.
 
-- Address: 167-169 Great Portland Street, London W1W 5PF
-- Telephone: 0333 577 9988
-- Email: sales@alliedforcegroup.com
-- Company number: 09645770
+Allied Force Group offers six facilities management service lines: Integrated FM, Hard FM, Soft services, Water compliance, Vacant property management, and Sustainability and energy. The Building Compliance Health Check, at £495 per building, ex VAT, is one way to start. Security is available as an add-on through CSTM Services. Enquiries: https://alliedforcegroup.com/request-a-quote
+
+Allied Force Group Ltd. Registered in England and Wales, company number 09645770. Registered office: 167-169 Great Portland Street, London W1W 5PF. Phone: 0333 577 9988.
 
 ## Services
 
-- [Integrated FM](https://alliedforcegroup.com/services/integrated-facilities-management)
-- [Hard FM](https://alliedforcegroup.com/services/hard-fm)
-- [Soft services](https://alliedforcegroup.com/services/cleaning)
-- [Security personnel](https://alliedforcegroup.com/services/security)
-- [Security systems](https://alliedforcegroup.com/services/security-systems)
-- [Water compliance](https://alliedforcegroup.com/services/water-compliance)
-- [Vacant property management](https://alliedforcegroup.com/services/vacant-property-management)
-- [Sustainability and energy](https://alliedforcegroup.com/services/consultancy)
+- [Integrated FM](https://alliedforcegroup.com/services/integrated-facilities-management): Integrated facilities management service page.
+- [Hard FM](https://alliedforcegroup.com/services/hard-fm): Hard FM service page.
+- [Soft services](https://alliedforcegroup.com/services/cleaning): Soft services page.
+- [Water compliance](https://alliedforcegroup.com/services/water-compliance): Water compliance service page.
+- [Vacant property management](https://alliedforcegroup.com/services/vacant-property-management): Vacant property management service page.
+- [Sustainability and energy](https://alliedforcegroup.com/services/consultancy): Sustainability and energy service page.
+- [All services](https://alliedforcegroup.com/services): The six services on one page.
 
-## Company
+## Guides
 
-- [About](https://alliedforcegroup.com/about)
-- [Contact](https://alliedforcegroup.com/contact)
-- [Request a quote](https://alliedforcegroup.com/request-a-quote)
-- [Privacy policy](https://alliedforcegroup.com/privacy-policy)
-- [Terms and conditions](https://alliedforcegroup.com/terms-and-conditions)
+- [Insights](https://alliedforcegroup.com/insights): Articles on facilities management and building compliance.
+- [Statutory compliance: who owns what](https://alliedforcegroup.com/insights/statutory-compliance-who-owns-what): Who is responsible for which statutory task in a building.
+- [Water compliance records](https://alliedforcegroup.com/insights/water-compliance-records-that-stand-up): Keeping water compliance records that stand up to inspection.
+- [Writing a cleaning specification](https://alliedforcegroup.com/insights/writing-a-cleaning-specification-that-survives-audit): How to write a cleaning specification that survives audit.
+- [Mobilising a multi-site contract](https://alliedforcegroup.com/insights/mobilising-a-multi-site-contract): Planning the start of a contract across several sites.
+- [Resources](https://alliedforcegroup.com/resources): Practical facilities checklists and guides.
+- [Statutory compliance calendar](https://alliedforcegroup.com/resources/statutory-compliance-calendar): A calendar of recurring statutory building checks.
+- [Cleaning specification guide](https://alliedforcegroup.com/resources/cleaning-specification-guide): A guide to setting out a cleaning specification.
+
+## Contact
+
+- [Request a quote](https://alliedforcegroup.com/request-a-quote): Enquiry form. Allied Force Group is based in London.

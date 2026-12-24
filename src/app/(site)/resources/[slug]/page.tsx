@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { ResourceDetailContent } from "@/components/resources/ResourceDetailContent";
 import {
@@ -20,7 +21,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!guide) return { title: "Resource not found" };
 
   return {
-    title: guide.title,
+    title: pageTitle(guide.title),
     description: guide.summary,
     alternates: { canonical: `/resources/${guide.slug}` },
     ...(guide.slug === "security-handover-sheet" ? { robots: { index: false, follow: true } } : {}),

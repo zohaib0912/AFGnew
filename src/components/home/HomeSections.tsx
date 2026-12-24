@@ -9,7 +9,7 @@ import { SectorCard } from "@/components/ui/SectorCard";
 import { Accordion } from "@/components/ui/Accordion";
 import { groupFamily, homeFaqs, homeProcess, homeServices, homeTechnology, whyAlliedForce, accreditation } from "@/data/home";
 import { sectors } from "@/data/sectors";
-import { media } from "@/data/media";
+import { media, mediaAlt } from "@/data/media";
 import { Reveal } from "@/components/motion/Reveal";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 
@@ -118,7 +118,7 @@ export function WhyAlliedForceSection() {
             <div className="relative min-h-[360px] overflow-hidden rounded-[1.5rem] sm:min-h-[420px] sm:rounded-[1.75rem] md:min-h-[460px] lg:rounded-[2rem]">
               <Image
                 src={media.commitment}
-                alt="Allied Force Group team supporting client sites"
+                alt={mediaAlt[media.commitment]}
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -261,7 +261,7 @@ export function ApproachSection() {
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
               <Image
                 src={media.approach}
-                alt="Consultation and mobilisation planning"
+                alt={mediaAlt[media.approach]}
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -362,7 +362,7 @@ export function TechnologyPreview() {
             <div className="relative min-h-[420px] overflow-hidden rounded-[1.75rem] sm:min-h-[500px] sm:rounded-[2rem]">
               <Image
                 src={media.technology}
-                alt="Operations team reviewing site reporting and monitoring"
+                alt={mediaAlt[media.technology]}
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"

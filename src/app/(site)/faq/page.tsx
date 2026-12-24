@@ -3,12 +3,12 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
 import { Accordion } from "@/components/ui/Accordion";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { faqJsonLd } from "@/lib/seo";
+import { faqJsonLd, pageTitle } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Facilities management FAQs",
+  title: pageTitle("Facilities Management FAQs"),
   description:
-    "Answers to common questions about Allied Force Group: our six facilities management services, getting a quote, the Health Check and where we're based.",
+    "Short answers about Allied Force Group: our six facilities management services, how to get a quote, the Building Compliance Health Check and more.",
   alternates: { canonical: "/faq" },
 };
 

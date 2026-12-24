@@ -6,7 +6,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Terms and Conditions",
   description:
-    "Allied Force Group terms and conditions will be published here when the confirmed document is available.",
+    "How to ask Allied Force Group for its current website and contract terms. The confirmed document will be published on this page when available.",
   alternates: { canonical: "/terms-and-conditions" },
 };
 

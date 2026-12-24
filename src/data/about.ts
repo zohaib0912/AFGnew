@@ -73,7 +73,7 @@ export const aboutContent = {
   },
   links: [
     { label: "Our Approach", href: "/why-us", description: "How we work with you" },
-    { label: "Our office", href: "/locations", description: "Where to find us" },
+    { label: "Our office", href: "/contact", description: "Where to find us" },
     { label: "Technology", href: "/technology", description: "How we keep records" },
     { label: "Services", href: "/services", description: "Our six services" },
   ],

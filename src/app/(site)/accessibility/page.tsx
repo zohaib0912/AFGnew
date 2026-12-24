@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
   title: "Accessibility",
-  description: "Accessibility approach for the Allied Force Group website.",
+  description: "How Allied Force Group makes this website easier to use, with clear headings, labelled forms and image descriptions, and how to report a barrier.",
   alternates: { canonical: "/accessibility" },
 };
 

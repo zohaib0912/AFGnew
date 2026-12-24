@@ -5,7 +5,7 @@ import { csrPage } from "@/data/pages";
 
 export const metadata: Metadata = {
   title: "Equality and Diversity",
-  description: "Allied Force Group equality and diversity policy.",
+  description: "Read a summary of the Allied Force Group equality and diversity policy, then download the full company policy document as a PDF.",
   alternates: { canonical: "/equality-diversity" },
 };
 

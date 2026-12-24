@@ -1,17 +1,14 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { ServiceDetailPageContent } from "@/components/service/ServiceDetailPageContent";
-import { getServiceDetail } from "@/data/service-detail";
-
-const page = getServiceDetail("integrated-facilities-management");
+import { RichServicePage } from "@/components/service/RichServicePage";
+import { integratedFmContent as page } from "@/content/rich/integrated-facilities-management";
+import { pageTitle } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: page?.metaTitle ?? "Integrated FM",
-  description: page?.metaDescription,
+  title: pageTitle(page.title),
+  description: page.description,
   alternates: { canonical: "/services/integrated-facilities-management" },
 };
 
 export default function IntegratedFmPage() {
-  if (!page) notFound();
-  return <ServiceDetailPageContent page={page} />;
+  return <RichServicePage page={page} />;
 }

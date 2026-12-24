@@ -1,17 +1,14 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { ServiceDetailPageContent } from "@/components/service/ServiceDetailPageContent";
-import { getServiceDetail } from "@/data/service-detail";
-
-const page = getServiceDetail("water-compliance");
+import { RichServicePage } from "@/components/service/RichServicePage";
+import { waterComplianceContent as page } from "@/content/rich/water-compliance";
+import { pageTitle } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: page?.metaTitle ?? "Water compliance",
-  description: page?.metaDescription,
+  title: pageTitle(page.title),
+  description: page.description,
   alternates: { canonical: "/services/water-compliance" },
 };
 
 export default function WaterCompliancePage() {
-  if (!page) notFound();
-  return <ServiceDetailPageContent page={page} />;
+  return <RichServicePage page={page} />;
 }

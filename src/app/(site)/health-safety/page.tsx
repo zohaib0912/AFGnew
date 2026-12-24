@@ -5,7 +5,7 @@ import { csrPage } from "@/data/pages";
 
 export const metadata: Metadata = {
   title: "Health and Safety",
-  description: "Allied Force Group health and safety related policies.",
+  description: "Allied Force Group health and safety policies, covering risk assessment, violence at work, driving at work and related procedures.",
   alternates: { canonical: "/health-safety" },
 };
 

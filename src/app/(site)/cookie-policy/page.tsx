@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
   title: "Cookie Policy",
-  description: "How Allied Force Group uses cookies on this website.",
+  description: "How Allied Force Group uses cookies on this website: which are necessary, which are optional, and when analytics or marketing cookies load.",
   alternates: { canonical: "/cookie-policy" },
 };
 

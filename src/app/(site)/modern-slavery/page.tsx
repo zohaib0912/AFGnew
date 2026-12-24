@@ -6,7 +6,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Modern Slavery Statement",
   description:
-    "Allied Force Group modern slavery statement will be published here when the confirmed document is available.",
+    "How to ask Allied Force Group for its current modern slavery statement. The confirmed document will be published on this page when available.",
   alternates: { canonical: "/modern-slavery" },
 };
 

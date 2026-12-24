@@ -3,8 +3,11 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Button } from "./Button";
-
-const STORAGE_KEY = "afg-cookie-consent";
+import {
+  applyAnalyticsConsent,
+  CONSENT_KEY,
+  COOKIE_SETTINGS_EVENT,
+} from "@/lib/analytics";
 
 type Consent = {
   necessary: true;
@@ -20,19 +23,35 @@ export function CookieBanner() {
 
   useEffect(() => {
     try {
-      const stored = localStorage.getItem(STORAGE_KEY);
+      const stored = localStorage.getItem(CONSENT_KEY);
       if (!stored) setVisible(true);
+      else if (JSON.parse(stored)?.analytics === true) applyAnalyticsConsent(true);
     } catch {
       setVisible(true);
     }
+
+    function openSettings() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(CONSENT_KEY) ?? "{}");
+        setAnalytics(saved?.analytics === true);
+        setMarketing(saved?.marketing === true);
+      } catch {
+        /* ignore */
+      }
+      setManage(true);
+      setVisible(true);
+    }
+    window.addEventListener(COOKIE_SETTINGS_EVENT, openSettings);
+    return () => window.removeEventListener(COOKIE_SETTINGS_EVENT, openSettings);
   }, []);
 
   function save(consent: Consent) {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(consent));
+      localStorage.setItem(CONSENT_KEY, JSON.stringify(consent));
     } catch {
       /* ignore */
     }
+    applyAnalyticsConsent(consent.analytics);
     setVisible(false);
   }
 
@@ -64,7 +83,7 @@ export function CookieBanner() {
                 checked={analytics}
                 onChange={(e) => setAnalytics(e.target.checked)}
               />
-              Analytics
+              Analytics (Google Analytics)
             </label>
             <label className="flex items-center gap-2 text-foreground">
               <input

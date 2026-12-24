@@ -4,6 +4,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { footerNav } from "@/data/navigation";
 import { siteConfig, telHref } from "@/data/site";
 import { Logo } from "@/components/layout/Logo";
+import { CookieSettingsButton } from "@/components/ui/CookieSettingsButton";
 import { cn } from "@/lib/utils";
 
 function LinkedInIcon({ className, ...props }: SVGProps<SVGSVGElement>) {
@@ -152,6 +153,7 @@ export function Footer() {
                 {link.label}
               </Link>
             ))}
+            <CookieSettingsButton />
           </div>
         </div>
       </div>

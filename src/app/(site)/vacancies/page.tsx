@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
 import { CTABand } from "@/components/ui/CTABand";
@@ -10,8 +11,8 @@ import { confirmation } from "@/data/confirmation";
 import { media } from "@/data/media";
 
 export const metadata: Metadata = {
-  title: vacanciesPage.metaTitle,
-  description: vacanciesPage.description,
+  title: pageTitle("Current vacancies"),
+  description: "Current vacancies at Allied Force Group. See the open roles or send a general application.",
   alternates: { canonical: "/vacancies" },
   robots: { index: false, follow: true },
 };

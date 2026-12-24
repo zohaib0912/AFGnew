@@ -1,17 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
 import { CTABand } from "@/components/ui/CTABand";
 import { Reveal } from "@/components/motion/Reveal";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { media } from "@/data/media";
-import { servicesHubSeo } from "@/data/services-hub-seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { RichSections, plain } from "@/components/service/RichSections";
+import { servicesHubContent as copy } from "@/content/rich/services-hub";
+import { faqJsonLd, pageTitle, serviceListJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: servicesHubSeo.metaTitle,
-  description: servicesHubSeo.metaDescription,
+  title: pageTitle("Facilities Management Services in London"),
+  description:
+    "Six facilities management services from a London-based company: Integrated FM, Hard FM, Soft services, Water compliance, vacant property and energy.",
   alternates: { canonical: "/services" },
 };
 
@@ -63,32 +67,20 @@ const catalogue = [
 export default function ServicesPage() {
   return (
     <>
+      <JsonLd
+        data={serviceListJsonLd(catalogue.map((s) => ({ name: s.title, path: s.href })))}
+      />
+      <JsonLd
+        data={faqJsonLd(copy.faqs.map((f) => ({ question: f.q, answer: plain(f.a) })))}
+      />
       <PageHero
-        eyebrow={servicesHubSeo.eyebrow}
-        title={servicesHubSeo.title}
-        description={servicesHubSeo.description}
+        eyebrow="Our services"
+        title={copy.h1}
+        description={copy.intro.flatMap((b) => (b.t === "p" ? [plain(b.text)] : [])).join(" ")}
         image={media.facilities}
         breadcrumbs={[{ label: "Services", href: "/services" }]}
         secondaryCta={{ label: "Request a quote", href: "/request-a-quote" }}
       />
-
-      <section className="bg-background py-16 sm:py-20">
-        <Container className="max-w-3xl">
-          <Reveal>
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              Overview
-            </p>
-            <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              {servicesHubSeo.introHeading}
-            </h2>
-            <div className="mt-6 space-y-4 text-base leading-relaxed text-muted sm:text-lg">
-              {servicesHubSeo.intro.map((paragraph) => (
-                <p key={paragraph.slice(0, 40)}>{paragraph}</p>
-              ))}
-            </div>
-          </Reveal>
-        </Container>
-      </section>
 
       <section className="relative overflow-hidden bg-surface py-16 sm:py-20">
         <Container className="relative">
@@ -97,7 +89,7 @@ export default function ServicesPage() {
               Six services
             </p>
             <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              The six services
+              Our six facilities management services
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
               Each service has its own page. Take one on its own or combine them under
@@ -131,55 +123,24 @@ export default function ServicesPage() {
               </StaggerItem>
             ))}
           </Stagger>
+          <p className="mt-8 text-base text-muted">
+            Security is available as{" "}
+            <Link
+              href="/services/security"
+              className="font-medium text-accent underline-offset-4 hover:underline"
+            >
+              an add-on through CSTM Services
+            </Link>
+            .
+          </p>
         </Container>
       </section>
 
-      <section className="bg-background py-16 sm:py-20">
-        <Container>
-          <Reveal className="mb-10 max-w-3xl">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              Why one facilities team
-            </p>
-            <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              {servicesHubSeo.whyHeading}
-            </h2>
-          </Reveal>
-          <Stagger className="grid gap-5 sm:grid-cols-2" stagger={0.07}>
-            {servicesHubSeo.why.map((item) => (
-              <StaggerItem key={item.title}>
-                <article className="h-full rounded-2xl border border-border/80 bg-card p-6">
-                  <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-accent/10">
-                    <CheckCircle2 className="h-5 w-5 text-accent" />
-                  </div>
-                  <h3 className="text-lg font-semibold text-foreground">{item.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">{item.text}</p>
-                </article>
-              </StaggerItem>
-            ))}
-          </Stagger>
-        </Container>
-      </section>
-
-      <section className="bg-surface py-16 sm:py-20">
-        <Container className="max-w-3xl">
-          <Reveal>
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              Your building
-            </p>
-            <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              {servicesHubSeo.seoArticleHeading}
-            </h2>
-            <div className="mt-6 space-y-4 text-base leading-relaxed text-muted sm:text-lg">
-              {servicesHubSeo.seoArticle.map((paragraph) => (
-                <p key={paragraph.slice(0, 40)}>{paragraph}</p>
-              ))}
-            </div>
-          </Reveal>
-        </Container>
-      </section>
+      <RichSections sections={copy.sections} faqs={copy.faqs} />
 
       <CTABand
-        title="Tell us about your building"
+        title={copy.ctaTitle}
+        subtitle={copy.ctaText}
         buttonText="Request a quote"
         buttonHref="/request-a-quote"
         variant="accent"

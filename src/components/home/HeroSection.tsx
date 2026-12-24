@@ -6,6 +6,7 @@ import { useReducedMotion } from "motion/react";
 import { Phone } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { homeHero } from "@/data/home";
+import { mediaAlt } from "@/data/media";
 import { siteConfig, telHref } from "@/data/site";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 
@@ -91,7 +92,7 @@ export function HeroSection() {
         <div className="absolute inset-0 overflow-hidden rounded-[inherit] bg-chrome">
           <Image
             src={homeHero.image}
-            alt=""
+            alt={mediaAlt[homeHero.image] ?? ""}
             fill
             priority
             sizes="100vw"
@@ -150,7 +151,7 @@ export function HeroSection() {
             <StaggerItem>
               <div className="mt-6 flex flex-col items-center justify-center gap-2 text-xs text-white/85 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-5 sm:text-sm">
                 <span className="text-center leading-snug">
-                  UK coverage from our London headquarters
+                  Based in London
                 </span>
                 <a
                   href={telHref(siteConfig.phoneAlt)}

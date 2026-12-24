@@ -38,8 +38,8 @@ export function InsightsPageContent({ posts }: InsightsPageContentProps) {
     <>
       <PageHero
         eyebrow="Insights"
-        title="Field notes from live contracts"
-        description="Nine pieces on mobilisation, statutory compliance, water safety records, specification writing and the technology that earns its place — written from contracts we actually run."
+        title="Facilities management insights"
+        description="Plain-English guides for building managers on contract mobilisation, statutory compliance, water records, cleaning specifications and vacant property."
         primaryCta={{ label: "Discuss your requirements", href: "/contact" }}
         secondaryCta={{ label: "Browse resources", href: "/resources" }}
         breadcrumbs={[
@@ -155,7 +155,7 @@ export function InsightsPageContent({ posts }: InsightsPageContentProps) {
 
       <CTABand
         title="Need advice for your estate?"
-        subtitle="Talk to us about mobilisation, compliance, cleaning or security-led integrated FM."
+        subtitle="Talk to us about mobilisation, compliance, cleaning or Integrated FM."
         buttonText="Discuss your requirements"
         buttonHref="/contact"
         variant="accent"

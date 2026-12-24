@@ -10,7 +10,7 @@ import { Container } from "@/components/ui/Container";
 import { CTABand } from "@/components/ui/CTABand";
 import { PageHero } from "@/components/ui/PageHero";
 import { approachContent } from "@/data/about";
-import { media } from "@/data/media";
+import { media, mediaAlt } from "@/data/media";
 
 export function ApproachPageContent() {
   const { hero, intro, steps, qualifyWork, principles, faqs } = approachContent;
@@ -19,7 +19,7 @@ export function ApproachPageContent() {
     <>
       <PageHero
         eyebrow={hero.eyebrow}
-        title={hero.title}
+        title="Why us: facilities management, explained plainly"
         description={hero.description}
         image={hero.image}
         breadcrumbs={[
@@ -53,7 +53,7 @@ export function ApproachPageContent() {
               <div className="relative aspect-[4/3] overflow-hidden rounded-[1.75rem] border border-border/80 shadow-[0_20px_60px_-24px_rgba(11, 31, 58,0.2)]">
                 <Image
                   src={media.approach}
-                  alt="Planning facilities services with a client team"
+                  alt={mediaAlt[media.approach]}
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
@@ -71,7 +71,7 @@ export function ApproachPageContent() {
               Why Allied Force Group
             </p>
             <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              How we deliver on every contract
+              How we work with you
             </h2>
           </Reveal>
           <Stagger className="grid gap-5 md:grid-cols-2" stagger={0.08}>

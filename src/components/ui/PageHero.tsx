@@ -6,6 +6,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { Button } from "./Button";
 import { Container } from "./Container";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { mediaAlt } from "@/data/media";
 import { cn } from "@/lib/utils";
 
 type PageHeroProps = {
@@ -53,7 +54,7 @@ export function PageHero({
           >
             <Image
               src={image}
-              alt=""
+              alt={mediaAlt[image] ?? ""}
               fill
               priority
               sizes="100vw"

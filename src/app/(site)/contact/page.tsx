@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight, Phone } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
@@ -9,9 +10,9 @@ import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { siteConfig, telHref } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Contact us",
+  title: pageTitle("Contact Our London Facilities Management Team"),
   description:
-    "Contact Allied Force Group, a full facilities management company based in London. Call 0333 577 9988 or send us a message about your building.",
+    "Contact Allied Force Group about facilities management for your building. Call us, email the team or send a short message and tell us what you need.",
   alternates: { canonical: "/contact" },
 };
 

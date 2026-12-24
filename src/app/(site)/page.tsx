@@ -11,12 +11,15 @@ import {
   WhyAlliedForceSection,
 } from "@/components/home/HomeSections";
 import { OurStorySection } from "@/components/home/OurStorySection";
+import { RichSections } from "@/components/service/RichSections";
+import { homeContent } from "@/content/rich/home";
+import { pageTitle } from "@/lib/seo";
 import { CTABand } from "@/components/ui/CTABand";
 
 export const metadata: Metadata = {
-  title: "Facilities Management UK",
+  title: pageTitle("Facilities Management Company in London"),
   description:
-    "Allied Force Group is a full facilities management company based in London. One facilities team for your building, from Integrated FM to Water compliance.",
+    "Allied Force Group is a facilities management company based in London. Six services for your building, from Integrated and Hard FM to Water compliance.",
   alternates: { canonical: "/" },
 };
 
@@ -27,6 +30,7 @@ export default function HomePage() {
       <TrustStrip />
       <OurStorySection />
       <ServicesPreview />
+      <RichSections sections={homeContent.sections} />
       <WhyAlliedForceSection />
       <GroupFamilySection />
       <SectorsPreview />
@@ -35,7 +39,7 @@ export default function HomePage() {
       <HomeFaqSection />
       <CTABand
         title="Start with the site you are least happy with"
-        subtitle="We will walk it, write the scope down, and price against what we have written."
+        subtitle="Tell us about the building and the services you need, and we will come back to you with a quote."
         buttonText="Discuss Your Requirements"
         buttonHref="/request-a-quote"
         variant="accent"

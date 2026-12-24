@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
+import { media, mediaAlt } from "@/data/media";
 import { siteConfig } from "@/data/site";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
@@ -40,17 +41,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_GB",
     siteName: siteConfig.name,
-    title: `${siteConfig.name} | Facilities Management UK`,
-    description: siteConfig.description,
+    url: "./",
+    images: [{ url: media.hero, width: 900, height: 675, alt: mediaAlt[media.hero] }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} | Facilities Management UK`,
-    description: siteConfig.description,
   },
   robots: {
     index: true,
     follow: true,
+    "max-image-preview": "large",
   },
   verification: { google: "Td21IES5oMUG1JcYFFHLvPIDwhIhZgu3A5LGnuWbFxc" },
 };

@@ -1,73 +1,52 @@
 import type { MetadataRoute } from "next";
-import { serviceCategories } from "@/data/services";
-import { collectStaticSlugs } from "@/lib/service-tree";
-import { vacanciesPage } from "@/data/pages";
-import { confirmation } from "@/data/confirmation";
+import { getBlogPosts } from "@/data/blog";
 import { getResourceSlugs } from "@/data/resources";
-import { getBlogPostSlugs } from "@/data/blog";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://alliedforcegroup.com";
 
-/** Category pages that return a 301 are not listed. */
-const redirected = new Set(["/services/front-of-house"]);
+/**
+ * Indexable pages only: no redirects and no noindex pages.
+ * The second value is the date the page copy last changed. Update it with the
+ * copy, and leave it out where the date is not known.
+ */
+const staticRoutes: [path: string, lastModified?: string][] = [
+  ["", "2026-12-24"],
+  ["/services", "2026-12-24"],
+  ["/services/integrated-facilities-management", "2026-12-24"],
+  ["/services/hard-fm", "2026-12-24"],
+  ["/services/cleaning", "2026-12-24"],
+  ["/services/water-compliance", "2026-12-24"],
+  ["/services/vacant-property-management", "2026-12-24"],
+  ["/services/consultancy", "2026-12-24"],
+  ["/why-us", "2026-12-24"],
+  ["/about"],
+  ["/faq"],
+  ["/contact"],
+  ["/request-a-quote"],
+  ["/insights"],
+  ["/resources"],
+  ["/privacy-policy"],
+  ["/cookie-policy"],
+  ["/accessibility"],
+  ["/equality-diversity"],
+  ["/health-safety"],
+  ["/modern-slavery"],
+  ["/terms-and-conditions"],
+];
+
+const noindexInsights = ["personnel-screening-in-practice", "reception-that-protects-and-welcomes"];
+const noindexResources = ["security-handover-sheet"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = [
-    "",
-    "/services",
-    "/about",
-    "/vacancies",
-    "/insights",
-    "/resources",
-    "/faq",
-    "/contact",
-    "/request-a-quote",
-    "/why-us",
-    "/privacy-policy",
-    "/cookie-policy",
-    "/accessibility",
-    "/equality-diversity",
-    "/health-safety",
-    "/modern-slavery",
-    "/terms-and-conditions",
-    "/services/integrated-facilities-management",
-    "/services/hard-fm",
-    "/services/water-compliance",
-    "/services/vacant-property-management",
-    "/services/consultancy",
+  const resources = getResourceSlugs().filter((slug) => !noindexResources.includes(slug));
+  const posts = getBlogPosts().filter((post) => !noindexInsights.includes(post.slug));
+
+  return [
+    ...staticRoutes.map(([path, lastModified]) => ({ url: `${siteUrl}${path}`, lastModified })),
+    ...resources.map((slug) => ({ url: `${siteUrl}/resources/${slug}` })),
+    ...posts.map((post) => ({
+      url: `${siteUrl}/insights/${post.slug}`,
+      lastModified: post.publishedAt,
+    })),
   ];
-
-  const serviceRoutes = serviceCategories
-    .filter((category) => !redirected.has(category.basePath))
-    .flatMap((category) => [
-      category.basePath,
-      ...collectStaticSlugs(category.hub).map(
-        (slug) => `${category.basePath}/${slug.join("/")}`
-      ),
-    ]);
-
-  const careerRoutes = confirmation.vacanciesLive
-    ? vacanciesPage.jobs.map((job) => `/careers/${job.slug}`)
-    : [];
-  const resourceRoutes = getResourceSlugs()
-    .filter((slug) => slug !== "security-handover-sheet")
-    .map((slug) => `/resources/${slug}`);
-  const noindexInsights = new Set(["personnel-screening-in-practice", "reception-that-protects-and-welcomes"]);
-  const insightRoutes = getBlogPostSlugs()
-    .filter((slug) => !noindexInsights.has(slug))
-    .map((slug) => `/insights/${slug}`);
-
-  return Array.from(
-    new Set([
-      ...staticRoutes,
-      ...serviceRoutes,
-      ...careerRoutes,
-      ...resourceRoutes,
-      ...insightRoutes,
-    ])
-  ).map((path) => ({
-    url: `${siteUrl}${path}`,
-    changeFrequency: "weekly" as const,
-    priority: path === "" ? 1 : 0.7,
-  }));
 }

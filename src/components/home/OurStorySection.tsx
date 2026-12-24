@@ -6,7 +6,7 @@ import { Phone, Radio } from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
 import { FuturisticHeading } from "@/components/ui/FuturisticHeading";
 import { ourStory } from "@/data/homepage";
-import { media } from "@/data/media";
+import { media, mediaAlt } from "@/data/media";
 import { siteConfig, telHref } from "@/data/site";
 
 export function OurStorySection() {
@@ -58,7 +58,7 @@ export function OurStorySection() {
                 <div className="relative aspect-[4/3] overflow-hidden rounded-xl sm:aspect-auto sm:h-96">
                   <Image
                     src={media.story}
-                    alt="Modern commercial facilities managed by Allied Force Group"
+                    alt={mediaAlt[media.story]}
                     fill
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -66,10 +66,10 @@ export function OurStorySection() {
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0f172a]/85 via-[#0f172a]/25 to-transparent" />
                   <div className="absolute bottom-4 left-4 right-4 sm:bottom-5 sm:left-5">
                     <p className="font-mono text-xs uppercase tracking-widest text-[#5eead4]">
-                      // Facilities Command Center
+                      Allied Force Group
                     </p>
                     <p className="mt-1 text-sm text-white/90">
-                      Scope written before attendance. Evidence captured where the work happens.
+                      Six services. One facilities team for your building.
                     </p>
                   </div>
                 </div>
@@ -91,14 +91,14 @@ export function OurStorySection() {
             </motion.div>
             <div className="min-w-0">
               <p className="font-mono text-xs uppercase tracking-widest text-accent">
-                Live Operations
+                Talk to us
               </p>
               <p className="max-w-xl text-base font-semibold text-foreground sm:text-lg">
-                Facilities operations across ten UK regions
+                Tell us about your building
               </p>
               <p className="mt-1 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
-                Trained, briefed and deployed to site-specific procedures. Cover
-                hours are set in your service plan.
+                Say which services you have now and what isn&apos;t working, and
+                we&apos;ll come back to you.
               </p>
             </div>
           </div>

@@ -71,9 +71,9 @@ export function QuoteForm() {
           placeholder="e.g. office, empty retail unit"
         />
         <Field name="location" label="Location" required />
-        <Field name="sites" label="Number of sites" />
-        <Field name="startDate" label="Required start date" type="date" />
-        <Field name="frequency" label="Service frequency" />
+        <Field name="sites" label="Number of sites (optional)" />
+        <Field name="startDate" label="Start date (optional)" type="date" />
+        <Field name="frequency" label="Service frequency (optional)" />
       </div>
       <div>
         <label htmlFor="message" className="mb-1 block text-sm font-medium">

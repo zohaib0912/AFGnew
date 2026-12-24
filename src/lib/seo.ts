@@ -1,14 +1,23 @@
 import { siteConfig } from "@/data/site";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://alliedforcegroup.com";
+const organizationId = `${siteUrl}/#organization`;
+
+/** Page title with the brand once, and only when the result is 60 characters or fewer. */
+export function pageTitle(title: string) {
+  const full = `${title} | ${siteConfig.name}`;
+  return { absolute: full.length <= 60 ? full : title };
+}
 
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": organizationId,
     name: siteConfig.name,
     legalName: siteConfig.legalName,
     url: siteUrl,
+    logo: `${siteUrl}/images/logo.png`,
     email: siteConfig.email,
     telephone: "+44 333 577 9988",
     address: {
@@ -29,27 +38,55 @@ export function websiteJsonLd() {
     name: siteConfig.name,
     url: siteUrl,
     inLanguage: "en-GB",
+    publisher: { "@id": organizationId },
   };
 }
 
-export function localBusinessJsonLd() {
+export function serviceJsonLd(service: { name: string; description: string; path: string }) {
   return {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    name: siteConfig.name,
-    url: siteUrl,
-    telephone: "+44 333 577 9988",
-    email: siteConfig.email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: siteConfig.headOffice,
-      addressCountry: "GB",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: siteConfig.headOfficeCoordinates.lat,
-      longitude: siteConfig.headOfficeCoordinates.lng,
-    },
+    "@type": "Service",
+    name: service.name,
+    serviceType: service.name,
+    description: service.description,
+    url: `${siteUrl}${service.path}`,
+    provider: { "@id": organizationId },
+  };
+}
+
+export function serviceListJsonLd(items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      url: `${siteUrl}${item.path}`,
+    })),
+  };
+}
+
+export function articleJsonLd(post: {
+  title: string;
+  description: string;
+  path: string;
+  image?: string;
+  publishedAt: string;
+  updatedAt?: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.description,
+    mainEntityOfPage: `${siteUrl}${post.path}`,
+    ...(post.image ? { image: `${siteUrl}${post.image}` } : {}),
+    datePublished: post.publishedAt,
+    dateModified: post.updatedAt ?? post.publishedAt,
+    inLanguage: "en-GB",
+    author: { "@type": "Organization", name: siteConfig.name, url: `${siteUrl}/about` },
+    publisher: { "@id": organizationId },
   };
 }
 

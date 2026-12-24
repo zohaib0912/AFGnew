@@ -1,7 +1,21 @@
-import { createServiceCategoryRoutes } from "@/components/service/createServiceCategoryPage";
+import type { Metadata } from "next";
+import { RichServicePage } from "@/components/service/RichServicePage";
+import { softServicesContent as page } from "@/content/rich/cleaning";
+import { pageTitle } from "@/lib/seo";
 
-const { Page, generateMetadata, generateStaticParams } =
-  createServiceCategoryRoutes("/services/cleaning");
+/** Sub-pages are withdrawn and redirect here (next.config.ts). */
+export const dynamicParams = false;
 
-export { generateMetadata, generateStaticParams };
-export default Page;
+export function generateStaticParams() {
+  return [{ slug: [] as string[] }];
+}
+
+export const metadata: Metadata = {
+  title: pageTitle(page.title),
+  description: page.description,
+  alternates: { canonical: "/services/cleaning" },
+};
+
+export default function SoftServicesPage() {
+  return <RichServicePage page={page} />;
+}

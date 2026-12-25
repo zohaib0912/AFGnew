@@ -79,7 +79,7 @@ export function AccreditationsPageContent() {
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85">{note.text}</p>
               <div className="mt-8">
                 <Button href="/request-a-quote" variant="inverse">
-                  Discuss compliance requirements
+                  Discuss compliance requirement
                 </Button>
               </div>
             </div>
